@@ -1,0 +1,213 @@
+{
+  "patch": {
+    "_comment": "Relève du 29 novembre 2026 : Sénat, séance du 28 novembre (PLF 2027, 1re partie, art. 27 à 45) ; entretien de Sarah Knafo au JDD (28 nov.) ; convention des jeunes RN (28 nov.). Pas de nouveau sondage, contexte inchangé.",
+    "releve": "2026-11-29",
+    "annonces": [
+      {
+        "date": "2026-11-28",
+        "parti": "lr",
+        "qui": "Bruno Retailleau",
+        "fonction": "Sénateur, candidat LR ; premier signataire de l'amendement I-332 rect. ter, cosigné par Mathieu Darnaud (président du groupe LR au Sénat), défendu en séance par Arnaud Bazin",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie (article 27)",
+        "quoi": "Double les taxes et droits de timbre sur la délivrance et le renouvellement des titres de séjour, tarifs minorés compris, et relève les droits liés à l'accès à la nationalité, pour un rendement de 350 M€ par an selon l'objet de l'amendement ; adopté, avec l'avis favorable de la commission et l'avis défavorable du ministre en séance.",
+        "verbatim": "Le rendement supplémentaire attendu de ces mesures est évalué à 350 millions d'euros par an.",
+        "mesure": "immigration",
+        "montant": 0.35,
+        "type": "recette",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-332.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le scénario LR chiffre 10 Md€ d'économies sur les dépenses liées à l'immigration ; cette recette n'y est pas identifiée. Compte rendu : https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_507"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "qui": "Edwige Diaz",
+        "fonction": "Présidente du groupe RN (Union nationale pour les territoires) au Sénat, autrice de l'amendement I-2057, défendu en séance par Manon Bouquin",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie (article 34)",
+        "quoi": "Indexe la DGF sur l'inflation prévue pour 2027 (+1,8 %), soit 356 M€ de plus pour les communes et les départements, en reprenant l'amendement I-11 adopté par l'Assemblée le 19 octobre ; rejeté.",
+        "verbatim": "Cette revalorisation permet une hausse de 356 millions d'euros au bénéfice de nos communes et de nos départements.",
+        "mesure": "collectivites",
+        "montant": 0.356,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2057.html",
+        "verifie": true,
+        "contredit": "programme",
+        "ecart": "Le scénario RN retient 18,4 Md€ d'économies sur les concours aux collectivités ; cet amendement les augmente de 356 M€. Compte rendu : https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_1070"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "qui": "Léon Levasseur",
+        "fonction": "Sénateur RN, groupe UNT, ni porte-parole ni président de groupe (amendement I-653 rect. de Joshua Hochart, cosigné notamment par Edwige Diaz, présidente du groupe)",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie (après l'article 27)",
+        "quoi": "Crée une contribution de 1 000 € par an et par salarié extra-européen, due par l'employeur tant que le chômage dépasse 5 %, chiffrée à 1,3 Md€ par an ; rejetée au scrutin public n° 186 (15 pour, 329 contre). Rattachée au parti avec prudence.",
+        "verbatim": "Cette mesure rapporterait 1,3 milliard d'euros par an.",
+        "mesure": "immigration",
+        "montant": 1.3,
+        "type": "recette",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_532",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Même mesure que l'amendement Mauvieux à l'Assemblée le 2 novembre, alors non chiffrée ; le scénario RN chiffre l'immigration en économies (29 Md€), pas en recettes. Amendement : https://www.senat.fr/amendements/2026-2027/155/Amdt_I-653.html"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "qui": "Manon Bouquin",
+        "fonction": "Sénatrice RN, groupe UNT, première signataire de l'amendement I-866 (cosigné par Edwige Diaz), ni porte-parole ni présidente de groupe",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie (article 27)",
+        "quoi": "Propose un « ticket modérateur » pour saisir le juge (35 € en première instance, jusqu'à 150 € en cassation, doublé pour les personnes morales), qui rapporterait 50 M€ par an ; amendement tombé. Rattaché au parti avec prudence.",
+        "verbatim": "Cela rapporterait 50 millions d'euros de recettes supplémentaires chaque année.",
+        "mesure": null,
+        "montant": 0.05,
+        "type": "recette",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_453",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Recette absente du programme RN tel que relevé."
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "qui": "Carine Leroy",
+        "fonction": "Sénatrice RN, groupe UNT, ni porte-parole ni présidente de groupe (amendement I-992 rect. de Christopher Szczurek et du groupe)",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie (après l'article 27)",
+        "quoi": "Crée un timbre touristique de 50 € sur chaque visa de court séjour pour tourisme, d'un rendement de 102 M€ par an ; rejeté au scrutin public n° 185 (15 pour, 329 contre). Rattaché au parti avec prudence.",
+        "verbatim": "Le rendement serait de 102 millions d'euros par an.",
+        "mesure": null,
+        "montant": 0.102,
+        "type": "recette",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_520",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Même proposition que l'amendement Dragon (I-692) à l'Assemblée le 3 novembre ; absente du chiffrage RN connu."
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "ps",
+        "qui": "Florence Blatrix Contat",
+        "fonction": "Sénatrice socialiste, première signataire de l'amendement I-1335 du groupe SER, ni porte-parole de la campagne de Raphaël Glucksmann ni présidente de groupe",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie",
+        "quoi": "Propose un fonds d'amorçage d'urgence de 1 Md€ pour le confort d'été des bâtiments scolaires, en se disant prête à en réduire le montant ; rejeté. Proposition du groupe, rattachée au parti avec prudence.",
+        "verbatim": "Nous proposons un fonds d'amorçage d'urgence de 1 milliard d'euros pour améliorer le confort d'été des bâtiments scolaires.",
+        "mesure": null,
+        "montant": 1,
+        "type": "depense",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_1914",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Raphaël Glucksmann n'a pas publié de chiffrage."
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "eco",
+        "qui": "Thomas Dossus",
+        "fonction": "Sénateur écologiste (groupe GEST), premier signataire de l'amendement I-838 rect., pas porte-parole de la campagne de Marine Tondelier",
+        "media": "Sénat, séance du 28 novembre 2026, PLF 2027 première partie",
+        "quoi": "Relève à 940 M€ le plafond des recettes des enchères de quotas carbone affectées à l'Anah, soit 340 M€ de plus pour la rénovation des bâtiments ; rejeté. Proposition du groupe, rattachée au parti avec prudence.",
+        "verbatim": "Cet amendement relève ce plafond à 940 millions d'euros, soit la moitié des recettes, pour dégager 340 millions d'euros supplémentaires pour la rénovation des bâtiments",
+        "mesure": "ecolo",
+        "montant": 0.34,
+        "type": "depense",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_2256",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Marine Tondelier n'a pas publié de programme chiffré."
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rec",
+        "qui": "Sarah Knafo",
+        "fonction": "Eurodéputée Reconquête, conduit la campagne d'Éric Zemmour",
+        "media": "Le JDD, grand entretien (28 novembre 2026)",
+        "quoi": "Redit le plan de 280 Md€ d'économies, dont 140 Md€ pour baisser les impôts et 140 Md€ pour résorber le déficit, avec la suppression de la CSG sur les revenus d'activité et la baisse des taxes sur le carburant, censées selon elle donner « 10 % d'augmentation de revenu pour tous les actifs » et un Smic à 1 700 €.",
+        "verbatim": "280 milliards d'économies, dont 140 milliards pour baisser les impôts et 140 milliards pour résorber le déficit.",
+        "mesure": null,
+        "montant": 280,
+        "type": "economie",
+        "source": "https://www.lejdd.fr/politique/exclusif-presidentielle-2027-melenchon-la-droite-leconomie-le-grand-entretien-de-sarah-knafo-189948",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Reconquête n'a pas publié de programme chiffré poste par poste. Même enveloppe que celle d'Éric Zemmour le 26 novembre (Europe 1)."
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du RN à la présidentielle",
+        "media": "Convention nationale des jeunes du RN, Paris (rapportée par le JDD)",
+        "quoi": "Reprend, sans les chiffrer, ses mesures pour la jeunesse : permis de conduire gratuit, exonération plafonnée de l'impôt sur le revenu pour les moins de 30 ans, suppression de Parcoursup, bac anonyme et avancé en mai.",
+        "verbatim": "Nous allons tout simplement rétablir la culture du mérite.",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.lejdd.fr/politique/presidentielle-2027-le-plan-de-marine-le-pen-pour-conquerir-la-jeunesse-189975",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun montant donné le 28 novembre ; leur chiffrage dans le contre-budget RN du 6 octobre n'a pas été vérifié."
+      }
+    ]
+  },
+  "trace": {
+    "releve": "2026-11-29",
+    "applique": "2026-11-29",
+    "ajouts": [
+      {
+        "date": "2026-11-28",
+        "parti": "lr",
+        "quoi": "Double les taxes et droits de timbre sur la délivrance et le renouvellement des titres de séjour, tarifs minorés compris, et relève les droits liés à l'accès à la nationalité, pour un rendement de 350 M€ par an selon l'objet de l'amendement ; adopté, avec l'avis favorable de la commission et l'avis défavorable du ministre en séance.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-332.html"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "quoi": "Indexe la DGF sur l'inflation prévue pour 2027 (+1,8 %), soit 356 M€ de plus pour les communes et les départements, en reprenant l'amendement I-11 adopté par l'Assemblée le 19 octobre ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2057.html"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "quoi": "Crée une contribution de 1 000 € par an et par salarié extra-européen, due par l'employeur tant que le chômage dépasse 5 %, chiffrée à 1,3 Md€ par an ; rejetée au scrutin public n° 186 (15 pour, 329 contre). Rattachée au parti avec prudence.",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_532"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "quoi": "Propose un « ticket modérateur » pour saisir le juge (35 € en première instance, jusqu'à 150 € en cassation, doublé pour les personnes morales), qui rapporterait 50 M€ par an ; amendement tombé. Rattaché au parti avec prudence.",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_453"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "quoi": "Crée un timbre touristique de 50 € sur chaque visa de court séjour pour tourisme, d'un rendement de 102 M€ par an ; rejeté au scrutin public n° 185 (15 pour, 329 contre). Rattaché au parti avec prudence.",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_520"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "ps",
+        "quoi": "Propose un fonds d'amorçage d'urgence de 1 Md€ pour le confort d'été des bâtiments scolaires, en se disant prête à en réduire le montant ; rejeté. Proposition du groupe, rattachée au parti avec prudence.",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_1914"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "eco",
+        "quoi": "Relève à 940 M€ le plafond des recettes des enchères de quotas carbone affectées à l'Anah, soit 340 M€ de plus pour la rénovation des bâtiments ; rejeté. Proposition du groupe, rattachée au parti avec prudence.",
+        "source": "https://www.senat.fr/cra/s20261128/s20261128_mono.html#par_2256"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rec",
+        "quoi": "Redit le plan de 280 Md€ d'économies, dont 140 Md€ pour baisser les impôts et 140 Md€ pour résorber le déficit, avec la suppression de la CSG sur les revenus d'activité et la baisse des taxes sur le carburant, censées selon elle donner « 10 % d'augmentation de revenu pour tous les actifs » et un Smic à 1 700 €.",
+        "source": "https://www.lejdd.fr/politique/exclusif-presidentielle-2027-melenchon-la-droite-leconomie-le-grand-entretien-de-sarah-knafo-189948"
+      },
+      {
+        "date": "2026-11-28",
+        "parti": "rn",
+        "quoi": "Reprend, sans les chiffrer, ses mesures pour la jeunesse : permis de conduire gratuit, exonération plafonnée de l'impôt sur le revenu pour les moins de 30 ans, suppression de Parcoursup, bac anonyme et avancé en mai.",
+        "source": "https://www.lejdd.fr/politique/presidentielle-2027-le-plan-de-marine-le-pen-pour-conquerir-la-jeunesse-189975"
+      }
+    ],
+    "revisions": []
+  }
+}
