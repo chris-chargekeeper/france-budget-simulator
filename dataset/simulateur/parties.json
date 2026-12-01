@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -95,7 +95,7 @@
       "candidat": "Jean-Luc Mélenchon",
       "avatar": "h",
       "couleur": "#C1272D",
-      "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027",
+      "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre",
       "statut": "partiel",
       "annonce": {
         "titre": "Programme publié le 6 novembre ; 106,4 Md€ de recettes chiffrées pour 2027",
@@ -237,6 +237,10 @@
         {
           "t": "« Comment nous allons remettre de l'ordre dans les comptes publics » — document budgétaire de la campagne Mélenchon 2027 (14 octobre 2026)",
           "u": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+        },
+        {
+          "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+          "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
         }
       ],
       "programme": {
@@ -420,7 +424,7 @@
       "candidat": "Édouard Philippe",
       "avatar": "h",
       "couleur": "#4FB0C6",
-      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse à nouveau toute primaire de la droite et du centre (« Je n'y participerai pas. Point. », La Tribune Dimanche, 15 novembre 2026), tout en acceptant de discuter avec Gérard Larcher d'un rassemblement",
+      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -487,6 +491,10 @@
         {
           "t": "Édouard Philippe, programme en ligne, page « Finances publiques » (mise à jour du 18 novembre 2026) : « près de 150 milliards d'économies »",
           "u": "https://www.edouardphilippe.fr/programme/comptes-publics"
+        },
+        {
+          "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
+          "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
         }
       ]
     },
@@ -556,7 +564,7 @@
       "candidat": "Marine Tondelier",
       "avatar": "f",
       "couleur": "#4C9A54",
-      "statutCandidature": "Candidate ; s'est dite prête à travailler à une coalition avec La France insoumise, à quoi Jean-Luc Mélenchon a répondu « ça devrait pouvoir se faire » (RTL, 19 novembre 2026) ; les adhérents votent du 10 au 13 décembre 2026",
+      "statutCandidature": "Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Amendements chiffrés au budget 2027, pas de chiffrage présidentiel",
@@ -613,6 +621,10 @@
         {
           "t": "« Ça devrait pouvoir se faire » : Jean-Luc Mélenchon salue la main tendue de Marine Tondelier — RTL, 19 novembre 2026",
           "u": "https://www.rtl.fr/actu/politique/ca-devrait-pouvoir-se-faire-jean-luc-melenchon-salue-la-main-tendue-par-marine-tondelier-pour-la-presidentielle-plutot-une-bonne-nouvelle-7900698435"
+        },
+        {
+          "t": "Que contient l'accord entre La France insoumise et Les Écologistes ? — franceinfo, 1er décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
         }
       ]
     },
@@ -715,9 +727,9 @@
         "cirgrandes": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −0,02 %).",
         "alleg": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −0,09 %).",
         "irbaisse": "Départage : son effet sur l'activité est comparable à celui de « Baisse de la CSG ou des cotisations sur les revenus d'activité » (les fourchettes publiées se recouvrent), qui profite davantage aux classes moyennes, aux bas salaires, aux retraités et aux agents publics ; c'est celle-ci qui est retenue.",
-        "tvaener": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,34 point de PIB, production +0,23 % en 2032 et +0,23 % à long terme.",
+        "tvaener": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,33 point de PIB, production +0,23 % en 2032 et +0,23 % à long terme.",
         "prod": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,16 point de PIB, production +0,06 % en 2032 et +0,03 % à long terme.",
-        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,68 point de PIB, production +0,61 % en 2032 et +0,31 % à long terme.",
+        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,67 point de PIB, production +0,61 % en 2032 et +0,31 % à long terme.",
         "retr62": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −0,72 %).",
         "retr60": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −1,33 %).",
         "indexation": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,12 point de PIB, production +0,10 % en 2032 et +0,07 % à long terme.",
@@ -757,9 +769,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-11-28",
-        "deficit2032": 7.14,
-        "dette2032": 138.3,
+        "date": "2026-12-01",
+        "deficit2032": 7.08,
+        "dette2032": 138.1,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,
@@ -774,7 +786,7 @@
       "candidat": "David Lisnard",
       "avatar": "h",
       "couleur": "#0E7C86",
-      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réclame une primaire de la droite et en accepte le principe proposé par Bruno Retailleau (10 novembre 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR de la Droite républicaine plutôt que Bruno Retailleau (26 novembre 2026)",
+      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "200 Md€ d'économies d'ici 2032",
@@ -827,6 +839,10 @@
         {
           "t": "franceinfo — Huit députés LR annoncent leur soutien à David Lisnard, 26 novembre 2026",
           "u": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html"
+        },
+        {
+          "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
+          "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
         }
       ],
       "depuis": "2026-10-30"
@@ -907,6 +923,30 @@
   },
   "sondages": [
     {
+      "source": {
+        "t": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, Baromètre de l'élection présidentielle, vague 8, rapport FD n° 122961, décembre 2026",
+        "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
+      },
+      "commanditaire": "LCI, Le Figaro et Sud Radio",
+      "scores": {
+        "rn": 35,
+        "lfi": 17.5,
+        "lr": 3,
+        "ren": 3.5,
+        "hor": 8,
+        "ps": 8,
+        "eco": 2,
+        "ne": 15,
+        "rec": 2
+      },
+      "hypothese": "Hypothèse avec quatre candidats de la droite et du centre (Attal, Philippe, Retailleau, Lisnard), sans Teddy Riner",
+      "date": "2026-12-01",
+      "terrain_fin": "2026-11-30",
+      "echantillon": 1694,
+      "terrain_debut": "2026-11-27",
+      "institut": "Ifop-Fiducial"
+    },
+    {
       "commanditaire": "CNews",
       "institut": "OpinionWay",
       "terrain_debut": "2026-11-25",
@@ -929,6 +969,30 @@
       "date": "2026-11-26",
       "terrain_fin": "2026-11-26",
       "hypothese": "Hypothèse unique : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, Bouamrane, Villepin, Attal, Philippe, Riner, Retailleau, Lisnard, Dupont-Aignan, Zemmour, Le Pen"
+    },
+    {
+      "source": {
+        "t": "Cluster17 pour Politico, intentions de vote présidentielle 2027, novembre 2026 (notice Commission des sondages n° 10404)",
+        "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430"
+      },
+      "commanditaire": "Politico",
+      "scores": {
+        "rn": 29,
+        "lfi": 21,
+        "lr": 5.5,
+        "ren": 2.5,
+        "hor": 8.5,
+        "ps": 10,
+        "eco": 2,
+        "ne": 11,
+        "rec": 2.5
+      },
+      "hypothese": "Hypothèse 2 (scénario « classique », 13 candidats, avec Attal, Philippe, Retailleau, Lisnard, Villepin)",
+      "date": "2026-11-30",
+      "terrain_fin": "2026-11-26",
+      "echantillon": 1534,
+      "terrain_debut": "2026-11-24",
+      "institut": "Cluster17"
     },
     {
       "source": {
@@ -979,30 +1043,6 @@
       "terrain_fin": "2026-11-17"
     },
     {
-      "date": "2026-11-18",
-      "terrain_fin": "2026-11-16",
-      "scores": {
-        "rn": 34,
-        "lfi": 19,
-        "lr": 4,
-        "ren": 4,
-        "hor": 11,
-        "ps": 10,
-        "eco": 2.5,
-        "ne": 9,
-        "rec": 3
-      },
-      "source": {
-        "t": "Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio, intentions de vote à l'élection présidentielle, notice FD n° 122919 (Commission des sondages n° 10384, novembre 2026)",
-        "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2406"
-      },
-      "institut": "Ifop-Fiducial",
-      "terrain_debut": "2026-11-13",
-      "echantillon": 1690,
-      "hypothese": "Hypothèse avec quatre candidats de la droite et du centre (Attal, Philippe, Retailleau, Lisnard), sans Teddy Riner",
-      "commanditaire": "TF1-LCI, Le Figaro et Sud Radio"
-    },
-    {
       "institut": "Elabe",
       "terrain_debut": "2026-11-12",
       "terrain_fin": "2026-11-13",
@@ -1025,30 +1065,6 @@
         "t": "Les Français et l'élection présidentielle 2027 – sondage Elabe pour BFMTV et La Tribune Dimanche, 14 novembre 2026",
         "u": "https://elabe.fr/fichier-pdf/13399-les-francais-et-lelection-presidentielle-2027/"
       }
-    },
-    {
-      "terrain_debut": "2026-11-09",
-      "date": "2026-11-11",
-      "institut": "Cluster17",
-      "scores": {
-        "rn": 27,
-        "lfi": 19,
-        "lr": 5,
-        "ren": 2,
-        "hor": 8,
-        "ps": 8,
-        "eco": 1,
-        "ne": 8,
-        "rec": 2
-      },
-      "hypothese": "Hypothèse 4 (18 candidats, avec Philippe, Attal, Lagarde, Riner, Villepin, Ruffin, Polony)",
-      "source": {
-        "t": "Notice 10368 Pres IV CLUSTER17 Politico 11 novembre (Commission des sondages)",
-        "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387"
-      },
-      "terrain_fin": "2026-11-10",
-      "commanditaire": "Politico",
-      "echantillon": 1164
     },
     {
       "terrain_fin": "2026-10-22",
@@ -1097,6 +1113,40 @@
     }
   ],
   "sondages_historique": [
+    {
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "terrain_fin": "2026-11-10",
+      "scores": {
+        "rn": 27,
+        "lfi": 19,
+        "lr": 5,
+        "ren": 2,
+        "hor": 8,
+        "ps": 8,
+        "eco": 1,
+        "ne": 8,
+        "rec": 2
+      },
+      "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "TF1-LCI, Le Figaro et Sud Radio",
+      "terrain_fin": "2026-11-16",
+      "scores": {
+        "rn": 34,
+        "lfi": 19,
+        "lr": 4,
+        "ren": 4,
+        "hor": 11,
+        "ps": 10,
+        "eco": 2.5,
+        "ne": 9,
+        "rec": 3
+      },
+      "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2406"
+    },
     {
       "institut": "OpinionWay",
       "commanditaire": "CNews",

@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-11-29",
+ "date": "2026-12-01",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-11-29",
+ "citation": "quipaie2027.fr, données au 2026-12-01",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 1.8,
   "derive": 0.7,
-  "tauxMarche": 4.74,
+  "tauxMarche": 4.67,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
-  "deficit2032": 7.5,
-  "dette2032": 140,
+  "deficit2032": 7.4,
+  "dette2032": 139.8,
   "trajectoire": [
    {
     "annee": 2025,
@@ -40,7 +40,7 @@
    {
     "annee": 2027,
     "deficitPct": 6.4,
-    "dettePct": 122.9
+    "dettePct": 122.8
    },
    {
     "annee": 2028,
@@ -49,23 +49,23 @@
    },
    {
     "annee": 2029,
-    "deficitPct": 6.8,
+    "deficitPct": 6.7,
     "dettePct": 129.1
    },
    {
     "annee": 2030,
     "deficitPct": 7,
-    "dettePct": 132.6
+    "dettePct": 132.5
    },
    {
     "annee": 2031,
     "deficitPct": 7.2,
-    "dettePct": 136.2
+    "dettePct": 136.1
    },
    {
     "annee": 2032,
-    "deficitPct": 7.5,
-    "dettePct": 140
+    "deficitPct": 7.4,
+    "dettePct": 139.8
    }
   ]
  },
@@ -84,10 +84,10 @@
     "revendique": 140,
     "detaille": 82.4
    },
-   "deficit2032": 7.4,
-   "dette2032": 139.6,
+   "deficit2032": 7.3,
+   "dette2032": 139.4,
    "deficit2032Promesses": 6,
-   "dette2032Promesses": 134.4,
+   "dette2032Promesses": 134.2,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -113,23 +113,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.7,
-     "dettePct": 129.4
+     "deficitPct": 6.6,
+     "dettePct": 129.3
     },
     {
      "annee": 2030,
-     "deficitPct": 6.9,
-     "dettePct": 132.5
+     "deficitPct": 6.8,
+     "dettePct": 132.4
     },
     {
      "annee": 2031,
      "deficitPct": 7.1,
-     "dettePct": 135.9
+     "dettePct": 135.8
     },
     {
      "annee": 2032,
-     "deficitPct": 7.4,
-     "dettePct": 139.6
+     "deficitPct": 7.3,
+     "dettePct": 139.4
     }
    ],
    "effets2032": {
@@ -604,7 +604,7 @@
    "parti": "La France insoumise",
    "sigle": "LFI",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027",
+   "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "Programme publié le 6 novembre ; 106,4 Md€ de recettes chiffrées pour 2027",
@@ -613,9 +613,9 @@
     "detaille": 106.4
    },
    "deficit2032": 9.9,
-   "dette2032": 148.4,
-   "deficit2032Promesses": 8.3,
-   "dette2032Promesses": 142.1,
+   "dette2032": 148.2,
+   "deficit2032Promesses": 8.2,
+   "dette2032Promesses": 141.9,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -636,28 +636,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 7.4,
-     "dettePct": 125.3
+     "deficitPct": 7.3,
+     "dettePct": 125.2
     },
     {
      "annee": 2029,
      "deficitPct": 8.2,
-     "dettePct": 130.3
+     "dettePct": 130.2
     },
     {
      "annee": 2030,
-     "deficitPct": 8.9,
-     "dettePct": 136.1
+     "deficitPct": 8.8,
+     "dettePct": 136
     },
     {
      "annee": 2031,
      "deficitPct": 9.4,
-     "dettePct": 142.1
+     "dettePct": 142
     },
     {
      "annee": 2032,
      "deficitPct": 9.9,
-     "dettePct": 148.4
+     "dettePct": 148.2
     }
    ],
    "effets2032": {
@@ -1193,6 +1193,10 @@
     {
      "t": "« Comment nous allons remettre de l'ordre dans les comptes publics » — document budgétaire de la campagne Mélenchon 2027 (14 octobre 2026)",
      "u": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+    },
+    {
+     "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+     "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-jean-luc-melenchon.html",
@@ -1264,10 +1268,10 @@
      ]
     },
     "ukraine": {
-     "points": 0,
+     "points": 1,
      "min": -9,
      "max": 9,
-     "connues": 5,
+     "connues": 6,
      "questions": 6,
      "provisoire": false,
      "reponses": [
@@ -1297,11 +1301,15 @@
       },
       {
        "question": "Sanctions contre la Russie, avoirs russes gelés",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
+       "reponse": "Les maintenir",
+       "points": 1,
+       "texte": "Le projet d'accord avec les Écologistes (30 novembre 2026) prévoit de poursuivre les sanctions, en visant d'abord les oligarques et la saisie de leurs avoirs.",
+       "source": {
+        "t": "Projet d'accord LFI–Écologistes — melenchon2027.fr",
+        "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "d": "2026-11-30"
+       },
+       "auparavant": "En mai 2026, le groupe LFI jugeait « illicite » la saisie des avoirs de la Banque centrale de Russie (amendement n° 2 à la proposition de loi n° 2756)."
       },
       {
        "question": "Soldats français pour garantir un cessez-le-feu",
@@ -1342,6 +1350,14 @@
      ]
     },
     "russie": [
+     {
+      "date": "2026-11-30",
+      "fait": "Le projet d'accord avec les Écologistes réaffirme la condamnation de l'invasion de l'Ukraine par la Russie et l'intangibilité des frontières de l'Ukraine.",
+      "source": {
+       "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+       "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      }
+     },
      {
       "date": "2026-11-10",
       "fait": "Accusé par le ministre Jean-Noël Barrot de s'être fait « le porte-parole du Kremlin », Jean-Luc Mélenchon dément toute volonté de cession territoriale et dit vouloir « conditionner toute modification de la frontière à un vote des populations concernées ».",
@@ -1430,10 +1446,10 @@
     "revendique": 197,
     "detaille": 133.5
    },
-   "deficit2032": 6.7,
-   "dette2032": 137.9,
+   "deficit2032": 6.6,
+   "dette2032": 137.6,
    "deficit2032Promesses": 5.6,
-   "dette2032Promesses": 134.3,
+   "dette2032Promesses": 134.1,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -1454,28 +1470,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
-     "dettePct": 126.2
+     "deficitPct": 6.3,
+     "dettePct": 126.1
     },
     {
      "annee": 2029,
      "deficitPct": 6.4,
-     "dettePct": 129.1
+     "dettePct": 129
     },
     {
      "annee": 2030,
-     "deficitPct": 6.5,
-     "dettePct": 132
+     "deficitPct": 6.4,
+     "dettePct": 131.9
     },
     {
      "annee": 2031,
-     "deficitPct": 6.6,
-     "dettePct": 134.9
+     "deficitPct": 6.5,
+     "dettePct": 134.7
     },
     {
      "annee": 2032,
-     "deficitPct": 6.7,
-     "dettePct": 137.9
+     "deficitPct": 6.6,
+     "dettePct": 137.6
     }
    ],
    "effets2032": {
@@ -1906,9 +1922,9 @@
     "detaille": 27
    },
    "deficit2032": 6.7,
-   "dette2032": 137,
+   "dette2032": 136.8,
    "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 135.7,
+   "dette2032Promesses": 135.5,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -1929,7 +1945,7 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.2,
+     "deficitPct": 6.1,
      "dettePct": 125.7
     },
     {
@@ -1939,18 +1955,18 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.4,
-     "dettePct": 131.2
+     "deficitPct": 6.3,
+     "dettePct": 131
     },
     {
      "annee": 2031,
      "deficitPct": 6.5,
-     "dettePct": 134
+     "dettePct": 133.9
     },
     {
      "annee": 2032,
      "deficitPct": 6.7,
-     "dettePct": 137
+     "dettePct": 136.8
     }
    ],
    "effets2032": {
@@ -2314,7 +2330,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse à nouveau toute primaire de la droite et du centre (« Je n'y participerai pas. Point. », La Tribune Dimanche, 15 novembre 2026), tout en acceptant de discuter avec Gérard Larcher d'un rassemblement",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -2323,9 +2339,9 @@
     "detaille": null
    },
    "deficit2032": 7.3,
-   "dette2032": 141.1,
-   "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 138.3,
+   "dette2032": 140.9,
+   "deficit2032Promesses": 6.5,
+   "dette2032Promesses": 138.1,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -2342,32 +2358,32 @@
     {
      "annee": 2027,
      "deficitPct": 7.1,
-     "dettePct": 123.5
+     "dettePct": 123.4
     },
     {
      "annee": 2028,
-     "deficitPct": 7,
-     "dettePct": 127.5
+     "deficitPct": 6.9,
+     "dettePct": 127.4
     },
     {
      "annee": 2029,
      "deficitPct": 6.9,
-     "dettePct": 131.1
+     "dettePct": 131
     },
     {
      "annee": 2030,
      "deficitPct": 7,
-     "dettePct": 134.3
+     "dettePct": 134.2
     },
     {
      "annee": 2031,
-     "deficitPct": 7.2,
-     "dettePct": 137.7
+     "deficitPct": 7.1,
+     "dettePct": 137.5
     },
     {
      "annee": 2032,
      "deficitPct": 7.3,
-     "dettePct": 141.1
+     "dettePct": 140.9
     }
    ],
    "effets2032": {
@@ -2624,6 +2640,10 @@
     {
      "t": "Édouard Philippe, programme en ligne, page « Finances publiques » (mise à jour du 18 novembre 2026) : « près de 150 milliards d'économies »",
      "u": "https://www.edouardphilippe.fr/programme/comptes-publics"
+    },
+    {
+     "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
+     "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
@@ -2825,9 +2845,9 @@
     "detaille": null
    },
    "deficit2032": 7.5,
-   "dette2032": 139.7,
+   "dette2032": 139.5,
    "deficit2032Promesses": 7.2,
-   "dette2032Promesses": 138.2,
+   "dette2032Promesses": 137.9,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -2844,32 +2864,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.3,
-     "dettePct": 122.8
+     "dettePct": 122.7
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
-     "dettePct": 125.5
+     "deficitPct": 6.3,
+     "dettePct": 125.4
     },
     {
      "annee": 2029,
      "deficitPct": 6.7,
-     "dettePct": 128.6
+     "dettePct": 128.5
     },
     {
      "annee": 2030,
-     "deficitPct": 7,
-     "dettePct": 132.1
+     "deficitPct": 6.9,
+     "dettePct": 132
     },
     {
      "annee": 2031,
-     "deficitPct": 7.3,
-     "dettePct": 135.8
+     "deficitPct": 7.2,
+     "dettePct": 135.6
     },
     {
      "annee": 2032,
      "deficitPct": 7.5,
-     "dettePct": 139.7
+     "dettePct": 139.5
     }
    ],
    "effets2032": {
@@ -3203,6 +3223,14 @@
     },
     "russie": [
      {
+      "date": "2026-11-29",
+      "fait": "Sur TF1, Raphaël Glucksmann appelle à utiliser les « 210 milliards d'euros d'avoirs publics russes » gelés pour soutenir l'Ukraine.",
+      "source": {
+       "t": "Route nationale 2027 — TF1 Info, 29 novembre 2026",
+       "u": "https://www.tf1info.fr/politique/elections/presidentielle/video-route-nationale-2027-moi-je-ne-veux-pas-de-la-gauche-brutale-raphael-glucksmann-prend-la-route-avec-anne-claire-coudray-2478816.html"
+      }
+     },
+     {
       "date": "2026-05-26",
       "fait": "Dans son livre « Nous avons encore envie », il dénonce le « déni » de ceux qui refusent de voir la menace de la Russie de Vladimir Poutine.",
       "source": {
@@ -3264,7 +3292,7 @@
    "parti": "Les Écologistes",
    "sigle": "ÉCO",
    "horsCourse": false,
-   "statutCandidature": "Candidate ; s'est dite prête à travailler à une coalition avec La France insoumise, à quoi Jean-Luc Mélenchon a répondu « ça devrait pouvoir se faire » (RTL, 19 novembre 2026) ; les adhérents votent du 10 au 13 décembre 2026",
+   "statutCandidature": "Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Amendements chiffrés au budget 2027, pas de chiffrage présidentiel",
@@ -3273,9 +3301,9 @@
     "detaille": null
    },
    "deficit2032": 7.7,
-   "dette2032": 140.4,
-   "deficit2032Promesses": 7.6,
-   "dette2032Promesses": 139.9,
+   "dette2032": 140.2,
+   "deficit2032Promesses": 7.5,
+   "dette2032Promesses": 139.7,
    "effetNet2032": -10.5,
    "effetNet2032Promesses": -6.6,
    "trajectoire": [
@@ -3292,32 +3320,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.3,
-     "dettePct": 122.7
+     "dettePct": 122.6
     },
     {
      "annee": 2028,
      "deficitPct": 6.4,
-     "dettePct": 125.4
+     "dettePct": 125.3
     },
     {
      "annee": 2029,
      "deficitPct": 6.8,
-     "dettePct": 128.6
+     "dettePct": 128.5
     },
     {
      "annee": 2030,
-     "deficitPct": 7.2,
-     "dettePct": 132.4
+     "deficitPct": 7.1,
+     "dettePct": 132.2
     },
     {
      "annee": 2031,
      "deficitPct": 7.4,
-     "dettePct": 136.3
+     "dettePct": 136.2
     },
     {
      "annee": 2032,
      "deficitPct": 7.7,
-     "dettePct": 140.4
+     "dettePct": 140.2
     }
    ],
    "effets2032": {
@@ -3524,6 +3552,10 @@
     {
      "t": "« Ça devrait pouvoir se faire » : Jean-Luc Mélenchon salue la main tendue de Marine Tondelier — RTL, 19 novembre 2026",
      "u": "https://www.rtl.fr/actu/politique/ca-devrait-pouvoir-se-faire-jean-luc-melenchon-salue-la-main-tendue-par-marine-tondelier-pour-la-presidentielle-plutot-une-bonne-nouvelle-7900698435"
+    },
+    {
+     "t": "Que contient l'accord entre La France insoumise et Les Écologistes ? — franceinfo, 1er décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-marine-tondelier.html",
@@ -3658,6 +3690,14 @@
     },
     "russie": [
      {
+      "date": "2026-11-30",
+      "fait": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient, condamne l'invasion de l'Ukraine et affirme que « l'agression russe menace la paix en Europe ».",
+      "source": {
+       "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+       "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      }
+     },
+     {
       "date": "2025-10-05",
       "fait": "Le Conseil fédéral des Écologistes qualifie l'invasion de l'Ukraine de « violation flagrante du droit international » et évoque la « menace existentielle que fait peser la Russie de Poutine » sur la sécurité européenne.",
       "source": {
@@ -3710,9 +3750,9 @@
     "detaille": null
    },
    "deficit2032": 7.1,
-   "dette2032": 138.3,
+   "dette2032": 138.1,
    "deficit2032Promesses": 7.1,
-   "dette2032Promesses": 138.3,
+   "dette2032Promesses": 138.1,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -3738,23 +3778,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.5,
-     "dettePct": 128.3
+     "deficitPct": 6.4,
+     "dettePct": 128.2
     },
     {
      "annee": 2030,
-     "deficitPct": 6.7,
-     "dettePct": 131.5
+     "deficitPct": 6.6,
+     "dettePct": 131.4
     },
     {
      "annee": 2031,
      "deficitPct": 6.9,
-     "dettePct": 134.8
+     "dettePct": 134.6
     },
     {
      "annee": 2032,
      "deficitPct": 7.1,
-     "dettePct": 138.3
+     "dettePct": 138.1
     }
    ],
    "effets2032": {
@@ -4030,7 +4070,7 @@
    "parti": "Nouvelle Énergie",
    "sigle": "NE",
    "horsCourse": false,
-   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réclame une primaire de la droite et en accepte le principe proposé par Bruno Retailleau (10 novembre 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR de la Droite républicaine plutôt que Bruno Retailleau (26 novembre 2026)",
+   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "200 Md€ d'économies d'ici 2032",
@@ -4038,10 +4078,10 @@
     "revendique": 200,
     "detaille": 2.5
    },
-   "deficit2032": 6.7,
-   "dette2032": 137.6,
+   "deficit2032": 6.6,
+   "dette2032": 137.4,
    "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 137.4,
+   "dette2032Promesses": 137.2,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -4062,28 +4102,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
+     "deficitPct": 6.3,
      "dettePct": 126.4
     },
     {
      "annee": 2029,
      "deficitPct": 6.3,
-     "dettePct": 129.3
+     "dettePct": 129.2
     },
     {
      "annee": 2030,
      "deficitPct": 6.4,
-     "dettePct": 131.9
+     "dettePct": 131.8
     },
     {
      "annee": 2031,
      "deficitPct": 6.5,
-     "dettePct": 134.7
+     "dettePct": 134.5
     },
     {
      "annee": 2032,
-     "deficitPct": 6.7,
-     "dettePct": 137.6
+     "deficitPct": 6.6,
+     "dettePct": 137.4
     }
    ],
    "effets2032": {
@@ -4297,6 +4337,10 @@
     {
      "t": "franceinfo — Huit députés LR annoncent leur soutien à David Lisnard, 26 novembre 2026",
      "u": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html"
+    },
+    {
+     "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
+     "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-david-lisnard.html",
@@ -4491,10 +4535,10 @@
     "revendique": 280,
     "detaille": 90
    },
-   "deficit2032": 6.5,
-   "dette2032": 136.8,
+   "deficit2032": 6.4,
+   "dette2032": 136.6,
    "deficit2032Promesses": 5.2,
-   "dette2032Promesses": 132.1,
+   "dette2032Promesses": 131.9,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -4510,13 +4554,13 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.3,
+     "deficitPct": 6.2,
      "dettePct": 123
     },
     {
      "annee": 2028,
      "deficitPct": 6.2,
-     "dettePct": 125.8
+     "dettePct": 125.7
     },
     {
      "annee": 2029,
@@ -4525,18 +4569,18 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.3,
-     "dettePct": 131.3
+     "deficitPct": 6.2,
+     "dettePct": 131.2
     },
     {
      "annee": 2031,
-     "deficitPct": 6.4,
-     "dettePct": 134
+     "deficitPct": 6.3,
+     "dettePct": 133.9
     },
     {
      "annee": 2032,
-     "deficitPct": 6.5,
-     "dettePct": 136.8
+     "deficitPct": 6.4,
+     "dettePct": 136.6
     }
    ],
    "effets2032": {
@@ -4902,7 +4946,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-11-27",
+  "date": "2026-12-01",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0.",
   "axes": {
    "europe": {

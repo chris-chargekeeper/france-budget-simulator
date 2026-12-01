@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.74,
+          "date": "2026-11-27",
+          "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-11-27"
+        },
         {
           "valeur": 4.75,
           "date": "2026-11-26",
@@ -100,12 +105,12 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.74,
-      "date": "2026-11-27",
-      "detail": "TEC 10 de la Banque de France à 4,741 % le 27 novembre (4,745 % le 26).",
+      "valeur": 4.67,
+      "date": "2026-12-01",
+      "detail": "TEC 10 de la Banque de France à 4,669 % le 1er décembre (4,651 % le 30 novembre, 4,741 % le 27).",
       "source": {
-        "t": "Banque de France — indices obligataires TEC du 27 novembre 2026",
-        "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-11-27"
+        "t": "Banque de France — indices obligataires TEC du 1er décembre 2026",
+        "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01"
       },
       "hypothese": "rmkt",
       "bornes": [
@@ -119,6 +124,11 @@
       "unite": "pb",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 145.1,
+          "date": "2026-11-27",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
         {
           "valeur": 149.5,
           "date": "2026-11-26",
@@ -205,9 +215,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 145.1,
-      "date": "2026-11-27",
-      "detail": "OAT 10 ans 4,74 %, Bund 3,29 % : écart de 145,1 pb à la clôture du 27 novembre (149,5 pb le 26).",
+      "valeur": 138.9,
+      "date": "2026-12-01",
+      "detail": "OAT 10 ans 4,67 %, Bund 3,28 % : écart de 138,9 pb le 1er décembre (139,1 pb le 30 novembre, 145,1 pb le 27).",
       "source": {
         "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -368,17 +378,22 @@
       "groupe": "finances",
       "historique": [
         {
+          "valeur": 5.2,
+          "date": "2026-11-20",
+          "u": "https://www.senat.fr/cra/s20261120/s20261120_0.html#par_441"
+        },
+        {
           "valeur": 5.0,
           "date": "2026-10-01",
           "u": "https://www.france24.com/fr/france/20261001-budget-2027-le-gouvernement-d%C3%A9voile-son-projet-sous-la-pression-des-march%C3%A9s"
         }
       ],
-      "valeur": 5.2,
-      "date": "2026-11-20",
-      "detail": "Solde public 2027 actualisé par le Gouvernement au Sénat (amendement I-3070 à l'article liminaire du PLF, adopté) après les votes du PLFG 2026 et du PLFSS 2027 : « dégradé, à moins 5,2 % du PIB », contre 5,0 % au dépôt du PLF le 1er octobre. La Commission européenne prévoit 5,4 % à politique inchangée (17 novembre).",
+      "valeur": 5.1,
+      "date": "2026-11-29",
+      "detail": "Solde public 2027 actualisé par le Gouvernement après les votes du Sénat (amendement A-15 à l'article liminaire du PLF, adopté) : « moins 5,1 % du PIB », contre 5,2 % le 20 novembre et 5,0 % au dépôt. Le ministre dit obsolètes les hypothèses macroéconomiques de septembre et annonce de nouvelles prévisions avant la fin des débats. La Commission européenne prévoit 5,4 % à politique inchangée (17 novembre).",
       "source": {
-        "t": "Sénat, compte rendu analytique du 20 novembre 2026, PLF 2027, article liminaire (David Amiel, ministre de l'action et des comptes publics)",
-        "u": "https://www.senat.fr/cra/s20261120/s20261120_0.html#par_441"
+        "t": "Sénat, compte rendu analytique du 29 novembre 2026, PLF 2027, article liminaire (David Amiel)",
+        "u": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_238"
       },
       "bornes": [
         0,

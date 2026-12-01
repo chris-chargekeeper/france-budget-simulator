@@ -1,0 +1,703 @@
+{
+  "patch": {
+    "_comment": "Relève du 1er décembre 2026 au soir (couvre les 29 et 30 novembre et le 1er décembre).",
+    "releve": "2026-12-01",
+    "annonces": [
+      {
+        "date": "2026-11-29",
+        "parti": null,
+        "qui": null,
+        "fonction": "Sénat (vote sur la première partie, scrutin public n° 209)",
+        "media": "Sénat, séance du 29 novembre 2026, PLF 2027",
+        "quoi": "Le Sénat adopte la première partie du PLF 2027 par 194 voix contre 119 : LR (120 pour sur 124) et l'Union centriste (58 sur 63) pour ; socialistes, communistes, écologistes et les 15 sénateurs RN (UNT) contre ; les 14 Indépendants et 14 des 18 RDSE s'abstiennent. En seconde délibération, le Sénat renonce à fiscaliser les indemnités journalières d'ALD (339 voix contre 3) et à supprimer la demi-part des parents ayant élevé seuls un enfant (337 contre 4).",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.senat.fr/scrutin-public/2026/scr2026-209.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Vote de groupes sénatoriaux, pas de candidats. Compte rendu : https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_375"
+      },
+      {
+        "date": "2026-11-29",
+        "parti": null,
+        "qui": "David Amiel",
+        "fonction": "Ministre de l'action et des comptes publics",
+        "media": "Sénat, séance du 29 novembre 2026, PLF 2027 (article liminaire)",
+        "quoi": "Déclare obsolètes les hypothèses macroéconomiques de septembre du projet de budget : le recul du PIB au troisième trimestre pèsera sur 2026 et 2027, de nouvelles prévisions seront publiées avant la fin des débats et des efforts supplémentaires seront nécessaires pour tenir 5 % de déficit.",
+        "verbatim": "Oui, monsieur de Montgolfier, les hypothèses macroéconomiques de septembre sont obsolètes.",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_255",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Parole du Gouvernement, qui n'engage aucun candidat suivi."
+      },
+      {
+        "date": "2026-11-29",
+        "parti": "lr",
+        "qui": "Christine Lavarde",
+        "fonction": "Rapporteure générale LR de la commission des finances du Sénat ; vote du groupe LR",
+        "media": "Sénat, séance du 29 novembre 2026, PLF 2027 (seconde délibération, article 2)",
+        "quoi": "Fait rejeter l'amendement A-5 du Gouvernement qui portait de 7 500 à 10 000 € par an le plafond d'exonération d'impôt sur le revenu des heures supplémentaires pour 2026 et 2027 : scrutin public n° 205 (30 pour, 314 contre), groupe LR 0 pour, 121 contre. Le coût de 28 M€ est cité en séance par des sénateurs, pas par elle.",
+        "verbatim": "C'est une niche fiscale et un effet d'aubaine",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.senat.fr/scrutin-public/2026/scr2026-205.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le vote porte sur l'impôt sur le revenu ; Bruno Retailleau promettait le 22 novembre une exonération de charges dès la première heure supplémentaire : ce n'est pas le même prélèvement, la comparaison reste partielle. Compte rendu : https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_120"
+      },
+      {
+        "date": "2026-11-29",
+        "parti": "eco",
+        "qui": "Thomas Dossus",
+        "fonction": "Sénateur écologiste (groupe GEST), pas porte-parole de la campagne de Marine Tondelier",
+        "media": "Sénat, séance du 29 novembre 2026, PLF 2027 (explications de vote)",
+        "quoi": "Chiffre à 15 Md€ les recettes nouvelles proposées par le groupe écologiste au Sénat sur le PLF 2027 ; le groupe vote contre la première partie (15 contre). Proposition du groupe, rattachée au parti avec prudence.",
+        "verbatim": "Nous proposions 15 milliards d'euros de recettes nouvelles pour redresser les comptes tout en finançant les investissements nécessaires.",
+        "mesure": null,
+        "montant": 15,
+        "type": "recette",
+        "source": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_346",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Marine Tondelier n'a pas publié de programme chiffré ; le total n'est pas ventilé par mesure en séance."
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "qui": "Manon Bouquin",
+        "fonction": "Sénatrice RN, groupe UNT, première signataire de l'amendement II-968 (cosigné par Edwige Diaz)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Écologie",
+        "quoi": "Réduit de 5,6 Md€ les crédits de soutien aux énergies renouvelables électriques (7,3 Md€ prévus en 2027), « montant correspondant à l'économie attendue par le contre-budget du Rassemblement National pour 2027 » selon l'objet, avec moratoire sur l'éolien et le photovoltaïque subventionnés et renégociation des contrats en cours ; rejeté.",
+        "verbatim": "Nous réduisons de 5,6 milliards d'euros les crédits de soutien aux énergies renouvelables électriques.",
+        "mesure": null,
+        "montant": 5.6,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-968.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Poste absent du scénario RN tel que relevé. L'objet ne laisse que 1,78 Md€ de crédits tout en disant respecter les engagements contractuels ; le rapporteur spécial (LR) juge que « le coût juridique de la renégociation serait plus élevé ». Compte rendu : https://www.senat.fr/cra/s20261130/s20261130_mono.html#par_928"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "qui": "Manon Bouquin",
+        "fonction": "Sénatrice RN, groupe UNT (amendement II-724 de Joshua Hochart et du groupe, cosigné par Edwige Diaz)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Travail, emploi",
+        "quoi": "Retire 630 M€ de crédits aux agences régionales de santé en vue de leur suppression et du transfert de leur coordination aux préfets ; rejeté. Six amendements RN sur les opérateurs de la mission minorent en tout 700 M€ de crédits selon elle.",
+        "verbatim": "Notre amendement minore de 630 millions d'euros les crédits des ARS en vue de leur suppression",
+        "mesure": "agences",
+        "montant": 0.63,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-724.html",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "qui": "Manon Bouquin",
+        "fonction": "Sénatrice RN, groupe UNT, première signataire de l'amendement II-960 (cosigné par Edwige Diaz)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Écologie",
+        "quoi": "Retire 227 M€ de crédits à l'Ademe en vue de sa suppression à terme ; un amendement voisin (II-957) reprend ses missions essentielles au ministère avec environ 26 % de son budget ; rejetés.",
+        "verbatim": "Nous demandons la diminution des crédits de l'Ademe, dans la perspective de sa suppression.",
+        "mesure": "agences",
+        "montant": 0.227,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-960.html",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "qui": "Manon Bouquin",
+        "fonction": "Sénatrice RN, groupe UNT (amendement II-729 de Joshua Hochart et du groupe, cosigné par Edwige Diaz)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Travail, emploi",
+        "quoi": "Crée un programme de 700 M€ pour la gratuité du permis de conduire des jeunes au casier judiciaire vierge, coût inscrit au contre-budget RN selon l'objet, gagé sur les aides à l'apprentissage (supérieur et grandes entreprises) ; rejeté.",
+        "verbatim": "Nous créons un programme doté de 700 millions d'euros pour les jeunes d'une classe d'âge au casier judiciaire vierge.",
+        "mesure": null,
+        "montant": 0.7,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-729.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Dépense sans ligne dans le scénario RN ; Marine Le Pen redisait la mesure le 28 novembre sans la chiffrer et promettait le 16 une hausse de la rémunération des apprentis, alors que l'amendement est gagé sur les aides à l'apprentissage (le groupe demande la levée du gage). Compte rendu : https://www.senat.fr/cra/s20261130/s20261130_mono.html#par_423"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "qui": "Manon Bouquin",
+        "fonction": "Sénatrice RN, groupe UNT, première signataire de l'amendement II-958 (cosigné par Edwige Diaz)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Écologie",
+        "quoi": "Transforme le fonds vert en « fonds de prévention et d'adaptation aux risques climatiques » doté de 600 M€ d'autorisations d'engagement, dont 100 M€ supplémentaires prévus par le contre-budget de Marine Le Pen selon l'objet, pris sur le soutien aux énergies renouvelables ; rejeté.",
+        "verbatim": "Nous voulons transformer le fonds vert en un fonds de prévention et d'adaptation aux risques climatiques, doté de 600 millions d'euros",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-958.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Les 100 M€ viennent de l'objet de l'amendement, pas de l'oral ; 297 M€ seulement en crédits de paiement 2027. Poste absent du scénario RN. Compte rendu : https://www.senat.fr/cra/s20261130/s20261130_mono.html#par_816"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "lr",
+        "qui": "Mathieu Darnaud",
+        "fonction": "Président du groupe LR au Sénat, premier signataire de l'amendement II-942 rect., défendu par Pauline Martin (Bruno Retailleau n'en est pas signataire)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Écologie",
+        "quoi": "Réduit de 190 M€ les crédits de l'Ademe (155 M€) et de l'Office français de la biodiversité (35 M€) ; adopté au scrutin public n° 212 (210 pour, 130 contre ; LR 122 pour, RN 15 pour, gauche contre), avis défavorable du Gouvernement.",
+        "verbatim": "Nous minorons de 190 millions d'euros les crédits de l'Ademe et de l'OFB.",
+        "mesure": "agences",
+        "montant": 0.19,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-942.html",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "lr",
+        "qui": "Jean-François Husson",
+        "fonction": "Sénateur LR, premier signataire des amendements II-945 rect. et II-944 rect. ter (cosignés par Mathieu Darnaud, président du groupe)",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Travail, emploi",
+        "quoi": "Réduit de 250 M€ la subvention à France Travail ; adopté au scrutin public n° 211 (196 pour, 112 contre ; LR 123 pour, RN 15 abstentions, socialistes et écologistes contre). Son amendement qui réduisait de 75 % les aides à l'embauche d'apprentis de niveau licence et master (150 M€ en 2027, 400 M€ en année pleine) est rejeté au scrutin n° 210 (145 pour, 179 contre), malgré 117 voix LR et 15 RN.",
+        "verbatim": "Nous réduisons de 250 millions d'euros la subvention pour charges de service public à France Travail.",
+        "mesure": null,
+        "montant": 0.25,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-945.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Opérateur non identifié dans les 7,5 Md€ d'agences du plan LR. Sur l'apprentissage, l'amendement rejeté baisse des aides que Bruno Retailleau voulait ramener à 6 000 € par apprenti (22 novembre)."
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "ps",
+        "qui": "Yannick Jadot",
+        "fonction": "Sénateur écologiste (groupe GEST), membre du comité politique de Raphaël Glucksmann ; premier signataire de l'amendement II-584, déposé au nom du groupe écologiste",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Écologie",
+        "quoi": "Porte le chèque énergie à 500 € pour 6 millions de ménages dès 2027, soit 2,3 Md€ de plus pour atteindre 3 Md€ (700 M€ prévus au PLF) ; rejeté.",
+        "verbatim": "Réévaluons le chèque énergie à 500 euros pour les 6 millions de familles qui sont immédiatement ciblées.",
+        "mesure": null,
+        "montant": 2.3,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-584.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Même paramètre que le chèque de 500 € pour 6 millions de familles promis par Raphaël Glucksmann le 9 novembre, alors sans coût ; mais l'amendement est celui du groupe écologiste, pas de la campagne, qui n'a pas publié de chiffrage, et il est gagé sur le soutien aux énergies renouvelables. Compte rendu : https://www.senat.fr/cra/s20261130/s20261130_mono.html#par_1233"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "ps",
+        "qui": "Patrick Kanner",
+        "fonction": "Président du groupe socialiste au Sénat ; amendement II-834 rect. d'Alexandre Ouizille, directeur de campagne de Raphaël Glucksmann, et du groupe",
+        "media": "Sénat, séance du 30 novembre 2026, PLF 2027, mission Travail, emploi",
+        "quoi": "Rétablit à son niveau de 2026 la subvention à France Travail (1 163 M€ au lieu de 952 M€), soit 211 M€ de plus ; tombé après l'adoption de la baisse de 250 M€ proposée par LR.",
+        "verbatim": "Cet amendement rétablit la subvention de l'État à France Travail à son niveau de 2026, soit une majoration de 211 millions d'euros des crédits inscrits au PLF.",
+        "mesure": null,
+        "montant": 0.211,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-834.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Raphaël Glucksmann n'a pas publié de chiffrage. Compte rendu : https://www.senat.fr/cra/s20261130/s20261130_mono.html#par_284"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "eco",
+        "qui": null,
+        "fonction": "Les Écologistes (projet d'accord avec La France insoumise)",
+        "media": "Projet d'accord de coalition, 30 novembre 2026",
+        "quoi": "Le projet d'accord LFI–Écologistes, soumis au vote des adhérents écologistes du 10 au 13 décembre, prévoit le Smic à 1 700 € net, +10 % du point d'indice, l'abrogation de la réforme Borne puis la retraite à 60 ans avec 40 annuités, et une garantie d'autonomie de 1 337 € par mois d'abord pour les jeunes. Aucun coût en milliards n'est donné.",
+        "verbatim": "Très vite, nous déciderons aussi d'une augmentation de 10 % du point d'indice pour les fonctionnaires.",
+        "mesure": "pointindice10",
+        "montant": null,
+        "type": "depense",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Projet non encore ratifié ; l'accord complète les programmes respectifs et ne chiffre rien."
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "lfi",
+        "qui": null,
+        "fonction": "La France insoumise (projet d'accord avec Les Écologistes)",
+        "media": "Projet d'accord de coalition, 30 novembre 2026",
+        "quoi": "Même projet d'accord : Smic à 1 700 € net, +10 % du point d'indice, retraite à 60 ans avec 40 annuités ; sur l'Europe, ressources propres accrues et budget de l'UE à 2 % du PIB en 2035. Aucun coût en milliards.",
+        "verbatim": "notre gouvernement fera aussi des propositions pour augmenter ses ressources propres et atteindre un budget européen de 2 % du PIB en 2035",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "En tension avec l'amendement du sénateur LFI Amard du 20 novembre, qui réduisait la contribution française au budget de l'UE de 30,9 à 25,3 Md€ ; budget de l'Union et contribution nationale ne se confondent pas, la contradiction n'est pas mécanique."
+      },
+      {
+        "date": "2026-11-29",
+        "parti": "ps",
+        "qui": "Raphaël Glucksmann",
+        "fonction": "Candidat PS – Place publique",
+        "media": "TF1, Route nationale 2027, 29 novembre 2026",
+        "quoi": "Redit la baisse de la CSG sur les salaires, financée par une taxe sur le 1 % des plus grandes successions ; aucun montant.",
+        "verbatim": "une taxe sur les méga-héritages, sur les 1% des plus grandes successions en France",
+        "mesure": "csgbaisse",
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/video-route-nationale-2027-moi-je-ne-veux-pas-de-la-gauche-brutale-raphael-glucksmann-prend-la-route-avec-anne-claire-coudray-2478816.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme chiffré publié ; même proposition que les 14 et 16 novembre, sans rendement énoncé."
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "ps",
+        "qui": "Olivier Faure",
+        "fonction": "Premier secrétaire du PS",
+        "media": "8h30 franceinfo, 30 novembre 2026",
+        "quoi": "Veut défendre la taxe Zucman à Matignon. Il affirme qu'il manque chaque année entre 70 et 90 milliards d'euros dans les caisses de l'État, sans donner de rendement de la taxe.",
+        "verbatim": "Nous avons une dette abyssale, un déficit qu'on n'arrive pas à tordre parce qu'il nous manque chaque année entre 70 et 90 milliards d'euros",
+        "mesure": "zucman",
+        "montant": null,
+        "type": "recette",
+        "source": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/legislatives-en-espagne-budget-presidentielle-le-8h30-franceinfo-d-olivier-faure_8284076.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Les 70 à 90 Md€ sont un manque à gagner allégué, pas un rendement. Il parle pour le PS ; le candidat n'a pas publié de programme chiffré."
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "qui": "Jordan Bardella",
+        "fonction": "Président du RN",
+        "media": "Martinique La 1ère, 30 novembre 2026",
+        "quoi": "Redit la suppression de l'octroi de mer (sauf produits concurrençant la production locale), évalué à 1,8 Md€ et compensé « à l'euro près ».",
+        "verbatim": "Nous proposons, avec Marine Le Pen, de supprimer cet octroi de mer. Sauf sur les produits qui concurrencent la production locale",
+        "mesure": null,
+        "montant": 1.8,
+        "type": "depense",
+        "source": "https://la1ere.franceinfo.fr/martinique/video-vie-chere-insecurite-agriculture-les-principales-propositions-de-jordan-bardella-pour-la-martinique-1763186.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Répétition de l'annonce du 27 novembre (même montant), à ne pas additionner ; dépense sans ligne dans le scénario RN."
+      }
+    ],
+    "partis": {
+      "eco": {
+        "statutCandidature": "Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature",
+        "source": {
+          "t": "Que contient l'accord entre La France insoumise et Les Écologistes ? — franceinfo, 1er décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
+        }
+      },
+      "lfi": {
+        "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre",
+        "source": {
+          "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+          "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+        }
+      },
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
+        "source": {
+          "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
+          "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        }
+      },
+      "ne": {
+        "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
+        "source": {
+          "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
+          "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.67,
+        "date": "2026-12-01",
+        "detail": "TEC 10 de la Banque de France à 4,669 % le 1er décembre (4,651 % le 30 novembre, 4,741 % le 27).",
+        "source": {
+          "t": "Banque de France — indices obligataires TEC du 1er décembre 2026",
+          "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01"
+        }
+      },
+      "spread": {
+        "valeur": 138.9,
+        "date": "2026-12-01",
+        "detail": "OAT 10 ans 4,67 %, Bund 3,28 % : écart de 138,9 pb le 1er décembre (139,1 pb le 30 novembre, 145,1 pb le 27).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      },
+      "deficit27": {
+        "valeur": 5.1,
+        "date": "2026-11-29",
+        "detail": "Solde public 2027 actualisé par le Gouvernement après les votes du Sénat (amendement A-15 à l'article liminaire du PLF, adopté) : « moins 5,1 % du PIB », contre 5,2 % le 20 novembre et 5,0 % au dépôt. Le ministre dit obsolètes les hypothèses macroéconomiques de septembre et annonce de nouvelles prévisions avant la fin des débats. La Commission européenne prévoit 5,4 % à politique inchangée (17 novembre).",
+        "source": {
+          "t": "Sénat, compte rendu analytique du 29 novembre 2026, PLF 2027, article liminaire (David Amiel)",
+          "u": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_238"
+        }
+      }
+    },
+    "sondages": [
+      {
+        "institut": "Ifop-Fiducial",
+        "commanditaire": "LCI, Le Figaro et Sud Radio",
+        "terrain_debut": "2026-11-27",
+        "terrain_fin": "2026-11-30",
+        "date": "2026-12-01",
+        "echantillon": 1694,
+        "hypothese": "Hypothèse avec quatre candidats de la droite et du centre (Attal, Philippe, Retailleau, Lisnard), sans Teddy Riner",
+        "scores": {
+          "rn": 35,
+          "lfi": 17.5,
+          "lr": 3,
+          "ren": 3.5,
+          "hor": 8,
+          "ps": 8,
+          "eco": 2,
+          "ne": 15,
+          "rec": 2
+        },
+        "source": {
+          "t": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, Baromètre de l'élection présidentielle, vague 8, rapport FD n° 122961, décembre 2026",
+          "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
+        }
+      },
+      {
+        "institut": "Cluster17",
+        "commanditaire": "Politico",
+        "terrain_debut": "2026-11-24",
+        "terrain_fin": "2026-11-26",
+        "date": "2026-11-30",
+        "echantillon": 1534,
+        "hypothese": "Hypothèse 2 (scénario « classique », 13 candidats, avec Attal, Philippe, Retailleau, Lisnard, Villepin)",
+        "scores": {
+          "rn": 29,
+          "lfi": 21,
+          "lr": 5.5,
+          "ren": 2.5,
+          "hor": 8.5,
+          "ps": 10,
+          "eco": 2,
+          "ne": 11,
+          "rec": 2.5
+        },
+        "source": {
+          "t": "Cluster17 pour Politico, intentions de vote présidentielle 2027, novembre 2026 (notice Commission des sondages n° 10404)",
+          "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430"
+        }
+      }
+    ],
+    "europe": {
+      "positions": [
+        {
+          "candidat": "lfi",
+          "axe": "ukraine",
+          "critere": "sanctions",
+          "position": "maintenir",
+          "texte": "Le projet d'accord avec les Écologistes (30 novembre 2026) prévoit de poursuivre les sanctions, en visant d'abord les oligarques et la saisie de leurs avoirs.",
+          "citation": "Nous poursuivrons les sanctions contre la Russie ciblant en premier lieu les oligarques, notamment par la saisie de leurs avoirs dans le respect du droit international",
+          "source": {
+            "t": "Projet d'accord LFI–Écologistes — melenchon2027.fr",
+            "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+            "d": "2026-11-30"
+          },
+          "evolution": "En mai 2026, le groupe LFI jugeait « illicite » la saisie des avoirs de la Banque centrale de Russie (amendement n° 2 à la proposition de loi n° 2756)."
+        }
+      ],
+      "russie": [
+        {
+          "candidat": "lfi",
+          "date": "2026-11-30",
+          "fait": "Le projet d'accord avec les Écologistes réaffirme la condamnation de l'invasion de l'Ukraine par la Russie et l'intangibilité des frontières de l'Ukraine.",
+          "source": {
+            "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+            "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+          }
+        },
+        {
+          "candidat": "eco",
+          "date": "2026-11-30",
+          "fait": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient, condamne l'invasion de l'Ukraine et affirme que « l'agression russe menace la paix en Europe ».",
+          "source": {
+            "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
+            "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+          }
+        },
+        {
+          "candidat": "ps",
+          "date": "2026-11-29",
+          "fait": "Sur TF1, Raphaël Glucksmann appelle à utiliser les « 210 milliards d'euros d'avoirs publics russes » gelés pour soutenir l'Ukraine.",
+          "source": {
+            "t": "Route nationale 2027 — TF1 Info, 29 novembre 2026",
+            "u": "https://www.tf1info.fr/politique/elections/presidentielle/video-route-nationale-2027-moi-je-ne-veux-pas-de-la-gauche-brutale-raphael-glucksmann-prend-la-route-avec-anne-claire-coudray-2478816.html"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-01",
+    "applique": "2026-12-01",
+    "ajouts": [
+      {
+        "date": "2026-11-29",
+        "parti": null,
+        "quoi": "Le Sénat adopte la première partie du PLF 2027 par 194 voix contre 119 : LR (120 pour sur 124) et l'Union centriste (58 sur 63) pour ; socialistes, communistes, écologistes et les 15 sénateurs RN (UNT) contre ; les 14 Indépendants et 14 des 18 RDSE s'abstiennent. En seconde délibération, le Sénat renonce à fiscaliser les indemnités journalières d'ALD (339 voix contre 3) et à supprimer la demi-part des parents ayant élevé seuls un enfant (337 contre 4).",
+        "source": "https://www.senat.fr/scrutin-public/2026/scr2026-209.html"
+      },
+      {
+        "date": "2026-11-29",
+        "parti": null,
+        "quoi": "Déclare obsolètes les hypothèses macroéconomiques de septembre du projet de budget : le recul du PIB au troisième trimestre pèsera sur 2026 et 2027, de nouvelles prévisions seront publiées avant la fin des débats et des efforts supplémentaires seront nécessaires pour tenir 5 % de déficit.",
+        "source": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_255"
+      },
+      {
+        "date": "2026-11-29",
+        "parti": "lr",
+        "quoi": "Fait rejeter l'amendement A-5 du Gouvernement qui portait de 7 500 à 10 000 € par an le plafond d'exonération d'impôt sur le revenu des heures supplémentaires pour 2026 et 2027 : scrutin public n° 205 (30 pour, 314 contre), groupe LR 0 pour, 121 contre. Le coût de 28 M€ est cité en séance par des sénateurs, pas par elle.",
+        "source": "https://www.senat.fr/scrutin-public/2026/scr2026-205.html"
+      },
+      {
+        "date": "2026-11-29",
+        "parti": "eco",
+        "quoi": "Chiffre à 15 Md€ les recettes nouvelles proposées par le groupe écologiste au Sénat sur le PLF 2027 ; le groupe vote contre la première partie (15 contre). Proposition du groupe, rattachée au parti avec prudence.",
+        "source": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_346"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "quoi": "Réduit de 5,6 Md€ les crédits de soutien aux énergies renouvelables électriques (7,3 Md€ prévus en 2027), « montant correspondant à l'économie attendue par le contre-budget du Rassemblement National pour 2027 » selon l'objet, avec moratoire sur l'éolien et le photovoltaïque subventionnés et renégociation des contrats en cours ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-968.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "quoi": "Retire 630 M€ de crédits aux agences régionales de santé en vue de leur suppression et du transfert de leur coordination aux préfets ; rejeté. Six amendements RN sur les opérateurs de la mission minorent en tout 700 M€ de crédits selon elle.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-724.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "quoi": "Retire 227 M€ de crédits à l'Ademe en vue de sa suppression à terme ; un amendement voisin (II-957) reprend ses missions essentielles au ministère avec environ 26 % de son budget ; rejetés.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-960.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "quoi": "Crée un programme de 700 M€ pour la gratuité du permis de conduire des jeunes au casier judiciaire vierge, coût inscrit au contre-budget RN selon l'objet, gagé sur les aides à l'apprentissage (supérieur et grandes entreprises) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-729.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "quoi": "Transforme le fonds vert en « fonds de prévention et d'adaptation aux risques climatiques » doté de 600 M€ d'autorisations d'engagement, dont 100 M€ supplémentaires prévus par le contre-budget de Marine Le Pen selon l'objet, pris sur le soutien aux énergies renouvelables ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-958.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "lr",
+        "quoi": "Réduit de 190 M€ les crédits de l'Ademe (155 M€) et de l'Office français de la biodiversité (35 M€) ; adopté au scrutin public n° 212 (210 pour, 130 contre ; LR 122 pour, RN 15 pour, gauche contre), avis défavorable du Gouvernement.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-942.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "lr",
+        "quoi": "Réduit de 250 M€ la subvention à France Travail ; adopté au scrutin public n° 211 (196 pour, 112 contre ; LR 123 pour, RN 15 abstentions, socialistes et écologistes contre). Son amendement qui réduisait de 75 % les aides à l'embauche d'apprentis de niveau licence et master (150 M€ en 2027, 400 M€ en année pleine) est rejeté au scrutin n° 210 (145 pour, 179 contre), malgré 117 voix LR et 15 RN.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-945.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "ps",
+        "quoi": "Porte le chèque énergie à 500 € pour 6 millions de ménages dès 2027, soit 2,3 Md€ de plus pour atteindre 3 Md€ (700 M€ prévus au PLF) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-584.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "ps",
+        "quoi": "Rétablit à son niveau de 2026 la subvention à France Travail (1 163 M€ au lieu de 952 M€), soit 211 M€ de plus ; tombé après l'adoption de la baisse de 250 M€ proposée par LR.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-834.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "eco",
+        "quoi": "Le projet d'accord LFI–Écologistes, soumis au vote des adhérents écologistes du 10 au 13 décembre, prévoit le Smic à 1 700 € net, +10 % du point d'indice, l'abrogation de la réforme Borne puis la retraite à 60 ans avec 40 annuités, et une garantie d'autonomie de 1 337 € par mois d'abord pour les jeunes. Aucun coût en milliards n'est donné.",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "lfi",
+        "quoi": "Même projet d'accord : Smic à 1 700 € net, +10 % du point d'indice, retraite à 60 ans avec 40 annuités ; sur l'Europe, ressources propres accrues et budget de l'UE à 2 % du PIB en 2035. Aucun coût en milliards.",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      },
+      {
+        "date": "2026-11-29",
+        "parti": "ps",
+        "quoi": "Redit la baisse de la CSG sur les salaires, financée par une taxe sur le 1 % des plus grandes successions ; aucun montant.",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/video-route-nationale-2027-moi-je-ne-veux-pas-de-la-gauche-brutale-raphael-glucksmann-prend-la-route-avec-anne-claire-coudray-2478816.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "ps",
+        "quoi": "Veut défendre la taxe Zucman à Matignon. Il affirme qu'il manque chaque année entre 70 et 90 milliards d'euros dans les caisses de l'État, sans donner de rendement de la taxe.",
+        "source": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/legislatives-en-espagne-budget-presidentielle-le-8h30-franceinfo-d-olivier-faure_8284076.html"
+      },
+      {
+        "date": "2026-11-30",
+        "parti": "rn",
+        "quoi": "Redit la suppression de l'octroi de mer (sauf produits concurrençant la production locale), évalué à 1,8 Md€ et compensé « à l'euro près ».",
+        "source": "https://la1ere.franceinfo.fr/martinique/video-vie-chere-insecurite-agriculture-les-principales-propositions-de-jordan-bardella-pour-la-martinique-1763186.html"
+      },
+      {
+        "europe": "lfi.russie",
+        "date": "2026-11-30",
+        "quoi": "Le projet d'accord avec les Écologistes réaffirme la condamnation de l'invasion de l'Ukraine par la Russie et l'intangibilité des frontières de l'Ukraine.",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      },
+      {
+        "europe": "eco.russie",
+        "date": "2026-11-30",
+        "quoi": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient, condamne l'invasion de l'Ukraine et affirme que « l'agression russe menace la paix en Europe ».",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      },
+      {
+        "europe": "ps.russie",
+        "date": "2026-11-29",
+        "quoi": "Sur TF1, Raphaël Glucksmann appelle à utiliser les « 210 milliards d'euros d'avoirs publics russes » gelés pour soutenir l'Ukraine.",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/video-route-nationale-2027-moi-je-ne-veux-pas-de-la-gauche-brutale-raphael-glucksmann-prend-la-route-avec-anne-claire-coudray-2478816.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.eco.statutCandidature",
+        "avant": "Candidate ; s'est dite prête à travailler à une coalition avec La France insoumise, à quoi Jean-Luc Mélenchon a répondu « ça devrait pouvoir se faire » (RTL, 19 novembre 2026) ; les adhérents votent du 10 au 13 décembre 2026",
+        "apres": "Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature",
+        "source": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
+      },
+      {
+        "quoi": "parties.lfi.statutCandidature",
+        "avant": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027",
+        "apres": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre",
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      },
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse à nouveau toute primaire de la droite et du centre (« Je n'y participerai pas. Point. », La Tribune Dimanche, 15 novembre 2026), tout en acceptant de discuter avec Gérard Larcher d'un rassemblement",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
+        "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+      },
+      {
+        "quoi": "parties.ne.statutCandidature",
+        "avant": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réclame une primaire de la droite et en accepte le principe proposé par Bruno Retailleau (10 novembre 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR de la Droite républicaine plutôt que Bruno Retailleau (26 novembre 2026)",
+        "apres": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
+        "source": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.74,
+        "apres": 4.67,
+        "source": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-01"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 145.1,
+        "apres": 138.9,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "contexte.deficit27",
+        "avant": 5.2,
+        "apres": 5.1,
+        "source": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_238"
+      },
+      {
+        "quoi": "parties.sondages.Ifop-Fiducial",
+        "avant": {
+          "rn": 34,
+          "lfi": 19,
+          "lr": 4,
+          "ren": 4,
+          "hor": 11,
+          "ps": 10,
+          "eco": 2.5,
+          "ne": 9,
+          "rec": 3
+        },
+        "apres": {
+          "rn": 35,
+          "lfi": 17.5,
+          "lr": 3,
+          "ren": 3.5,
+          "hor": 8,
+          "ps": 8,
+          "eco": 2,
+          "ne": 15,
+          "rec": 2
+        },
+        "source": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
+      },
+      {
+        "quoi": "parties.sondages.Cluster17",
+        "avant": {
+          "rn": 27,
+          "lfi": 19,
+          "lr": 5,
+          "ren": 2,
+          "hor": 8,
+          "ps": 8,
+          "eco": 1,
+          "ne": 8,
+          "rec": 2
+        },
+        "apres": {
+          "rn": 29,
+          "lfi": 21,
+          "lr": 5.5,
+          "ren": 2.5,
+          "hor": 8.5,
+          "ps": 10,
+          "eco": 2,
+          "ne": 11,
+          "rec": 2.5
+        },
+        "source": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430"
+      },
+      {
+        "quoi": "europe.lfi.ukraine.sanctions",
+        "avant": {
+          "position": "inconnu",
+          "texte": "Le programme ne traite pas des sanctions contre la Russie ; en mai 2026, le groupe LFI a déposé un amendement pour limiter la confiscation aux biens privés des auteurs de crimes internationaux, en jugeant « illicite » la saisie des avoirs de la Banque centrale de Russie.",
+          "citation": "la saisie des avoirs de la BCR est illicite",
+          "source": {
+            "t": "Amendement n° 2 (groupe LFI) à la proposition de loi n° 2756 sur la saisie des avoirs souverains gelés — Assemblée nationale, 7 mai 2026",
+            "u": "https://www.assemblee-nationale.fr/dyn/17/amendements/2756/AN/2.pdf",
+            "d": "2026-05-07"
+          },
+          "evolution": null
+        },
+        "apres": {
+          "position": "maintenir",
+          "texte": "Le projet d'accord avec les Écologistes (30 novembre 2026) prévoit de poursuivre les sanctions, en visant d'abord les oligarques et la saisie de leurs avoirs.",
+          "citation": "Nous poursuivrons les sanctions contre la Russie ciblant en premier lieu les oligarques, notamment par la saisie de leurs avoirs dans le respect du droit international",
+          "source": {
+            "t": "Projet d'accord LFI–Écologistes — melenchon2027.fr",
+            "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+            "d": "2026-11-30"
+          },
+          "evolution": "En mai 2026, le groupe LFI jugeait « illicite » la saisie des avoirs de la Banque centrale de Russie (amendement n° 2 à la proposition de loi n° 2756)."
+        },
+        "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      }
+    ]
+  }
+}
