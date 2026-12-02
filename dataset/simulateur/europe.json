@@ -1,5 +1,5 @@
 {
- "_comment": "Carte « Europe et Ukraine » : position de chaque candidat sur une grille identique, chaque case sourcée, et votes des partis au Parlement. Mis à jour à la main ; une case sans source fiable reste « inconnu ».",
+ "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
  "updated": "2026-12-02",
  "criteres": {
   "europe": [
@@ -203,9 +203,193 @@
      }
     }
    }
+  ],
+  "usa": [
+   {
+    "id": "otan",
+    "lab": "Place de la France dans l'OTAN",
+    "valeurs": {
+     "rester": {
+      "lab": "Rester dans le commandement intégré",
+      "points": -1
+     },
+     "commandement": {
+      "lab": "Quitter le commandement intégré",
+      "points": 1
+     },
+     "sortir": {
+      "lab": "Quitter l'OTAN",
+      "points": 2
+     }
+    }
+   },
+   {
+    "id": "armement",
+    "lab": "Acheter européen plutôt qu'américain pour l'armement",
+    "valeurs": {
+     "pour": {
+      "lab": "Pour une préférence européenne",
+      "points": 1
+     },
+     "partiel": {
+      "lab": "En partie",
+      "points": 0
+     },
+     "contre": {
+      "lab": "Contre",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "douanes",
+    "lab": "Face aux droits de douane américains",
+    "valeurs": {
+     "riposte": {
+      "lab": "Riposter (taxes, instrument anti-coercition)",
+      "points": 1
+     },
+     "lesdeux": {
+      "lab": "Négocier, riposter si besoin",
+      "points": 0
+     },
+     "accord": {
+      "lab": "Négocier un accord, sans riposte",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "numerique",
+    "lab": "Taxer ou encadrer les géants américains du numérique",
+    "valeurs": {
+     "pour": {
+      "lab": "Pour",
+      "points": 1
+     },
+     "partiel": {
+      "lab": "En partie",
+      "points": 0
+     },
+     "contre": {
+      "lab": "Contre",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "trump",
+    "lab": "Ce qu'il dit de la politique de Donald Trump envers l'Europe",
+    "valeurs": {
+     "critique": {
+      "lab": "La critique",
+      "points": 1
+     },
+     "nuance": {
+      "lab": "Nuancé",
+      "points": 0
+     },
+     "soutien": {
+      "lab": "La soutient ou la défend",
+      "points": -1
+     }
+    }
+   }
+  ],
+  "chine": [
+   {
+    "id": "vehicules",
+    "lab": "Droits de douane sur les voitures électriques chinoises",
+    "valeurs": {
+     "pour": {
+      "lab": "Pour",
+      "points": 1
+     },
+     "partiel": {
+      "lab": "Avec des contreparties (usines en Europe)",
+      "points": 0
+     },
+     "contre": {
+      "lab": "Contre",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "investissements",
+    "lab": "Filtrer les investissements et équipements chinois (5G, ports, rachats)",
+    "valeurs": {
+     "pour": {
+      "lab": "Pour",
+      "points": 1
+     },
+     "partiel": {
+      "lab": "En partie",
+      "points": 0
+     },
+     "contre": {
+      "lab": "Contre",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "applications",
+    "lab": "Restreindre TikTok et les applications chinoises",
+    "valeurs": {
+     "pour": {
+      "lab": "Pour",
+      "points": 1
+     },
+     "partiel": {
+      "lab": "En partie",
+      "points": 0
+     },
+     "contre": {
+      "lab": "Contre",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "dependances",
+    "lab": "Réduire la dépendance aux produits chinois (terres rares, solaire, médicaments)",
+    "valeurs": {
+     "protection": {
+      "lab": "Par des barrières (taxes, quotas, préférence européenne)",
+      "points": 1
+     },
+     "partiel": {
+      "lab": "Par la production en Europe, sans barrières",
+      "points": 0
+     },
+     "ouverture": {
+      "lab": "Contre de nouvelles barrières",
+      "points": -1
+     }
+    }
+   },
+   {
+    "id": "droits",
+    "lab": "Ouïghours, Hong Kong, Taïwan : critiquer Pékin",
+    "valeurs": {
+     "pour": {
+      "lab": "Critique Pékin",
+      "points": 1
+     },
+     "nuance": {
+      "lab": "Nuancé, prudent",
+      "points": 0
+     },
+     "contre": {
+      "lab": "Refuse de critiquer ou soutient Pékin",
+      "points": -1
+     }
+    }
+   }
   ]
  },
- "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0.",
+ "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
  "candidats": {
   "rn": {
    "europe": {
@@ -420,7 +604,188 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "commandement",
+     "texte": "Marine Le Pen propose de retirer la France du commandement militaire intégré de l'OTAN tout en restant membre de l'Alliance.",
+     "citation": "We should remain in NATO",
+     "source": {
+      "t": "Le Pen says France should quit NATO command structure — Reuters (repris par The Star), 23 mai 2026",
+      "u": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
+      "d": "2026-05-23"
+     },
+     "evolution": "En mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
+    },
+    "armement": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "douanes": {
+     "position": "riposte",
+     "texte": "Jordan Bardella a demandé que l'Union européenne active son instrument anti-coercition face aux menaces de droits de douane américains liées au Groenland, et que la ratification de l'accord commercial UE–États-Unis soit gelée.",
+     "citation": null,
+     "source": {
+      "t": "Bardella pide a la UE que active su instrumento anticoerción contra EE.UU. — EFE (repris par El Nuevo Diario), 20 janvier 2026",
+      "u": "https://elnuevodiario.com.do/bardella-pide-a-la-ue-que-active-su-instrumento-anti-coercion-contra-ee-uu/",
+      "d": "2026-01-20"
+     },
+     "evolution": null
+    },
+    "numerique": {
+     "position": "pour",
+     "texte": "Marine Le Pen a cosigné un amendement au projet de loi de finances pour 2026 portant le taux de la taxe sur les services numériques de 3 % à 5 %.",
+     "citation": null,
+     "source": {
+      "t": "Amendement n° I-1660, projet de loi de finances pour 2026 — Assemblée nationale, 21 octobre 2025",
+      "u": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/AN/1660.pdf",
+      "d": "2025-10-21"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "Jordan Bardella se dit « extrêmement inquiet » du comportement des États-Unis, qui selon lui se comportent en empire, et juge naturel de brandir des « menaces ciblées » face à eux.",
+     "citation": "ne se comportent plus comme une nation (mais) comme un empire",
+     "source": {
+      "t": "Face à Trump, l'extrême droite française, dans tous ses états, désunie — AFP (repris par La Gazette France), 26 janvier 2026",
+      "u": "https://www.lagazettefrance.fr/article/face-a-trump-l-extreme-droite-francaise-dans-tous-ses-etats-desunie",
+      "d": "2026-01-26"
+     },
+     "evolution": "Début 2025, Jordan Bardella déclarait : « L'élection de Trump est une bonne chose pour les Américains » (AFP, 26 janvier 2026)."
+    },
+    "faits": [
+     {
+      "date": "2025-02-21",
+      "fait": "Jordan Bardella annule son discours prévu à la CPAC, conférence conservatrice américaine, après un geste de Steve Bannon qu'il dit faire référence à l'idéologie nazie.",
+      "source": {
+       "t": "Jordan Bardella drops out of conservative US event after speaker gives Hitler salute — Euronews, 21 février 2025",
+       "u": "https://www.euronews.com/2025/02/21/jordan-bardella-drops-out-of-conservative-us-event-after-speaker-gives-hitler-salute",
+       "d": "2025-02-21"
+      }
+     },
+     {
+      "date": "2025-07-28",
+      "fait": "Marine Le Pen qualifie l'accord commercial conclu entre Ursula von der Leyen et Donald Trump de « fiasco politique, économique et moral » ; Jordan Bardella parle d'« accord de la honte ».",
+      "source": {
+       "t": "French MPs across political spectrum slam US-EU trade agreement as 'submission' — Euronews, 28 juillet 2025",
+       "u": "https://www.euronews.com/2025/07/28/french-mps-across-political-spectrum-slam-us-eu-trade-agreement-as-submission",
+       "d": "2025-07-28"
+      }
+     },
+     {
+      "date": "2026-05-22",
+      "fait": "À Helsingborg (Suède), en marge d'une réunion de l'OTAN, Marine Le Pen déclare que la France dépend des décisions de Donald Trump et juge cette situation regrettable.",
+      "source": {
+       "t": "Le Pen says France should quit NATO command structure — Reuters (repris par The Star), 23 mai 2026",
+       "u": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
+       "d": "2026-05-23"
+      }
+     },
+     {
+      "date": "2026-06-14",
+      "fait": "Jordan Bardella qualifie le comportement de Donald Trump d'« erratique » et refuse tout soutien de sa part pour 2027, en parlant d'ingérence.",
+      "source": {
+       "t": "US, Bardella distances himself from Trump: unstable behaviour — LaPresse, 14 juin 2026",
+       "u": "https://za.lapresse.it/world-za/2026/06/14/us-bardella-distances-himself-from-trump-unstable-behaviour/",
+       "d": "2026-06-14"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "applications": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "dependances": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "droits": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": []
+   },
+   "venant": [
+    {
+     "puissance": "usa",
+     "date": "2025-03-31",
+     "fait": "La porte-parole du département d'État américain, Tammy Bruce, juge « particulièrement préoccupante » l'exclusion de responsables du processus politique, à propos de la décision de justice frappant Marine Le Pen d'inéligibilité.",
+     "source": {
+      "t": "Washington calls Le Pen ruling barring her from office 'concerning' — DPA (repris par Yahoo News), 31 mars 2025",
+      "u": "https://www.yahoo.com/news/washington-calls-le-pen-ruling-203824007.html",
+      "d": "2025-03-31"
+     }
+    },
+    {
+     "puissance": "usa",
+     "date": "2025-04-04",
+     "fait": "Donald Trump publie sur Truth Social un message qualifiant de « chasse aux sorcières » la procédure visant Marine Le Pen et concluant « FREE MARINE LE PEN! ».",
+     "source": {
+      "t": "Donald Trump demands France 'free Marine Le Pen' — LBC, 4 avril 2025",
+      "u": "https://www.lbc.co.uk/article/donald-trump-demands-france-free-marine-le-pen-5Hjd4xM_2/",
+      "d": "2025-04-04"
+     }
+    },
+    {
+     "puissance": "usa",
+     "date": "2025-05-31",
+     "fait": "Une délégation du département d'État américain, conduite par Samuel Samson (bureau Démocratie, droits de l'homme et travail), rencontre fin mai 2025 des cadres du Rassemblement national ; le département d'État confirme la rencontre.",
+     "source": {
+      "t": "Exclusive: Le Pen's far-right French party rebuffed US offer of support, sources say — Reuters (repris par The Star), 24 juin 2025",
+      "u": "https://www.thestar.com.my/news/world/2025/06/24/exclusive-le-pen039s-far-right-french-party-rebuffed-us-offer-of-support-sources-say",
+      "d": "2025-06-24"
+     }
+    },
+    {
+     "puissance": "russie",
+     "date": "2025-03-31",
+     "fait": "Le porte-parole du Kremlin, Dmitri Peskov, déclare à propos de la décision de justice visant Marine Le Pen que « de plus en plus de capitales européennes » s'engagent sur la voie de la violation des normes démocratiques.",
+     "source": {
+      "t": "Kremlin Condemns French Court Ruling Barring Le Pen From Office — The Moscow Times, 31 mars 2025",
+      "u": "https://www.themoscowtimes.com/2025/03/31/kremlin-condemns-french-court-ruling-barring-le-pen-from-office-a88545",
+      "d": "2025-03-31"
+     }
+    },
+    {
+     "puissance": "russie",
+     "date": "2026-09-21",
+     "fait": "Le Kremlin, par la voix de Dmitri Peskov, répond à une déclaration commune de Marine Le Pen et Jordan Bardella dénonçant la saisie de filiales d'entreprises françaises en Russie, en affirmant que la Russie « ne représente aucune menace ».",
+     "source": {
+      "t": "Le Kremlin assure que la Russie ne représente aucune menace, en réponse à Le Pen et Bardella — Euronews, 21 septembre 2026",
+      "u": "https://fr.euronews.com/2026/09/21/le-kremlin-assure-que-la-russie-ne-represente-aucune-menace-en-reponse-a-le-pen-et-bardell",
+      "d": "2026-09-21"
+     }
+    }
+   ]
   },
   "rec": {
    "europe": {
@@ -595,7 +960,118 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "commandement",
+     "texte": "Pendant la campagne de 2022, Éric Zemmour proposait de quitter le commandement intégré de l'OTAN, en invoquant la décision du général de Gaulle en 1966 et une perte d'autonomie stratégique au profit des Américains.",
+     "citation": "perte d'autonomie stratégique",
+     "source": {
+      "t": "Otan : les propositions des candidats à la présidentielle — Public Sénat, 25 mars 2022",
+      "u": "https://www.publicsenat.fr/actualites/politique/otan-les-propositions-des-candidats-a-la-presidentielle-200136",
+      "d": "2022-03-25"
+     },
+     "evolution": null
+    },
+    "armement": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "douanes": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "numerique": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "trump": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-01-25",
+      "fait": "Sur BFMTV, Éric Zemmour dit « approuver globalement » la politique d'immigration de la Maison-Blanche, se dit « très proche » du vice-président JD Vance et affirme incarner en France le courant MAGA.",
+      "source": {
+       "t": "Face à Trump, l'extrême droite française, dans tous ses états, désunie — AFP (repris par La Gazette France), 26 janvier 2026",
+       "u": "https://www.lagazettefrance.fr/article/face-a-trump-l-extreme-droite-francaise-dans-tous-ses-etats-desunie",
+       "d": "2026-01-26"
+      }
+     },
+     {
+      "date": "2026-06-22",
+      "fait": "Éric Zemmour, de passage à Washington en juin 2026, rencontre des responsables de l'administration Trump, sans être reçu à la Maison-Blanche.",
+      "source": {
+       "t": "The rise of identity politics — Semafor, 22 juin 2026",
+       "u": "https://www.semafor.com/article/06/22/2026/the-rise-of-identity-politics",
+       "d": "2026-06-22"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "applications": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "dependances": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "droits": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": []
+   },
+   "venant": [
+    {
+     "puissance": "usa",
+     "date": "2025-01-08",
+     "fait": "Éric Zemmour et l'eurodéputée Sarah Knafo (Reconquête) sont invités à la cérémonie d'investiture de Donald Trump du 20 janvier 2025.",
+     "source": {
+      "t": "Investiture de Donald Trump : Éric Zemmour et Sarah Knafo invités — Le Petit Journal New York, 10 janvier 2025",
+      "u": "https://lepetitjournal.com/new-york/actualite/investiture-de-donald-trump-eric-zemmour-et-sarah-knafo-invites-402021",
+      "d": "2025-01-10"
+     }
+    }
+   ]
   },
   "lr": {
    "europe": {
@@ -756,7 +1232,142 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "armement": {
+     "position": "partiel",
+     "texte": "Son programme prévoit de commander en priorité aux entreprises françaises et européennes les briques critiques de la défense fondées sur l'intelligence artificielle, sans règle générale pour l'ensemble des achats d'armement.",
+     "citation": "Commander en priorité aux entreprises françaises et européennes les briques critiques de défense fondées sur l'IA",
+     "source": {
+      "t": "Multiplier par cinq les moyens de l'IA de défense — programme de Bruno Retailleau (avecretailleau.fr), mis à jour le 15 octobre 2026",
+      "u": "https://www.avecretailleau.fr/projet/mesure/multiplier-par-cinq-les-moyens-de-l-ia-de-defense",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "douanes": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "numerique": {
+     "position": "partiel",
+     "texte": "Il propose d'appliquer à l'IA et au numérique de l'État un principe « Buy European First » sur les fonctions régaliennes et critiques, sans taxe nouvelle sur les plateformes.",
+     "citation": "Appliquer à l'IA et au numérique le principe de Buy European First",
+     "source": {
+      "t": "Acheter européen pour les besoins numériques essentiels de l'État — programme de Bruno Retailleau (avecretailleau.fr), mis à jour le 15 octobre 2026",
+      "u": "https://www.avecretailleau.fr/projet/mesure/acheter-europeen-pour-les-besoins-numeriques-essentiels-de",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "Dans sa déclaration de candidature, il range la politique de Donald Trump parmi les menaces auxquelles l'Europe doit faire face.",
+     "citation": "Donald Trump impose sa loi brutale et menace l'unité même du monde occidental",
+     "source": {
+      "t": "Déclaration de candidature de Bruno Retailleau — avecretailleau.fr, 12 février 2026",
+      "u": "https://www.avecretailleau.fr/presse/communiques/declaration-de-candidature-de-bruno-retailleau",
+      "d": "2026-02-12"
+     },
+     "evolution": "Le 8 janvier 2026 (France Inter), il jugeait les États-Unis « fondés » à intervenir au Venezuela au titre de l'article 51 de la Charte des Nations unies, tout en estimant que le droit international ne permet pas de « toucher » au Groenland."
+    },
+    "faits": [
+     {
+      "date": "2026-01-08",
+      "fait": "Sur France Inter, Bruno Retailleau estime que les États-Unis étaient « fondés » à intervenir au Venezuela au titre de l'article 51 « en termes de narcotrafic », tout en déclarant que l'avenir du pétrole et des minerais vénézuéliens n'appartient « certainement pas » à Donald Trump.",
+      "source": {
+       "t": "Venezuela : Retailleau (LR) justifie l'intervention de Trump au nom de la « légitime défense » — France 24 (AFP), 8 janvier 2026",
+       "u": "https://www.france24.com/fr/info-en-continu/20260108-venezuela-retailleau-lr-justifie-l-intervention-de-trump-au-nom-de-la-l%C3%A9gitime-d%C3%A9fense",
+       "d": "2026-01-08"
+      }
+     },
+     {
+      "date": "2026-01-08",
+      "fait": "Dans le même entretien, il déclare que le Danemark est une démocratie et que « le droit international ne permet pas de toucher précisément au Groenland ».",
+      "source": {
+       "t": "Venezuela : Retailleau (LR) justifie l'intervention de Trump au nom de la « légitime défense » — France 24 (AFP), 8 janvier 2026",
+       "u": "https://www.france24.com/fr/info-en-continu/20260108-venezuela-retailleau-lr-justifie-l-intervention-de-trump-au-nom-de-la-l%C3%A9gitime-d%C3%A9fense",
+       "d": "2026-01-08"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "pour",
+     "texte": "Son programme prévoit de neutraliser les vulnérabilités cyber du réseau électrique, à commencer par les onduleurs photovoltaïques pilotables à distance, en citant Huawei et Sungrow et l'exemple des décisions françaises sur la 5G.",
+     "citation": "Neutraliser les vulnérabilités cyber du réseau, à commencer par les onduleurs photovoltaïques pilotables à distance",
+     "source": {
+      "t": "Sécuriser l'uranium, les batteries et le réseau électrique — programme de Bruno Retailleau (avecretailleau.fr), mis à jour le 24 septembre 2026",
+      "u": "https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique",
+      "d": "2026-09-24"
+     },
+     "evolution": null
+    },
+    "applications": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "dependances": {
+     "position": "protection",
+     "texte": "Face au contrôle chinois de la chaîne des batteries, il veut défendre un programme industriel européen assorti de préférences d'achat européennes dans les marchés publics de défense et d'énergie.",
+     "citation": "préférences d'achat européennes dans les marchés publics de défense et d'énergie",
+     "source": {
+      "t": "Sécuriser l'uranium, les batteries et le réseau électrique — programme de Bruno Retailleau (avecretailleau.fr), mis à jour le 24 septembre 2026",
+      "u": "https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique",
+      "d": "2026-09-24"
+     },
+     "evolution": null
+    },
+    "droits": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2018-05-25",
+      "fait": "Alors président du groupe LR au Sénat, Bruno Retailleau déclare qu'une Nouvelle-Calédonie indépendante « tomberait sous la coupe chinoise ».",
+      "source": {
+       "t": "Calédonie : Retailleau pour un « non, clair et net » à l'indépendance — Public Sénat, 25 mai 2018",
+       "u": "https://www.publicsenat.fr/actualites/politique/caledonie-retailleau-pour-un-non-clair-et-net-a-l-independance-86229",
+       "d": "2018-05-25"
+      }
+     },
+     {
+      "date": "2026-02-12",
+      "fait": "Dans sa déclaration de candidature, il écrit que « la Chine tisse sa toile au cœur de notre continent ».",
+      "source": {
+       "t": "Déclaration de candidature de Bruno Retailleau — avecretailleau.fr, 12 février 2026",
+       "u": "https://www.avecretailleau.fr/presse/communiques/declaration-de-candidature-de-bruno-retailleau",
+       "d": "2026-02-12"
+      }
+     }
+    ]
+   },
+   "venant": []
   },
   "lfi": {
    "europe": {
@@ -956,7 +1567,205 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "sortir",
+     "texte": "Son programme prévoit de quitter immédiatement le commandement intégré de l'OTAN, puis l'organisation elle-même par étapes ; le projet d'accord avec Les Écologistes conditionne cette sortie graduelle à la construction de capacités de défense européennes.",
+     "citation": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même",
+     "source": {
+      "t": "L'Avenir en commun (édition 2027), partie 6, chapitre 2 « Une France indépendante au service de la paix » — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "d": "2026-11-07"
+     },
+     "evolution": null
+    },
+    "armement": {
+     "position": "pour",
+     "texte": "Le projet d'accord signé avec Les Écologistes prévoit d'exiger, dans tout programme européen d'achat d'armement, l'achat de matériel souverain sous licence d'un État membre de l'Union européenne ; son programme crée un pôle public de l'armement.",
+     "citation": "obliger l'achat de matériel souverain sous licence d'un des États membres de l'Union européenne",
+     "source": {
+      "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "d": "2026-12-01"
+     },
+     "evolution": null
+    },
+    "douanes": {
+     "position": "riposte",
+     "texte": "Il juge inefficace d'opposer des droits de douane européens à ceux de Donald Trump et propose de répliquer en taxant le chiffre d'affaires des géants américains du numérique et les droits de propriété intellectuelle.",
+     "citation": "La big-tech est le point faible des USA. […] C'est là où il faudrait taxer les profits.",
+     "source": {
+      "t": "« Quelle riposte efficace contre Trump ? » — blog de Jean-Luc Mélenchon, 8 avril 2025",
+      "u": "https://melenchon.fr/2025/04/08/quelle-riposte-efficace-contre-trump/",
+      "d": "2025-04-08"
+     },
+     "evolution": null
+    },
+    "numerique": {
+     "position": "pour",
+     "texte": "Son programme refuse que la France dépende des GAFAM, prévoit un cloud public, un moratoire sur les centres de données non souverains et le refus du contrôle des contenus par les grandes plateformes.",
+     "citation": "Refuser le contrôle privé et discrétionnaire des contenus exercés par les grandes plateformes (GAFAM) sur les réseaux sociaux",
+     "source": {
+      "t": "L'Avenir en commun (édition 2027), partie 4, chapitre 7 « Démocratiser la révolution numérique » — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+      "d": "2026-11-07"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "Son programme décrit Donald Trump comme l'incarnation d'« un nouvel âge de l'impérialisme » qui extorque un tribut aux alliés et menace le Groenland et le Canada.",
+     "citation": "Avec sa vision fascisante et suprémaciste, Trump incarne un nouvel âge de l'impérialisme.",
+     "source": {
+      "t": "L'Avenir en commun (édition 2027), partie 6, chapitre 2 « Une France indépendante au service de la paix » — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "d": "2026-11-07"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2025-07-30",
+      "fait": "Jean-Luc Mélenchon écrit, au sujet de l'accord commercial conclu entre Donald Trump et Ursula von der Leyen, que « tout a été cédé à Trump ».",
+      "source": {
+       "t": "« Les grands retournements » — blog de Jean-Luc Mélenchon, 30 juillet 2025",
+       "u": "https://melenchon.fr/2025/07/30/les-grands-retournements/",
+       "d": "2025-07-30"
+      }
+     },
+     {
+      "date": "2026-04-26",
+      "fait": "Il écrit que « sortie du pétrole et fin de l'empire US sont les deux faces d'une même réalité » et appelle à une coalition mondiale pour « se libérer définitivement de la domination des USA ».",
+      "source": {
+       "t": "« Ormuz et attentat : les USA tigres de papier » — blog de Jean-Luc Mélenchon, 26 avril 2026",
+       "u": "https://melenchon.fr/2026/04/26/ormuz-et-attentat-les-usa-tigres-de-papier/",
+       "d": "2026-04-26"
+      }
+     },
+     {
+      "date": "2026-09-09",
+      "fait": "Il est reçu à sa demande par l'ambassadrice du Canada en France et le délégué général du Québec à Paris pour exprimer une solidarité « face aux ingérences des USA ».",
+      "source": {
+       "t": "« Pas touche au Canada ni au Québec ! » — communiqué de Jean-Luc Mélenchon, 9 septembre 2026",
+       "u": "https://melenchon.fr/2026/09/09/pas-touche-au-canada-ni-au-quebec/",
+       "d": "2026-09-09"
+      }
+     },
+     {
+      "date": "2026-11-27",
+      "fait": "À Berlin, il déclare : « nous n'aiderons pas les Américains à faire la guerre aux Chinois ».",
+      "source": {
+       "t": "« \"Disciple de Marx\" et \"amateur\" de Beethoven : à Berlin, Mélenchon se défend d'être germanophobe » — France 24 avec AFP (Yahoo Actualités), 27 novembre 2026",
+       "u": "https://fr.news.yahoo.com/disciple-marx-amateur-beethoven-%C3%A0-164840623.html",
+       "d": "2026-11-27"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "partiel",
+     "texte": "Son programme prévoit un contrôle de l'ensemble des investissements étrangers (dépôt de garantie préalable auprès de la Banque de France), sans viser la Chine en particulier.",
+     "citation": "Exiger un dépôt de garantie préalable auprès de la Banque de France en contrepartie d'un investissement étranger dans le pays",
+     "source": {
+      "t": "L'Avenir en commun (édition 2027), partie 1, chapitre 2 « Produire nous-mêmes pour répondre aux besoins » — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+      "d": "2026-11-07"
+     },
+     "evolution": null
+    },
+    "applications": {
+     "position": "partiel",
+     "texte": "Le projet d'accord avec Les Écologistes vise les ingérences passant par les plateformes « des Big Tech états-uniennes ou chinoises » et prévoit leur régulation, sans interdiction d'application.",
+     "citation": "Nous défendrons donc la régulation des plateformes en ligne.",
+     "source": {
+      "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "d": "2026-12-01"
+     },
+     "evolution": null
+    },
+    "dependances": {
+     "position": "protection",
+     "texte": "Son programme prévoit des mesures antidumping d'urgence, des droits de douane sur critères écologiques et la relocalisation de productions essentielles (médicaments, semi-conducteurs), sans viser la Chine nommément.",
+     "citation": "Adopter des mesures antidumping d'urgence sur les industries stratégiques : sidérurgie, automobile, pharmaceutique",
+     "source": {
+      "t": "L'Avenir en commun (édition 2027), partie 1, chapitre 2 « Produire nous-mêmes pour répondre aux besoins » — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+      "d": "2026-11-07"
+     },
+     "evolution": null
+    },
+    "droits": {
+     "position": "contre",
+     "texte": "Il appelle à renoncer aux « menaces sur l'unité de la Chine à propos de Taïwan » et à l'« ingérence préférentielle », et qualifie de « gesticulations ridicules » le soutien au dalaï-lama.",
+     "citation": "Il faut donc renoncer définitivement et complètement aux menaces sur l'unité de la Chine à propos de Taïwan.",
+     "source": {
+      "t": "« Ormuz et attentat : les USA tigres de papier » — blog de Jean-Luc Mélenchon, 26 avril 2026",
+      "u": "https://melenchon.fr/2026/04/26/ormuz-et-attentat-les-usa-tigres-de-papier/",
+      "d": "2026-04-26"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-04-26",
+      "fait": "Il revendique, comme Pedro Sánchez et Mark Carney, « la volonté d'un accord stratégique approfondi avec la Chine ».",
+      "source": {
+       "t": "« Ormuz et attentat : les USA tigres de papier » — blog de Jean-Luc Mélenchon, 26 avril 2026",
+       "u": "https://melenchon.fr/2026/04/26/ormuz-et-attentat-les-usa-tigres-de-papier/",
+       "d": "2026-04-26"
+      }
+     },
+     {
+      "date": "2026-05-14",
+      "fait": "Il écrit que la visite de Donald Trump en Chine « clôt une longue époque ».",
+      "source": {
+       "t": "« Trump, El Niño, présidentielle : 2027 sera très chaud » — blog de Jean-Luc Mélenchon, 14 mai 2026",
+       "u": "https://melenchon.fr/2026/05/14/trump-el-nino-presidentielle-2027-sera-tres-chaud/",
+       "d": "2026-05-14"
+      }
+     },
+     {
+      "date": "2026-11-27",
+      "fait": "À Berlin, il reprend la formule « La Chine est une » et annonce qu'en cas d'élection, des discussions commenceront « immédiatement » avec Pékin.",
+      "source": {
+       "t": "« \"Disciple de Marx\" et \"amateur\" de Beethoven : à Berlin, Mélenchon se défend d'être germanophobe » — France 24 avec AFP (Yahoo Actualités), 27 novembre 2026",
+       "u": "https://fr.news.yahoo.com/disciple-marx-amateur-beethoven-%C3%A0-164840623.html",
+       "d": "2026-11-27"
+      }
+     },
+     {
+      "date": "2026-12-01",
+      "fait": "Le projet d'accord publié avec Les Écologistes indique, sur le détroit de Taïwan, l'attachement à la liberté de circulation et à « un règlement pacifique du conflit dans le respect du droit international ».",
+      "source": {
+       "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
+       "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+       "d": "2026-12-01"
+      }
+     }
+    ]
+   },
+   "venant": [
+    {
+     "puissance": "chine",
+     "date": "2022-08-04",
+     "fait": "L'ambassade de Chine en France a relayé un texte de Jean-Luc Mélenchon sur la visite de Nancy Pelosi à Taïwan et l'a remercié pour « son soutien constant à la politique d'une seule Chine » (action de l'ambassade, non du candidat).",
+     "source": {
+      "t": "Dépêche de l'Agence centrale de presse de Taïwan (CNA), Paris, 8 août 2022",
+      "u": "https://www.cna.com.tw/news/aopl/202208080347.aspx",
+      "d": "2022-08-08"
+     }
+    }
+   ]
   },
   "ps": {
    "europe": {
@@ -1138,7 +1947,185 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "armement": {
+     "position": "pour",
+     "texte": "Le projet de Place publique prévoit un fonds européen de défense de 500 milliards d'euros par emprunt commun, réservant les investissements européens aux productions européennes.",
+     "citation": "réservant les investissements européens aux productions européennes (EDIP)",
+     "source": {
+      "t": "« Acte I — Notre vision pour la France : les chantiers de Place publique » — Place publique (PDF)",
+      "u": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "douanes": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "numerique": {
+     "position": "pour",
+     "texte": "Le projet de Place publique prévoit une hausse ciblée de la taxe GAFAM, une régulation renforcée et des sanctions contre les abus de position dominante des GAFAM et BATX.",
+     "citation": "une hausse ciblée de la taxe GAFAM",
+     "source": {
+      "t": "« Acte I — Notre vision pour la France : les chantiers de Place publique » — Place publique (PDF)",
+      "u": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "Sur LCI, il déclare que l'administration Trump n'est plus l'alliée de la France et de l'Europe et appelle les dirigeants européens à une fermeté extrême.",
+     "citation": null,
+     "source": {
+      "t": "« Trump's US is not an ally of France, says French presidential hopeful » — Reuters (repris par Internazionale), 24 février 2026",
+      "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/02/24/trump-s-us-is-not-an-ally-of-france-says-french-presidential-hopeful",
+      "d": "2026-02-24"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2025-07-28",
+      "fait": "Raphaël Glucksmann qualifie l'accord commercial conclu entre l'Union européenne et Donald Trump de produit d'une « faiblesse politique et morale ».",
+      "source": {
+       "t": "« French MPs across political spectrum slam US-EU trade agreement as submission » — Euronews, 28 juillet 2025",
+       "u": "https://www.euronews.com/2025/07/28/french-mps-across-political-spectrum-slam-us-eu-trade-agreement-as-submission",
+       "d": "2025-07-28"
+      }
+     },
+     {
+      "date": "2026-02-24",
+      "fait": "Sur LCI, il déclare que l'administration américaine ne peut pas s'ingérer dans les affaires intérieures européennes, les Européens n'étant « pas des États américains ».",
+      "source": {
+       "t": "« Trump's US is not an ally of France, says French presidential hopeful » — Reuters (repris par Internazionale), 24 février 2026",
+       "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/02/24/trump-s-us-is-not-an-ally-of-france-says-french-presidential-hopeful",
+       "d": "2026-02-24"
+      }
+     },
+     {
+      "date": "2026-08-05",
+      "fait": "Sur RTL, il appelle les autorités à agir « face à Elon Musk et X » contre les ingérences pendant la présidentielle.",
+      "source": {
+       "t": "« Ingérences dans la présidentielle : il ne faut pas avoir \"la main qui tremble\" face à TikTok et X, exhorte Glucksmann » — AFP (La Gazette France), 5 août 2026",
+       "u": "https://www.lagazettefrance.fr/article/ingerences-dans-la-presidentielle-il-ne-faut-pas-avoir-la-main-qui-tremble-face-a-tiktok-et-x-exhorte-glucksmann",
+       "d": "2026-08-05"
+      }
+     },
+     {
+      "date": "2026-08-25",
+      "fait": "Dans sa lettre de candidature, il écrit que « les valets de Trump et de Poutine sont aux portes du pouvoir ».",
+      "source": {
+       "t": "« Raphaël Glucksmann — Sa lettre aux Français » — Place publique, 25 août 2026",
+       "u": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
+       "d": "2026-08-25"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "partiel",
+     "texte": "Le projet de Place publique prévoit de surveiller de près les investissements étrangers dans les secteurs stratégiques, sans viser la Chine en particulier.",
+     "citation": "surveiller de près les investissements étrangers dans les secteurs stratégiques",
+     "source": {
+      "t": "« Acte I — Notre vision pour la France : les chantiers de Place publique » — Place publique (PDF)",
+      "u": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "applications": {
+     "position": "partiel",
+     "texte": "Il demande que TikTok et X soient obligés de respecter les règles européennes et regrette l'absence de sanctions contre TikTok, sans demander son interdiction.",
+     "citation": "Il n'y a pas eu de sanctions prises contre TikTok",
+     "source": {
+      "t": "« Ingérences dans la présidentielle : il ne faut pas avoir \"la main qui tremble\" face à TikTok et X, exhorte Glucksmann » — AFP (La Gazette France), 5 août 2026",
+      "u": "https://www.lagazettefrance.fr/article/ingerences-dans-la-presidentielle-il-ne-faut-pas-avoir-la-main-qui-tremble-face-a-tiktok-et-x-exhorte-glucksmann",
+      "d": "2026-08-05"
+     },
+     "evolution": null
+    },
+    "dependances": {
+     "position": "protection",
+     "texte": "Le projet de Place publique prévoit de relocaliser la production de batteries et de protéger les entreprises européennes de la concurrence chinoise par des barrières douanières.",
+     "citation": "protégerons les entreprises européennes de la concurrence chinoise par des barrières douanières",
+     "source": {
+      "t": "« Acte I — Notre vision pour la France : les chantiers de Place publique » — Place publique (PDF)",
+      "u": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "droits": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2021-11-04",
+      "fait": "Il conduit à Taïwan une délégation de députés européens et déclare à la présidente Tsai Ing-wen : « You are not alone ».",
+      "source": {
+       "t": "« MEPs in Taiwan: \"You are not alone\" against China » — EUobserver, 4 novembre 2021",
+       "u": "https://euobserver.com/26842/meps-in-taiwan-you-are-not-alone-against-china/",
+       "d": "2021-11-04"
+      }
+     },
+     {
+      "date": "2026-08-25",
+      "fait": "Dans sa lettre de candidature, il promet de couper les dépendances qui soumettent la France « aux puissances fossiles et aux Empires américains et chinois ».",
+      "source": {
+       "t": "« Raphaël Glucksmann — Sa lettre aux Français » — Place publique, 25 août 2026",
+       "u": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
+       "d": "2026-08-25"
+      }
+     }
+    ]
+   },
+   "venant": [
+    {
+     "puissance": "chine",
+     "date": "2021-03-22",
+     "fait": "La Chine a inscrit Raphaël Glucksmann parmi dix personnalités européennes visées par des sanctions, en réponse aux sanctions de l'Union européenne liées au Xinjiang (action du gouvernement chinois).",
+     "source": {
+      "t": "« Les Européens protestent contre les \"méthodes inacceptables\" de la Chine » — La Libre Belgique (AFP), 23 mars 2021",
+      "u": "https://www.lalibre.be/international/europe/2021/03/23/les-europeens-protestent-contre-les-methodes-inacceptables-de-la-chine-OTY2N63CIRCXXPDLJK2WN2MOHM/",
+      "d": "2021-03-23"
+     }
+    },
+    {
+     "puissance": "russie",
+     "date": "2026-08-06",
+     "fait": "Viginum impute au mode opératoire russe Storm-1516 un faux reportage usurpant l'identité du média Blast et accusant Léa Salamé de « soudoyer les médias » pour faire élire Raphaël Glucksmann, diffusé entre le 22 juillet et le 4 août 2026 (action attribuée à la Russie, non au candidat).",
+     "source": {
+      "t": "Présidentielle : Glucksmann, Philippe et Attal visés par des campagnes d'ingérence russes — Les Surligneurs, 6 août 2026",
+      "u": "https://lessurligneurs.eu/presidentielle-glucksmann-philippe-et-attal-vises-par-des-campagnes-dingerence-russes/",
+      "d": "2026-08-06"
+     }
+    }
+   ]
   },
   "eco": {
    "europe": {
@@ -1302,7 +2289,181 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "sortir",
+     "texte": "Elle souscrit au projet d'accord avec LFI qui prévoit une sortie graduelle de l'OTAN, en commençant par le commandement intégré, à mesure que se construit une défense européenne.",
+     "citation": "se désengager progressivement de l'Otan",
+     "source": {
+      "t": "« \"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier » — franceinfo, 2 décembre 2026",
+      "u": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html",
+      "d": "2026-12-02"
+     },
+     "evolution": "Le 9 novembre 2026, dans Le Grand Continent, elle proposait de « développer le pilier européen de l'OTAN afin d'être capables d'opérer sans le concours des États-Unis »."
+    },
+    "armement": {
+     "position": "pour",
+     "texte": "Le projet d'accord qu'elle a négocié avec LFI prévoit d'exiger, dans tout programme européen d'achat d'armement, l'achat de matériel souverain sous licence d'un État membre de l'Union européenne.",
+     "citation": "obliger l'achat de matériel souverain sous licence d'un des États membres de l'Union européenne",
+     "source": {
+      "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "d": "2026-12-01"
+     },
+     "evolution": null
+    },
+    "douanes": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "numerique": {
+     "position": "pour",
+     "texte": "Dans un entretien à Libération, elle juge nécessaire de menacer des plateformes comme X d'une interdiction pendant les élections.",
+     "citation": null,
+     "source": {
+      "t": "« Ingérences dans la présidentielle : il ne faut pas avoir \"la main qui tremble\" face à TikTok et X, exhorte Glucksmann » — AFP (La Gazette France), 5 août 2026",
+      "u": "https://www.lagazettefrance.fr/article/ingerences-dans-la-presidentielle-il-ne-faut-pas-avoir-la-main-qui-tremble-face-a-tiktok-et-x-exhorte-glucksmann",
+      "d": "2026-08-05"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "Elle écrit que Donald Trump menace, insulte et « vassalise » les États européens.",
+     "citation": "Trump menace, insulte, trahit, rudoie, vassalise les États européens",
+     "source": {
+      "t": "« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026",
+      "u": "https://legrandcontinent.eu/fr/?p=369519",
+      "d": "2026-11-09"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-04-09",
+      "fait": "Marine Tondelier écrit que le remplacement du gaz russe par du gaz de schiste américain donne « à l'Amérique de Trump un moyen de faire chanter l'Union européenne ».",
+      "source": {
+       "t": "« Crise au Moyen-Orient : construire une économie souveraine post-pétrole » — blog de Marine Tondelier, 9 avril 2026",
+       "u": "https://marinetondelier.fr/blog/crise-au-moyen-orient-construire-une-economie-souveraine-post-petrole",
+       "d": "2026-04-09"
+      }
+     },
+     {
+      "date": "2026-09-04",
+      "fait": "Elle cite la méthode de Donald Trump consistant à « inonder la zone de merde » pour défendre l'interdiction du mensonge en politique.",
+      "source": {
+       "t": "« Il faut interdire le mensonge en politique » — blog de Marine Tondelier, 4 septembre 2026",
+       "u": "https://marinetondelier.fr/blog/il-faut-interdire-le-mensonge-en-politique",
+       "d": "2026-09-04"
+      }
+     },
+     {
+      "date": "2026-11-09",
+      "fait": "Elle soutient l'aide militaire à l'Ukraine « malgré les trahisons de Trump ».",
+      "source": {
+       "t": "« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026",
+       "u": "https://legrandcontinent.eu/fr/?p=369519",
+       "d": "2026-11-09"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "pour",
+     "texte": "Elle demande que les investissements chinois soient limités, contrôlés et assortis de contreparties.",
+     "citation": "Les investissements chinois doivent être limités, contrôlés et se faire contre des contreparties durables",
+     "source": {
+      "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
+      "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
+      "d": "2026-04-21"
+     },
+     "evolution": null
+    },
+    "applications": {
+     "position": "partiel",
+     "texte": "Le projet d'accord qu'elle a négocié avec LFI vise les ingérences passant par les plateformes « des Big Tech états-uniennes ou chinoises » et prévoit leur régulation, sans interdiction d'application.",
+     "citation": "Nous défendrons donc la régulation des plateformes en ligne.",
+     "source": {
+      "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
+      "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "d": "2026-12-01"
+     },
+     "evolution": null
+    },
+    "dependances": {
+     "position": "protection",
+     "texte": "Elle demande que l'Union européenne serve de levier de protection et de réindustrialisation face aux surcapacités chinoises.",
+     "citation": "Les sociétés européennes ne seront pas la variable d'ajustement des surcapacités chinoises.",
+     "source": {
+      "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
+      "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
+      "d": "2026-04-21"
+     },
+     "evolution": null
+    },
+    "droits": {
+     "position": "pour",
+     "texte": "Elle cite la négation du génocide des Ouïghours, la répression à Hong Kong et les menaces militaires contre Taïwan pour refuser toute complaisance avec le régime chinois.",
+     "citation": "me sont suffisants pour refuser toute complaisance avec le régime chinois",
+     "source": {
+      "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
+      "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
+      "d": "2026-04-21"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-04-09",
+      "fait": "Elle écrit que l'économie chinoise « reste de bout en bout tributaire du charbon » et la désigne comme une dictature.",
+      "source": {
+       "t": "« Crise au Moyen-Orient : construire une économie souveraine post-pétrole » — blog de Marine Tondelier, 9 avril 2026",
+       "u": "https://marinetondelier.fr/blog/crise-au-moyen-orient-construire-une-economie-souveraine-post-petrole",
+       "d": "2026-04-09"
+      }
+     },
+     {
+      "date": "2026-04-21",
+      "fait": "Elle publie une note intitulée « Sortir de la fascination pour la Chine », en réponse à des propos de Jean-Luc Mélenchon du 16 avril, où elle écrit qu'elle ne fera « pas de la Chine un ennemi par principe » mais la bloquera « partout où elle cherchera à faire reculer la démocratie ».",
+      "source": {
+       "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
+       "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
+       "d": "2026-04-21"
+      }
+     },
+     {
+      "date": "2026-11-09",
+      "fait": "Elle écrit que « la Chine achète des soutiens à coups d'investissements industriels ».",
+      "source": {
+       "t": "« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026",
+       "u": "https://legrandcontinent.eu/fr/?p=369519",
+       "d": "2026-11-09"
+      }
+     },
+     {
+      "date": "2026-12-01",
+      "fait": "Le projet d'accord publié avec LFI indique, sur le détroit de Taïwan, l'attachement à la liberté de circulation et à « un règlement pacifique du conflit dans le respect du droit international ».",
+      "source": {
+       "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
+       "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+       "d": "2026-12-01"
+      }
+     }
+    ]
+   },
+   "venant": []
   },
   "ren": {
    "europe": {
@@ -1471,7 +2632,166 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "armement": {
+     "position": "pour",
+     "texte": "Il veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs.",
+     "citation": "augmenter la part européenne des achats de défense français dès le premier budget",
+     "source": {
+      "t": "Une préférence européenne dans la commande publique de défense — programme de Gabriel Attal (attalpresident.fr), discours de Reims, 17 septembre 2026",
+      "u": "https://attalpresident.fr/programme/mesures/preference-europeenne-defense",
+      "d": "2026-09-17"
+     },
+     "evolution": null
+    },
+    "douanes": {
+     "position": "riposte",
+     "texte": "Le jour où Donald Trump renonce aux surtaxes visant huit pays européens dans l'affaire du Groenland, il appelle l'Europe à « parler le langage de la force » et à pouvoir brandir des sanctions crédibles.",
+     "citation": "pour faire respecter nos règles, on puisse agiter des sanctions qui soient crédibles",
+     "source": {
+      "t": "Relations États-Unis-UE : « Il faut montrer qu'on sait mordre », lance Gabriel Attal — franceinfo, 22 janvier 2026",
+      "u": "https://www.franceinfo.fr/politique/gabriel-attal/relations-etats-unis-ue-il-faut-montrer-qu-on-sait-mordre-lance-gabriel-attal_7757906.html",
+      "d": "2026-01-22"
+     },
+     "evolution": null
+    },
+    "numerique": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "Dans son discours de Reims, il affirme que les États-Unis « défient nos valeurs et nos intérêts » et refuse une Europe « vassalisée ».",
+     "citation": "Je ne veux pas que ma génération voie l'Europe devenir le 51e État américain ou la 24e province chinoise. Le temps de la vassalisation heureuse est révolu.",
+     "source": {
+      "t": "Gabriel Attal à Reims : bâtir les États-Unis d'Europe pour retrouver notre puissance — attalpresident.fr, 17 septembre 2026",
+      "u": "https://attalpresident.fr/actualites/gabriel-attal-a-reims-batir-les-etats-unis-d-europe-pour-retrouver-notre-puissance",
+      "d": "2026-09-17"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-01-22",
+      "fait": "Sur franceinfo, après le retrait des surtaxes annoncées par Donald Trump dans l'affaire du Groenland, Gabriel Attal déclare qu'il faut « montrer qu'on sait mordre » et salue le discours d'Emmanuel Macron à Davos.",
+      "source": {
+       "t": "Relations États-Unis-UE : « Il faut montrer qu'on sait mordre », lance Gabriel Attal — franceinfo, 22 janvier 2026",
+       "u": "https://www.franceinfo.fr/politique/gabriel-attal/relations-etats-unis-ue-il-faut-montrer-qu-on-sait-mordre-lance-gabriel-attal_7757906.html",
+       "d": "2026-01-22"
+      }
+     },
+     {
+      "date": "2026-06-16",
+      "fait": "Au salon Eurosatory, il propose d'étendre le parapluie nucléaire français à l'Europe, en estimant que les États-Unis « tournent progressivement le dos » au continent.",
+      "source": {
+       "t": "Eurosatory : Gabriel Attal défend souveraineté technologique et indépendance européenne pour notre défense — attalpresident.fr, 16 juin 2026",
+       "u": "https://attalpresident.fr/actualites/eurosatory-gabriel-attal-presente-sa-strategie-de-souverainete-technologique-et-d-independance-europeenne-au-salon",
+       "d": "2026-06-16"
+      }
+     },
+     {
+      "date": "2026-06-18",
+      "fait": "Sur France Info, au lendemain du G7 de Versailles, il juge l'accord sur l'Iran signé par Donald Trump « une forme de soulagement » pour la réouverture du détroit d'Ormuz, tout en le qualifiant de texte « mystérieux ».",
+      "source": {
+       "t": "Gabriel Attal sur France Info : IA, pouvoir d'achat et climat au cœur de sa campagne — attalpresident.fr, 18 juin 2026",
+       "u": "https://attalpresident.fr/actualites/gabriel-attal-sur-france-info-ia-pouvoir-d-achat-et-climat-au-coeur-de-sa-campagne",
+       "d": "2026-06-18"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "pour",
+     "texte": "Il propose des taxes à l'importation ciblées sur les produits chinois vendus à perte, en citant l'acier, les voitures électriques et les panneaux solaires.",
+     "citation": "Gabriel Attal propose des taxes à l'importation ciblées sur les produits chinois vendus à perte",
+     "source": {
+      "t": "Taxer les produits chinois vendus à perte — programme de Gabriel Attal (attalpresident.fr), 29 septembre 2026",
+      "u": "https://attalpresident.fr/programme/mesures/taxer-produits-chinois-vendus-a-perte",
+      "d": "2026-09-29"
+     },
+     "evolution": null
+    },
+    "investissements": {
+     "position": "pour",
+     "texte": "Il veut soumettre à un contrôle strict les investissements chinois dans les infrastructures sensibles (ports, télécommunications, centres de données).",
+     "citation": "soumettre les investissements chinois dans nos infrastructures les plus sensibles à un contrôle strict",
+     "source": {
+      "t": "Contrôler les investissements chinois dans nos infrastructures sensibles — programme de Gabriel Attal (attalpresident.fr), 29 septembre 2026",
+      "u": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+      "d": "2026-09-29"
+     },
+     "evolution": null
+    },
+    "applications": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "dependances": {
+     "position": "protection",
+     "texte": "Pour réduire la dépendance à la Chine (métaux critiques, composants, médicaments), il propose de relocaliser une partie de la production et défend à l'échelle européenne une politique industrielle avec une « préférence européenne assumée ».",
+     "citation": "une politique industrielle unique, avec des commandes publiques massives et une préférence européenne assumée",
+     "source": {
+      "t": "Relocaliser nos productions critiques — programme de Gabriel Attal (attalpresident.fr), 29 septembre 2026",
+      "u": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+      "d": "2026-09-29"
+     },
+     "evolution": null
+    },
+    "droits": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-10-20",
+      "fait": "Son programme rappelle qu'il a fait bloquer TikTok en Nouvelle-Calédonie pendant les émeutes de 2024, quand il était Premier ministre, et propose de pouvoir suspendre temporairement des réseaux sociaux qui contribuent à organiser des violences.",
+      "source": {
+       "t": "Gabriel Attal appelle à rétablir l'ordre et à mettre fin à l'impunité — attalpresident.fr, 20 octobre 2026",
+       "u": "https://attalpresident.fr/actualites/gabriel-attal-retablir-ordre-mettre-fin-impunite",
+       "d": "2026-10-20"
+      }
+     },
+     {
+      "date": "2026-11-19",
+      "fait": "Dans « L'Heure de vérité » (France 2), il déclare que, sur le plan économique, « la principale menace aujourd'hui pour nous, c'est la Chine ».",
+      "source": {
+       "t": "Gabriel Attal dans « L'Heure de vérité » : un candidat va-t-en-guerre ? — franceinfo / France 2, 20 novembre 2026",
+       "u": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-gabriel-attal-dans-l-heure-de-verite-un-candidat-va-t-en-guerre_8290667.html",
+       "d": "2026-11-20"
+      }
+     }
+    ]
+   },
+   "venant": [
+    {
+     "puissance": "russie",
+     "date": "2026-08-21",
+     "fait": "Selon Viginum, cité par l'AFP, une campagne de vidéos visant Gabriel Attal est imputée techniquement au mode opératoire informationnel prorusse Matriochka ; il s'agit d'une action attribuée à ce réseau, non au candidat.",
+     "source": {
+      "t": "Gabriel Attal est encore ciblé par la désinformation russe — Blick (AFP), 21 août 2026",
+      "u": "https://www.blick.ch/fr/monde/france/france-gabriel-attal-cible-par-la-desinformation-russe/7jmdytf",
+      "d": "2026-08-21"
+     }
+    }
+   ]
   },
   "hor": {
    "europe": {
@@ -1630,7 +2950,144 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "armement": {
+     "position": "pour",
+     "texte": "Il propose qu'au moins 1 % de la richesse nationale des pays de l'Union européenne soit consacré à des équipements militaires fabriqués en Europe, grâce à une préférence européenne en matière d'armements.",
+     "citation": "une vraie préférence européenne en matière d'armements",
+     "source": {
+      "t": "Défense — programme d'Édouard Philippe (edouardphilippe.fr), mis à jour le 18 novembre 2026",
+      "u": "https://www.edouardphilippe.fr/programme/defense",
+      "d": "2026-11-18"
+     },
+     "evolution": null
+    },
+    "douanes": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "numerique": {
+     "position": "partiel",
+     "texte": "Face aux géants américains et chinois du numérique, il propose un « Buy European Tech Act » et des achats groupés entre États membres, et veut par ailleurs simplifier les règles européennes sur l'IA ; son programme ne prévoit pas de taxe spécifique.",
+     "citation": "Il propose un « Buy European Tech Act » et des achats technologiques groupés entre États membres",
+     "source": {
+      "t": "Intelligence artificielle — programme d'Édouard Philippe (edouardphilippe.fr), mis à jour le 18 novembre 2026",
+      "u": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+      "d": "2026-11-18"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "nuance",
+     "texte": "Dans « L'Heure de vérité », il qualifie Donald Trump d'une « brutalité extrême », parle d'une relation dégradée, mais rappelle que les États-Unis restent des alliés et qu'il faut continuer à discuter avec lui.",
+     "citation": "Donald Trump est d'une brutalité extrême, dans les mots et dans les décisions",
+     "source": {
+      "t": "Ce qu'il faut retenir de l'interview d'Édouard Philippe dans « L'Heure de vérité » — franceinfo, 8 octobre 2026",
+      "u": "https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html",
+      "d": "2026-10-08"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2025-03-04",
+      "fait": "Sur France Inter, Édouard Philippe qualifie de « trahison » la suspension de l'aide militaire américaine à l'Ukraine et d'« embuscade » l'échange entre Donald Trump et Volodymyr Zelensky.",
+      "source": {
+       "t": "Suspension de l'aide américaine en Ukraine : « La décision américaine est une trahison », estime Édouard Philippe — franceinfo, 4 mars 2025",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/suspension-de-l-aide-americaine-en-ukraine-la-decision-americaine-est-une-trahison-estime-edouard-philippe_7109238.html",
+       "d": "2025-03-04"
+      }
+     },
+     {
+      "date": "2026-10-08",
+      "fait": "Dans « L'Heure de vérité » (France 2), il décrit une « relation dégradée » avec les États-Unis tout en déclarant qu'« ils sont toujours nos alliés ».",
+      "source": {
+       "t": "Ce qu'il faut retenir de l'interview d'Édouard Philippe dans « L'Heure de vérité » — franceinfo, 8 octobre 2026",
+       "u": "https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html",
+       "d": "2026-10-08"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "partiel",
+     "texte": "Au Mondial de l'Auto, face à la concurrence chinoise, il veut « produire en Europe et vendre en Europe, avec nos propres règles », sans proposer de nouveau droit de douane sur les voitures.",
+     "citation": "produire en Europe et vendre en Europe, avec nos propres règles",
+     "source": {
+      "t": "Mondial de l'Auto : Édouard Philippe propose un pacte pour la filière automobile — edouardphilippe.fr, 15 octobre 2026",
+      "u": "https://www.edouardphilippe.fr/actualites/mondial-de-l-auto-un-pacte-pour-la-filiere-automobile",
+      "d": "2026-10-15"
+     },
+     "evolution": null
+    },
+    "investissements": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "applications": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "dependances": {
+     "position": "protection",
+     "texte": "Il propose d'imposer aux entreprises chinoises, dans les secteurs stratégiques, des transferts de technologie, des quotas de production et des coentreprises, ainsi qu'un prix du carbone aux frontières européennes.",
+     "citation": "Dans les secteurs stratégiques, il propose d'imposer des transferts de technologie, des quotas de production et des coentreprises.",
+     "source": {
+      "t": "Entreprises et industrie — programme d'Édouard Philippe (edouardphilippe.fr), mis à jour le 18 novembre 2026",
+      "u": "https://www.edouardphilippe.fr/programme/entreprises",
+      "d": "2026-11-18"
+     },
+     "evolution": null
+    },
+    "droits": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-10-15",
+      "fait": "Au Mondial de l'Auto, dans La Voix du Nord, il déclare que l'Europe doit « cesser de toute urgence d'être naïve » face à la concurrence chinoise jugée déloyale.",
+      "source": {
+       "t": "La Voix du Nord – Édouard Philippe alerte sur l'avenir de l'automobile française — edouardphilippe.fr, 15 octobre 2026",
+       "u": "https://www.edouardphilippe.fr/actualites/dans-la-voix-du-nord-edouard-philippe-alerte-sur-l-avenir-de-l-automobile",
+       "d": "2026-10-15"
+      }
+     }
+    ]
+   },
+   "venant": [
+    {
+     "puissance": "russie",
+     "date": "2026-08-06",
+     "fait": "Viginum impute au mode opératoire russe Storm-1516 un faux reportage usurpant l'identité de BFM TV et affirmant qu'Édouard Philippe serait atteint de démence, diffusé entre le 22 juillet et le 4 août 2026 ; il s'agit d'une action attribuée à ce réseau, non au candidat.",
+     "source": {
+      "t": "Présidentielle : Glucksmann, Philippe et Attal visés par des campagnes d'ingérence russes — Les Surligneurs, 6 août 2026",
+      "u": "https://lessurligneurs.eu/presidentielle-glucksmann-philippe-et-attal-vises-par-des-campagnes-dingerence-russes/",
+      "d": "2026-08-06"
+     }
+    }
+   ]
   },
   "ne": {
    "europe": {
@@ -1799,7 +3256,134 @@
       }
      }
     ]
-   }
+   },
+   "usa": {
+    "otan": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "armement": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "douanes": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "numerique": {
+     "position": "partiel",
+     "texte": "David Lisnard s'oppose à l'interdiction des réseaux sociaux aux moins de 15 ans, mais veut proscrire pour les mineurs les mécanismes jugés addictifs des plateformes (défilement infini, notifications, publicité ciblée) ; il reproche par ailleurs à l'Europe de réguler ce qu'elle ne produit pas.",
+     "citation": "imposant aux plateformes un design protecteur par défaut",
+     "source": {
+      "t": "Réseaux sociaux : « L'interdiction est le dernier refuge de l'impuissance publique » (tribune parue dans Les Échos) — Nouvelle Énergie, 11 février 2026",
+      "u": "https://www.unenouvelleenergie.fr/reseaux-sociaux-linterdiction-est-le-dernier-refuge-de-limpuissance-publique/",
+      "d": "2026-02-11"
+     },
+     "evolution": null
+    },
+    "trump": {
+     "position": "critique",
+     "texte": "David Lisnard juge inacceptables les positions américaines sur le Groenland dès lors qu'elles visent un État « souverain et démocratique » comme le Danemark.",
+     "citation": "souverain et démocratique",
+     "source": {
+      "t": "La souveraineté ne se proclame pas, elle se finance (Europe 1 / CNews, 7 janvier 2026) — Nouvelle Énergie, 9 janvier 2026",
+      "u": "https://www.unenouvelleenergie.fr/la-souverainete-ne-se-proclame-pas-elle-se-finance/",
+      "d": "2026-01-09"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-01-21",
+      "fait": "Sur RTL, David Lisnard déclare : « Comment voulez-vous être respecté de Donald Trump quand vous n'avez pas été respecté par Abdelmadjid Tebboune ? »",
+      "source": {
+       "t": "Invité de RTL, David Lisnard tranche sur 2027, le budget et la souveraineté — Nouvelle Énergie, 22 janvier 2026",
+       "u": "https://www.unenouvelleenergie.fr/invite-de-rtl-david-lisnard-tranche-sur-2027-le-budget-et-la-souverainete/",
+       "d": "2026-01-22"
+      }
+     },
+     {
+      "date": "2026-04-20",
+      "fait": "Sur BFMTV, David Lisnard constate que la France ne peut pas soutenir l'Ukraine sans le renseignement américain.",
+      "source": {
+       "t": "Quelle est la position de David Lisnard sur la guerre en Ukraine ? — Nouvelle Énergie, mis à jour le 27 novembre 2026",
+       "u": "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
+       "d": "2026-11-27"
+      }
+     },
+     {
+      "date": "2026-07-03",
+      "fait": "Au meeting de Saint-Raphaël, David Lisnard dénonce « la soumission numérique qui fait de la France et de l'Europe une colonie numérique de la Chine et des États-Unis ».",
+      "source": {
+       "t": "Quel candidat à la présidentielle 2027 a une vision sur l'intelligence artificielle ? — Nouvelle Énergie, 2026",
+       "u": "https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/",
+       "d": "2026-07-03"
+      }
+     }
+    ]
+   },
+   "chine": {
+    "vehicules": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "investissements": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "applications": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "dependances": {
+     "position": "inconnu",
+     "texte": null,
+     "citation": null,
+     "source": null,
+     "evolution": null
+    },
+    "droits": {
+     "position": "pour",
+     "texte": "Dans son livre Ainsi va la France (2025), David Lisnard range la Chine, qui « accroît sa pression sur Taïwan », parmi les « empires illibéraux » et appelle les démocraties à la résistance face à ces « autocrates conquérants ».",
+     "citation": "la Chine qui accroît sa pression sur Taïwan",
+     "source": {
+      "t": "Quelle est la position de David Lisnard sur la guerre en Ukraine ? (citations du livre Ainsi va la France, 2025) — Nouvelle Énergie, mis à jour le 27 novembre 2026",
+      "u": "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
+      "d": "2026-11-27"
+     },
+     "evolution": null
+    },
+    "faits": [
+     {
+      "date": "2026-04-22",
+      "fait": "Dans son discours « En finir avec la bureaucratie », David Lisnard estime que les normes techniques chinoises s'imposeront à l'échelle mondiale dans l'intelligence artificielle, la 5G et les énergies renouvelables, et que l'Europe « régule ce qu'elle n'a pas su inventer ».",
+      "source": {
+       "t": "Quel candidat à la présidentielle 2027 a une vision sur l'intelligence artificielle ? — Nouvelle Énergie, 2026",
+       "u": "https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/",
+       "d": "2026-04-22"
+      }
+     }
+    ]
+   },
+   "venant": []
   }
  },
  "votes": {
@@ -3087,6 +4671,666 @@
      "ne": {
       "position": "absent",
       "detail": "aucun eurodéputé de cette formation",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2024-10-10",
+    "numero": "B10-0101/2024 (HowTheyVote 169857)",
+    "intitule": "Résolution sur les Ouïghours injustement emprisonnés en Chine, notamment Ilham Tohti et Gulshan Abbas",
+    "resultat": "Adopté : 540 pour, 23 contre, 47 abstentions",
+    "sens": "pour = condamner la détention des Ouïghours Ilham Tohti et Gulshan Abbas et demander leur libération",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 10 octobre 2024)",
+     "u": "https://howtheyvote.eu/votes/169857"
+    },
+    "votes": {
+     "rn": {
+      "position": "pour",
+      "detail": "24 pour, 0 contre, 2 abstentions, 3 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "absent",
+      "detail": "0 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 1 abstention",
+      "explication": null
+     },
+     "lfi": {
+      "position": "pour",
+      "detail": "9 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "12 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "2 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2024-10-24",
+    "numero": "RC-B10-0134/2024 (HowTheyVote 170351)",
+    "intitule": "Résolution sur la lecture par la Chine de la résolution 2758 de l'ONU et ses provocations militaires autour de Taïwan",
+    "resultat": "Adopté : 432 pour, 60 contre, 71 abstentions",
+    "sens": "pour = affirmer que la résolution 2758 de l'ONU ne tranche pas le statut de Taïwan, défendre le statu quo dans le détroit et dénoncer les pressions militaires chinoises",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 24 octobre 2024)",
+     "u": "https://howtheyvote.eu/votes/170351"
+    },
+    "votes": {
+     "rn": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 26 abstentions, 3 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "lfi": {
+      "position": "contre",
+      "detail": "0 pour, 8 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "11 pour, 0 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2026-01-22",
+    "numero": "RC-B10-0068/2026 (HowTheyVote 184067)",
+    "intitule": "Résolution sur la condamnation de Jimmy Lai à Hong Kong",
+    "resultat": "Adopté : 503 pour, 9 contre, 100 abstentions",
+    "sens": "pour = dénoncer la condamnation du patron de presse hongkongais Jimmy Lai au titre de la loi sur la sécurité nationale",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 22 janvier 2026)",
+     "u": "https://howtheyvote.eu/votes/184067"
+    },
+    "votes": {
+     "rn": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 29 abstentions",
+      "explication": null
+     },
+     "rec": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lfi": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 6 abstentions, 3 n'ont pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "10 pour, 0 contre, 0 abstention, 3 n'ont pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "2 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2025-07-10",
+    "numero": "RC-B10-0324/2025/REV1 (HowTheyVote 178231)",
+    "intitule": "Résolution sur la réponse aux restrictions chinoises à l'exportation de matières premières critiques",
+    "resultat": "Adopté : 523 pour, 75 contre, 14 abstentions",
+    "sens": "pour = demander une réponse européenne aux restrictions d'exportation décidées par Pékin et réduire la dépendance de l'UE à la Chine pour les matières premières critiques",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 10 juillet 2025)",
+     "u": "https://howtheyvote.eu/votes/178231"
+    },
+    "votes": {
+     "rn": {
+      "position": "pour",
+      "detail": "26 pour, 0 contre, 0 abstention, 3 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "lfi": {
+      "position": "contre",
+      "detail": "0 pour, 7 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "10 pour, 0 contre, 0 abstention, 3 n'ont pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "2 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2026-04-30",
+    "numero": "RC-B10-0216/2026 (HowTheyVote 192365)",
+    "intitule": "Résolution sur la nouvelle loi chinoise « d'unité et de progrès ethniques » et la répression des identités minoritaires",
+    "resultat": "Adopté : 439 pour, 52 contre, 71 abstentions",
+    "sens": "pour = condamner une loi chinoise qui renforce l'assimilation des Tibétains, des Ouïghours et des Mongols",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 30 avril 2026)",
+     "u": "https://howtheyvote.eu/votes/192365"
+    },
+    "votes": {
+     "rn": {
+      "position": "partage",
+      "detail": "10 pour, 0 contre, 16 abstentions, 3 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lfi": {
+      "position": "absent",
+      "detail": "0 pour, 0 contre, 0 abstention, 9 n'ont pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "12 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "3 pour, 0 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "6 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "hor": {
+      "position": "partage",
+      "detail": "1 pour, 1 contre, 0 abstention",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2026-10-07",
+    "numero": "A10-0237/2026 (HowTheyVote 197457)",
+    "intitule": "Recommandation sur les relations politiques entre l'UE et la Chine",
+    "resultat": "Adopté : 454 pour, 86 contre, 110 abstentions",
+    "sens": "pour = défendre une ligne de réciprocité commerciale et de pression sur les droits humains à l'égard de Pékin, tout en lui demandant de peser sur la Russie pour mettre fin à la guerre en Ukraine",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 7 octobre 2026)",
+     "u": "https://howtheyvote.eu/votes/197457"
+    },
+    "votes": {
+     "rn": {
+      "position": "pour",
+      "detail": "26 pour, 0 contre, 0 abstention, 3 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lfi": {
+      "position": "contre",
+      "detail": "0 pour, 8 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "12 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "6 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "2 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "usa",
+    "assemblee": "PE",
+    "date": "2025-11-27",
+    "numero": "RC-B10-0545/2025 (HowTheyVote 182353)",
+    "intitule": "Résolution sur la position de l'UE face au plan de paix pour l'Ukraine soutenu par les États-Unis",
+    "resultat": "Adopté : 401 pour, 70 contre, 90 abstentions",
+    "sens": "pour = exiger une paix fondée sur le droit international et l'intégrité territoriale de l'Ukraine, en réponse au plan de paix soutenu par les États-Unis",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 27 novembre 2025)",
+     "u": "https://howtheyvote.eu/votes/182353"
+    },
+    "votes": {
+     "rn": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 28 abstentions, 1 n'a pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "absent",
+      "detail": "0 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "lfi": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 7 abstentions, 2 n'ont pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "11 pour, 0 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "usa",
+    "assemblee": "PE",
+    "date": "2026-06-16",
+    "numero": "A10-0069/2026 – accord provisoire, vote final (HowTheyVote 193474)",
+    "intitule": "Règlement baissant les droits de douane européens sur des produits américains (volet tarifaire de l'accord UE–États-Unis du 27 juillet 2025)",
+    "resultat": "Adopté : 440 pour, 151 contre, 50 abstentions",
+    "sens": "pour = appliquer les baisses de droits de douane promises par l'UE dans l'accord du 27 juillet 2025, avec une échéance fin 2029 et une clause de sauvegarde",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 16 juin 2026)",
+     "u": "https://howtheyvote.eu/votes/193474"
+    },
+    "votes": {
+     "rn": {
+      "position": "contre",
+      "detail": "0 pour, 27 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 1 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lfi": {
+      "position": "contre",
+      "detail": "0 pour, 7 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "contre",
+      "detail": "0 pour, 12 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "contre",
+      "detail": "0 pour, 4 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ren": {
+      "position": "contre",
+      "detail": "1 pour, 5 contre, 0 abstention",
+      "explication": null
+     },
+     "hor": {
+      "position": "contre",
+      "detail": "0 pour, 1 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "usa",
+    "assemblee": "PE",
+    "date": "2026-06-16",
+    "numero": "A10-0070/2026 – accord provisoire, vote final (HowTheyVote 193515)",
+    "intitule": "Règlement prolongeant l'exemption de droits de douane sur certains produits américains, second volet de l'accord UE–États-Unis du 27 juillet 2025",
+    "resultat": "Adopté : 444 pour, 152 contre, 54 abstentions",
+    "sens": "pour = maintenir à zéro les droits de douane européens sur ces importations américaines, comme convenu avec Washington",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 16 juin 2026)",
+     "u": "https://howtheyvote.eu/votes/193515"
+    },
+    "votes": {
+     "rn": {
+      "position": "contre",
+      "detail": "0 pour, 27 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "rec": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 1 abstention",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention",
+      "explication": null
+     },
+     "lfi": {
+      "position": "contre",
+      "detail": "0 pour, 7 contre, 0 abstention, 2 n'ont pas voté",
+      "explication": null
+     },
+     "ps": {
+      "position": "contre",
+      "detail": "0 pour, 12 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "eco": {
+      "position": "contre",
+      "detail": "0 pour, 4 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ren": {
+      "position": "contre",
+      "detail": "1 pour, 4 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "hor": {
+      "position": "contre",
+      "detail": "0 pour, 1 contre, 0 abstention, 1 n'a pas voté",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun élu au Parlement européen",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "usa",
+    "assemblee": "AN",
+    "date": "2026-02-03",
+    "numero": "Scrutin n° 5300 – proposition de résolution européenne (article unique)",
+    "intitule": "Résolution européenne de soutien au Danemark et au Groenland et pour une coopération de défense renforcée",
+    "resultat": "Adopté : 50 pour, 0 contre, 4 abstentions",
+    "sens": "pour = soutenir le Danemark et le Groenland face aux revendications américaines sur l'île et plaider pour une défense européenne plus intégrée",
+    "source": {
+     "t": "Assemblée nationale, analyse du scrutin n° 5300 (3 février 2026)",
+     "u": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5300"
+    },
+    "votes": {
+     "rn": {
+      "position": "pour",
+      "detail": "6 pour, 0 contre, 0 abstention (groupe de 122 membres)",
+      "explication": null
+     },
+     "rec": {
+      "position": "absent",
+      "detail": "aucun député à l'Assemblée nationale",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention (groupe de 49 membres)",
+      "explication": null
+     },
+     "lfi": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 2 abstentions (groupe de 71 membres)",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "7 pour, 0 contre, 0 abstention (groupe de 69 membres)",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "8 pour, 0 contre, 0 abstention (groupe de 38 membres)",
+      "explication": null
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "17 pour, 0 contre, 0 abstention, 2 non-votants (groupe de 92 membres)",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "2 pour, 0 contre, 0 abstention (groupe de 34 membres)",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun député à l'Assemblée nationale",
+      "explication": null
+     }
+    }
+   },
+   {
+    "theme": "usa",
+    "assemblee": "AN",
+    "date": "2026-02-04",
+    "numero": "Scrutin n° 5313 – proposition de résolution européenne (article unique)",
+    "intitule": "Résolution européenne demandant le rejet de l'accord UE–États-Unis du 27 juillet 2025 sur les droits de douane et le commerce",
+    "resultat": "Adopté : 83 pour, 7 contre, 7 abstentions",
+    "sens": "pour = demander au gouvernement de s'opposer à l'accord commercial conclu entre l'UE et les États-Unis le 27 juillet 2025",
+    "source": {
+     "t": "Assemblée nationale, analyse du scrutin n° 5313 (4 février 2026)",
+     "u": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5313"
+    },
+    "votes": {
+     "rn": {
+      "position": "pour",
+      "detail": "20 pour, 0 contre, 0 abstention (groupe de 122 membres)",
+      "explication": null
+     },
+     "rec": {
+      "position": "absent",
+      "detail": "aucun député à l'Assemblée nationale",
+      "explication": null
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention (groupe de 49 membres)",
+      "explication": null
+     },
+     "lfi": {
+      "position": "pour",
+      "detail": "17 pour, 0 contre, 0 abstention (groupe de 71 membres)",
+      "explication": null
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "16 pour, 0 contre, 0 abstention (groupe de 69 membres)",
+      "explication": null
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "9 pour, 0 contre, 0 abstention (groupe de 38 membres)",
+      "explication": null
+     },
+     "ren": {
+      "position": "partage",
+      "detail": "2 pour, 7 contre, 6 abstentions, 2 non-votants (groupe de 92 membres)",
+      "explication": null
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "2 pour, 0 contre, 1 abstention (groupe de 34 membres)",
+      "explication": null
+     },
+     "ne": {
+      "position": "absent",
+      "detail": "aucun député à l'Assemblée nationale",
       "explication": null
      }
     }

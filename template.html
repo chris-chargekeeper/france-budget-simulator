@@ -665,6 +665,13 @@ body.adv .simple-only{display:none!important}
 }
 
 /* Europe et Ukraine : deux axes, une grille identique pour tous */
+.eu-onglets:empty{display:none}
+.eu-onglets{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 12px}
+.eu-ong-lab{font-size:12.5px;color:var(--ink-3);margin-right:2px}
+.eu-ong{font:500 13px "IBM Plex Sans",sans-serif;padding:5px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink-2);cursor:pointer}
+.eu-ong.on{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.eu-ong:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eu-liste td small{color:var(--ink-3)}
 .eu-axe{margin:4px 0 22px}
 .eu-axe h3{font:600 15px "IBM Plex Sans",sans-serif;color:var(--ink);margin:0 0 2px}
 .eu-axe .eu-q{margin:0 0 10px;font-size:12.5px;color:var(--ink-3)}
@@ -1700,11 +1707,12 @@ footer{padding-bottom:120px}
 
   <section id="europe" aria-labelledby="h-eu">
     <div class="sec-head">
-      <div><div class="eyebrow">Au-delà du budget</div><h2 id="h-eu">Europe et Ukraine : où se situe chaque candidat</h2></div>
-      <p>Deux choix qui engagent la France bien au-delà de ses comptes. Même grille de questions pour tous ; chaque réponse renvoie à sa source.</p>
+      <div><div class="eyebrow">Au-delà du budget</div><h2 id="h-eu">L'Europe et les grandes puissances : où se situe chaque candidat</h2></div>
+      <p>L'Union européenne, puis la Russie, les États-Unis et la Chine : des choix qui engagent la France bien au-delà de ses comptes. Même grille de questions pour tous ; chaque réponse renvoie à sa source.</p>
     </div>
     <div class="panel eu">
       <div class="eu-axe" id="euAxeEurope"></div>
+      <div class="eu-onglets" id="euOnglets" role="tablist" aria-label="Puissance"></div>
       <div class="eu-axe" id="euAxeUkraine"></div>
       <p class="eu-aide">Cliquez sur un candidat pour voir ses réponses, leurs sources et les votes de son parti.</p>
       <div class="eu-detail" id="euDetail"></div>
@@ -3439,7 +3447,7 @@ function renderBalances(scen, base){
 /** Les postes de fonctionnaires en jeu : chaque annonce rapportée aux effectifs réels et aux départs à la retraite. */
 /** Europe et Ukraine : chaque candidat placé sur deux axes par une grille identique (dataset/simulateur/europe.json),
  *  le détail de ses réponses sourcées, et les votes de son parti au Parlement. */
-let euSel = null, euLarg = 0;
+let euSel = null, euLarg = 0, euPuis = 'ukraine';
 // les voies se recalculent quand la largeur change vraiment (rotation d'un téléphone, fenêtre redimensionnée)
 window.addEventListener('resize', () => {
   const h = document.getElementById('euAxeEurope'); if (!h) return;
@@ -3453,11 +3461,25 @@ function renderEuropeUkraine(){
   const ids = Object.keys(EU.candidats).filter(id => byId[id] && !byId[id].retire && !byId[id].horsCourse);
   const lien = s => s && s.u ? `<a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>` : '';
   const court = p => p.candidat.split(' ').slice(1).join(' ') || p.candidat;
-  const crit = ax => EU.criteres[ax];
-  const points = (id, ax) => crit(ax).reduce((t, c) => {
-    const r = EU.candidats[id][ax][c.id]; return t + ((r && c.valeurs[r.position]) ? c.valeurs[r.position].points : 0); }, 0);
-  const connus = (id, ax) => crit(ax).filter(c => { const r = EU.candidats[id][ax][c.id]; return r && c.valeurs[r.position]; }).length;
+  const crit = ax => EU.criteres[ax] || [];
+  const rep = (id, ax, c) => ((EU.candidats[id] || {})[ax] || {})[c.id];
+  const points = (id, ax) => crit(ax).reduce((t, c) => { const r = rep(id, ax, c); return t + ((r && c.valeurs[r.position]) ? c.valeurs[r.position].points : 0); }, 0);
+  const connus = (id, ax) => crit(ax).filter(c => { const r = rep(id, ax, c); return r && c.valeurs[r.position]; }).length;
   const borne = (ax, f) => crit(ax).reduce((t, c) => t + f(...Object.values(c.valeurs).map(v => v.points), 0), 0);
+  // les puissances : Russie (à travers l'Ukraine), États-Unis, Chine ; chacune n'apparaît que si sa grille existe
+  const PUIS = [
+    {ax: 'ukraine', nom: 'russie', onglet: 'Russie et Ukraine', titre: "La Russie et l'Ukraine", rapport: 'à la Russie', des: 'de la Russie',
+     q: "Aide, sanctions contre la Russie, garanties de sécurité : s'engager davantage ou se désengager ?", g: 'Désengagement', d: 'Soutien renforcé',
+     votes: "sur l'Ukraine et la Russie depuis 2022, {lieu} : soutien à l'Ukraine, prêts, sanctions, enfants déportés…"},
+    {ax: 'usa', nom: 'usa', onglet: 'États-Unis', titre: 'Les États-Unis', rapport: 'aux États-Unis', des: 'des États-Unis',
+     q: "OTAN, armement, droits de douane, numérique, Donald Trump : rester proche de Washington ou prendre ses distances ?", g: 'Proche de Washington', d: 'À distance de Washington',
+     votes: "sur les États-Unis, {lieu} : commerce, droits de douane, numérique…"},
+    {ax: 'chine', nom: 'chine', onglet: 'Chine', titre: 'La Chine', rapport: 'à la Chine', des: 'de la Chine',
+     q: "Voitures électriques, investissements, applications, dépendances, droits de l'homme : ouverture ou fermeté envers Pékin ?", g: 'Ouverture à Pékin', d: 'Fermeté envers Pékin',
+     votes: "sur la Chine, {lieu} : droits de l'homme, Taïwan, commerce, ingérences…"},
+  ].filter(x => crit(x.ax).length);
+  if (!PUIS.some(x => x.ax === euPuis)) euPuis = PUIS[0].ax;
+  const P = PUIS.find(x => x.ax === euPuis);
   if (euSel && !ids.includes(euSel)) euSel = null;
   const sel = euSel || (ids.includes(state.party) ? state.party : null);
 
@@ -3496,7 +3518,15 @@ function renderEuropeUkraine(){
       + (peuConnus ? `<p class="eu-q eu-peu">Contour en pointillés : moins de la moitié des réponses sont connues, la place est donc provisoire.</p>` : ''));
   }
   axe(hostE, 'europe', "L'Europe", "Sortir, reprendre la main sur les règles, ou aller plus loin ensemble ?", "Moins d'Europe", "Plus d'Europe");
-  axe($('#euAxeUkraine'), 'ukraine', "L'Ukraine", "Aide, sanctions contre la Russie, garanties de sécurité : s'engager davantage ou se désengager ?", "Désengagement", "Soutien renforcé");
+
+  // onglets des puissances
+  const ong = $('#euOnglets');
+  if (ong) {
+    ong.innerHTML = PUIS.length > 1 ? `<span class="eu-ong-lab">Face à</span>` + PUIS.map(x =>
+      `<button type="button" role="tab" class="eu-ong${x.ax === euPuis ? ' on' : ''}" aria-selected="${x.ax === euPuis}" data-ax="${x.ax}">${x.onglet}</button>`).join('') : '';
+    ong.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { euPuis = b.dataset.ax; renderEuropeUkraine(); }));
+  }
+  axe($('#euAxeUkraine'), P.ax, P.titre, P.q, P.g, P.d);
 
   // détail du candidat choisi
   const det = $('#euDetail'); det.textContent = '';
@@ -3504,7 +3534,7 @@ function renderEuropeUkraine(){
     const p = byId[sel], C = EU.candidats[sel];
     const bloc = (ax, titre) => {
       const lignes = crit(ax).map(c => {
-        const r = C[ax][c.id] || {}, v = c.valeurs[r.position];
+        const r = (C[ax] || {})[c.id] || {}, v = c.valeurs[r.position];
         const t = [r.texte, r.source ? `Source : ${lien(r.source)}` : ''].filter(Boolean).join(' ');
         const evo = r.evolution ? `<span class="adv-only"> Auparavant : ${r.evolution}</span>` : '';
         return `<div class="eu-l"><span>${c.lab}</span><span class="eu-v${v ? '' : ' nc'}">${v ? v.lab : 'Non précisé'}</span>`
@@ -3512,23 +3542,28 @@ function renderEuropeUkraine(){
       }).join('');
       return `<div><h5>${titre} · ${connus(sel, ax)} réponses sur ${crit(ax).length} connues</h5>${lignes}</div>`;
     };
-    const faits = (C.ukraine.russie || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+    const liste = l => (l || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''))
       .map(f => `<li><b>${frDate(f.date)}</b> — ${f.fait}${f.source ? ` (${lien(f.source)})` : ''}</li>`).join('');
+    const faits = liste(P.ax === 'ukraine' ? (C.ukraine || {}).russie : (C[P.ax] || {}).faits);
+    const venant = liste((C.venant || []).filter(f => f.puissance === P.nom));
     det.innerHTML = `<h4>${p.candidat}</h4><p class="eu-sous">${p.nom}</p>`
       + `<details class="eu-rep"${state.adv ? ' open' : ''}><summary><b>Ses réponses question par question, avec les sources</b>`
-      + ` <span class="eu-q">Europe ${connus(sel, 'europe')}/${crit('europe').length} · Ukraine ${connus(sel, 'ukraine')}/${crit('ukraine').length} réponses connues</span></summary>`
-      + `<div class="eu-grille">${bloc('europe', 'Europe')}${bloc('ukraine', 'Ukraine')}</div></details>`
-      + (faits ? `<details class="eu-faits"><summary><b>Son rapport à la Russie : les faits relevés</b></summary>`
-        + `<ul>${faits}</ul></details>` : '');
+      + ` <span class="eu-q">Europe ${connus(sel, 'europe')}/${crit('europe').length} · ${P.onglet} ${connus(sel, P.ax)}/${crit(P.ax).length} réponses connues</span></summary>`
+      + `<div class="eu-grille">${bloc('europe', 'Europe')}${bloc(P.ax, P.onglet)}</div></details>`
+      + (faits ? `<details class="eu-faits"><summary><b>Son rapport ${P.rapport} : les faits relevés</b></summary><ul>${faits}</ul></details>` : '')
+      + (venant ? `<details class="eu-faits"><summary><b>Les actes ${P.des} envers sa candidature ou son parti</b></summary>`
+        + `<p class="eu-q">Des actes ${P.des} (soutiens, critiques, sanctions, campagnes attribuées par une autorité officielle), pas du candidat.</p><ul>${venant}</ul></details>` : '');
   }
 
-  // votes des partis
-  const VO = EU.votes, sc = VO.scrutins, vh = $('#euVotes');
+  // votes des partis, sur la puissance choisie
+  const VO = EU.votes, sc = VO.scrutins.filter(s => (s.theme || 'russie') === P.nom), vh = $('#euVotes');
   const ORDRE = ['pour', 'abstention', 'contre', 'partage'];
   const LAB = {pour: 'pour', abstention: 'abstention', contre: 'contre', partage: 'partagé'};
-  let html = `<h4>Ce que leur parti a voté</h4><p class="eu-q">${sc.length} votes sur l'Ukraine et la Russie depuis 2022, `
-    + `à l'Assemblée nationale et au Parlement européen : soutien à l'Ukraine, prêts, sanctions, enfants déportés…</p>`
-    + `<div class="eu-leg">${ORDRE.map(k => `<span><i class="eu-barre-${k}" style="background:${k === 'pour' ? 'var(--rec)' : k === 'contre' ? 'var(--dep)' : k === 'abstention' ? 'color-mix(in srgb,var(--ink) 30%,var(--surface))' : 'var(--rule)'}"></i>${LAB[k]}</span>`).join('')}</div>`;
+  if (!sc.length) { vh.innerHTML = ''; }
+  else {
+  let html = `<h4>Ce que leur parti a voté</h4><p class="eu-q">${sc.length} vote${sc.length > 1 ? 's' : ''} ${P.votes.replace('{lieu}', [sc.some(s => s.assemblee === 'AN') && "à l'Assemblée nationale", sc.some(s => s.assemblee === 'PE') && 'au Parlement européen'].filter(Boolean).join(' et '))}</p>`
+    + `<div class="eu-leg">${ORDRE.map(k => `<span><i class="eu-barre-${k}" style="background:${k === 'pour' ? 'var(--rec)' : k === 'contre' ? 'var(--dep)' : k === 'abstention' ? 'color-mix(in srgb,var(--ink) 30%,var(--surface))' : 'var(--rule)'}"></i>${LAB[k]}</span>`).join('')}</div>`
+    + (P.ax !== 'ukraine' ? `<p class="eu-q">Voter pour un texte ne dit pas, à lui seul, une proximité ou une distance : le sens de chaque vote est précisé dans le détail.</p>` : '');
   ids.forEach(id => {
     const p = byId[id], n = {}; let tot = 0;
     sc.forEach(s => { const v = (s.votes[id] || {}).position; if (v && v !== 'absent') { n[v] = (n[v] || 0) + 1; tot++; } });
@@ -3541,10 +3576,11 @@ function renderEuropeUkraine(){
   });
   const code = v => ({pour: 'P', contre: 'C', abstention: 'A', partage: '½', absent: '–'})[v] || '–';
   html += `<details class="adv-only eu-tout"><summary>Voir le détail des ${sc.length} votes, parti par parti</summary><div class="scroller"><table class="eu-liste"><thead><tr><th>Vote</th>${ids.map(id => `<th>${byId[id].sigle}</th>`).join('')}</tr></thead><tbody>`
-    + sc.map(s => `<tr><td>${frDate(s.date)} · ${s.assemblee === 'AN' ? 'Assemblée' : 'Parl. européen'} · ${lien({t: s.intitule, u: s.source && s.source.u})}</td>`
+    + sc.map(s => `<tr><td>${frDate(s.date)} · ${s.assemblee === 'AN' ? 'Assemblée' : 'Parl. européen'} · ${lien({t: s.intitule, u: s.source && s.source.u})}${s.sens ? `<br><small>${s.sens}</small>` : ''}</td>`
       + ids.map(id => { const v = (s.votes[id] || {}).position; return `<td class="${v}">${code(v)}</td>`; }).join('') + '</tr>').join('')
     + `</tbody></table><p class="repart-src">P pour, C contre, A abstention, ½ partagé, – pas d'élu. ${VO.regle}</p></div></details>`;
   vh.innerHTML = html;
+  }
   $('#euRegle').textContent = EU.regle + " Une case « non précisé » signifie qu'aucune source fiable n'a été trouvée : elle ne vaut ni pour ni contre.";
   $('#euSrc').innerHTML = `Positions relevées le ${frDate(EU.updated)} dans les programmes, discours, entretiens et comptes rendus parlementaires (une source par réponse). Votes : `
     + VO.sources.map(lien).join(' ; ') + '.';
