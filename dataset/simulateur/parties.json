@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -355,7 +355,7 @@
       "candidat": "Gabriel Attal",
       "avatar": "h",
       "couleur": "#D9A227",
-      "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates »",
+      "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "150 Md€ d'économies sur le quinquennat",
@@ -414,6 +414,10 @@
         {
           "t": "Ce qu'il faut retenir de l'interview de Gabriel Attal dans « L'Heure de vérité » — franceinfo, 19 novembre 2026",
           "u": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html"
+        },
+        {
+          "t": "« Ceux qui refusent la primaire de la droite et du centre sont irresponsables », Jad Zahab — franceinfo, 1er décembre 2026",
+          "u": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html"
         }
       ]
     },

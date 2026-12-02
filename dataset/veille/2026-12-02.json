@@ -1,0 +1,580 @@
+{
+  "patch": {
+    "_comment": "Veille du 2 décembre 2026 : Sénat (1er déc., PLF 2027, 2e partie), QAG AN, Grand oral du tourisme, accord LFI–Écologistes ; pas de nouveau sondage, contexte inchangé.",
+    "releve": "2026-12-02",
+    "annonces": [
+      {
+        "date": "2026-12-01",
+        "verbatim": "un contre-budget complet qui améliore le solde de 70 milliards d'euros",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "rn",
+        "qui": "Edwige Diaz",
+        "fonction": "Présidente du groupe RN (UNT) au Sénat",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Transformation et fonction publiques",
+        "quoi": "Oppose au PLF le contre-budget du RN, qui améliorerait selon elle le solde de 70 Md€ ; refuse la désindexation des pensions et promet une règle d'or fiscale dans la Constitution.",
+        "mesure": null,
+        "montant": 70,
+        "type": "economie",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_349",
+        "ecart": "Ordre de grandeur oral ; le contre-budget RN déjà en base retient environ 71,5 Md€ d'économie nette."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Nous défendons des économies sur les agences et opérateurs, sur le parc immobilier de l'État, sur son train de vie : 20 milliards d'euros économisés.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "rn",
+        "qui": "Edwige Diaz",
+        "fonction": "Présidente du groupe RN (UNT) au Sénat",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Transformation et fonction publiques",
+        "quoi": "Chiffre à 20 Md€ les économies du RN sur les agences et opérateurs, le parc immobilier de l'État et son train de vie, réunis en une seule enveloppe ; veut la TVA prélevée à la source et la carte Vitale biométrique contre la fraude.",
+        "mesure": null,
+        "montant": 20,
+        "type": "economie",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_351",
+        "ecart": "Périmètre plus large que la mesure « agences » (8 Md€ au contre-budget RN) : immobilier et train de vie inclus, sans ventilation ; non imputé à une mesure."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "140 milliards d'euros d'économies... d'ici à 2032, une dette ramenée à 112 %",
+        "verifie": true,
+        "contredit": "non",
+        "parti": "rn",
+        "qui": "Carine Leroy",
+        "fonction": "Sénatrice RN (groupe UNT), ni porte-parole ni présidente de groupe",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, missions Engagements financiers et Remboursements et dégrèvements",
+        "quoi": "Redit le plan de Marine Le Pen : 140 Md€ d'économies d'ici 2032, dette ramenée à 112 % du PIB, règle d'or soumise à référendum, aucun nouvel impôt.",
+        "mesure": null,
+        "montant": 140,
+        "type": "economie",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_760"
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Faisons de même avec les APL, pour une économie de 1,2 milliard d'euros.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "rn",
+        "qui": "Thierry d'Aigremont",
+        "fonction": "Sénateur RN (UNT), premier signataire, amendement cosigné par Edwige Diaz",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Cohésion des territoires, amendement II-1458",
+        "quoi": "Réserve l'APL aux étrangers extracommunautaires justifiant de cinq ans d'affiliation à la sécurité sociale au titre d'une activité professionnelle, pour 1,2 Md€ d'économies ; rejeté.",
+        "mesure": "immigration",
+        "montant": 1.2,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1458.html",
+        "ecart": "Amendement parlementaire ; ne remplace pas le chiffrage de la mesure immigration du programme (règle 3)."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "L'État n'en financerait que les intérêts, soit 300 millions d'euros au lieu de 1,2 milliard.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "rn",
+        "qui": "Thierry d'Aigremont",
+        "fonction": "Sénateur RN (UNT), amendement du groupe cosigné par Edwige Diaz, défendu par Carine Leroy",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Cohésion des territoires, amendement II-1460",
+        "quoi": "Supprime la dotation de l'Anah (5,4 Md€ en autorisations d'engagement, 1,23 Md€ en crédits de paiement) et crée un programme « 100 % Rénov' » de 300 M€ qui paierait les intérêts d'un prêt à taux zéro ouvert à tous les propriétaires ; solde de 933 M€ de crédits de paiement en moins ; rejeté.",
+        "mesure": null,
+        "montant": 0.933,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1460.html",
+        "ecart": "La base décrit le « 100 % Rénov' » à moins de 700 M€ cumulés sur le quinquennat ; ici 300 M€ dès 2027. Pas de mesure Anah au catalogue."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": null,
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "rn",
+        "qui": "Thierry d'Aigremont",
+        "fonction": "Sénateur RN (UNT), amendement du groupe cosigné par Edwige Diaz",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Cohésion des territoires, amendement II-1464",
+        "quoi": "Supprime la subvention pour charges de service public de l'ANCT (52,6 M€), ses missions étant reprises par les préfectures ; rejeté.",
+        "mesure": "agences",
+        "montant": 0.053,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1464.html",
+        "ecart": "Amendement parlementaire ; ne remplace pas le chiffrage de la mesure agences du contre-budget (règle 3)."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Nous minorons de 155 millions d'euros les crédits de l'Anah et de l'ANCT.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "lr",
+        "qui": "Mathieu Darnaud",
+        "fonction": "Président du groupe LR au Sénat, premier signataire",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Cohésion des territoires, amendement II-930 rect.",
+        "quoi": "Réduit de 155 M€ les crédits de l'Anah (130 M€) et de l'ANCT (25 M€) au vu de leur trésorerie ; rejeté.",
+        "mesure": "agences",
+        "montant": 0.155,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-930.html",
+        "ecart": "Amendement du groupe sénatorial, Bruno Retailleau non signataire ; s'ajoute aux 190 M€ (Ademe-OFB) du 30 novembre."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": null,
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "lr",
+        "qui": "Albéric de Montgolfier",
+        "fonction": "Sénateur LR, rapporteur spécial au nom de la commission des finances ; n'engage ni le parti ni le candidat",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Gestion des finances publiques, amendement II-17",
+        "quoi": "Ne remplace qu'un départ à la retraite sur deux dans la fonction publique d'État, hors Éducation nationale et ministères régaliens : environ 23 000 ETP et 350 M€ de crédits en moins selon l'amendement (700 M€ en année pleine selon la commission, d'après Public Sénat) ; adopté contre l'avis du Gouvernement.",
+        "mesure": "effectifs",
+        "montant": 0.35,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-17.html",
+        "ecart": "Amendement de la commission des finances, rattaché à LR avec prudence ; ne remplace pas le chiffrage de la mesure effectifs du candidat (règle 3)."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": null,
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "lr",
+        "qui": "Albéric de Montgolfier",
+        "fonction": "Sénateur LR, rapporteur spécial au nom de la commission des finances ; n'engage ni le parti ni le candidat",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, amendement II-19",
+        "quoi": "Porte à trois jours le délai de carence dans la fonction publique d'État, pour 112 M€ d'économies ; adopté contre l'avis du Gouvernement.",
+        "mesure": null,
+        "montant": 0.112,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-19.html",
+        "ecart": "Pas d'équivalent au catalogue ; amendement de commission, rattaché à LR avec prudence."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": null,
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "lr",
+        "qui": "Albéric de Montgolfier",
+        "fonction": "Sénateur LR, rapporteur spécial au nom de la commission des finances ; n'engage ni le parti ni le candidat",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, amendement II-20",
+        "quoi": "Ramène à 90 % du traitement la rémunération des fonctionnaires d'État en temps partiel thérapeutique, pour 100 M€ de crédits en moins ; adopté par assis et levé.",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-20.html",
+        "ecart": "Pas d'équivalent au catalogue ; amendement de commission, rattaché à LR avec prudence."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Cet amendement reprend ici la répartition retenue par les députés Horizons dans leur budget alternatif, soit 57 millions d'euros d'économies, dont 34 millions sur l'immobilier de l'État.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "hor",
+        "qui": "Frédéric Duché",
+        "fonction": "Sénateur du groupe Les Indépendants ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Transformation et fonction publiques, amendement II-1433 rect.",
+        "quoi": "Reprend la répartition du budget alternatif des députés Horizons : 57 M€ d'économies, dont 34 M€ sur l'immobilier de l'État ; rejeté. Rattachement à Horizons par cette seule référence.",
+        "mesure": null,
+        "montant": 0.057,
+        "type": "economie",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_425",
+        "ecart": "Pas de programme chiffré publié par Édouard Philippe ; l'auteur n'engage pas la campagne."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Il engendrerait environ 1 milliard d'euros d'économies.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "ren",
+        "qui": "Benjamin Huin",
+        "fonction": "Sénateur RDPI (Renaissance), ni porte-parole ni président de groupe",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, amendement II-1299",
+        "quoi": "Module selon la catégorie le traitement des trois premiers mois de congé maladie ordinaire (60 % en A, 80 % en B, 90 % en C) dans les trois fonctions publiques : 1,2 Md€ d'économies selon l'objet (environ 1 Md€ à l'oral) ; rejeté.",
+        "mesure": null,
+        "montant": 1.2,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1299.html",
+        "ecart": "Pas de programme chiffré publié par Gabriel Attal ; l'auteur n'engage pas la campagne."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Cet amendement du groupe RDPI ouvre le débat sur la retraite par capitalisation.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "ren",
+        "qui": "Xavier Iacovelli",
+        "fonction": "Sénateur RDPI (Renaissance), amendement déposé au nom du groupe",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, compte Participations financières de l'État, amendement II-373 rect.",
+        "quoi": "Crée un fonds souverain amorçant une part de capitalisation dans les retraites, doté de 645 M€ prélevés sur les opérations en capital de l'APE (solde nul) ; rejeté.",
+        "mesure": null,
+        "montant": 0.645,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-373.html",
+        "ecart": "Redéploiement à solde nul ; pas de programme chiffré publié par Gabriel Attal."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "compenser l'inflation depuis 2023 coûterait entre 6 et 7 milliards d'euros ; nous inscrivons 100 millions d'euros pour vous interpeller",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "lfi",
+        "qui": "Gabriel Amard",
+        "fonction": "Sénateur LFI, non inscrit ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Crédits non répartis, amendement II-1315 rect.",
+        "quoi": "Amendement d'appel de 100 M€ pour revaloriser le point d'indice ; compenser l'inflation depuis 2023 coûterait selon lui 6 à 7 Md€ ; rejeté.",
+        "mesure": "pointindice10",
+        "montant": 0.1,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1315.html",
+        "ecart": "Amendement d'appel, sans rapport avec le coût de la mesure du programme (+10 % du point) ; ne remplace pas son chiffrage (règle 3)."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Cet amendement supprime les 138 millions d'euros prévus pour les EPR2.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "eco",
+        "qui": "Thomas Dossus",
+        "fonction": "Sénateur écologiste (GEST), premier signataire avec Yannick Jadot et le groupe",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Engagements financiers de l'État, amendement II-495",
+        "quoi": "Supprime les 137,8 M€ du nouveau programme de bonification des prêts pour six EPR2 ; rejeté.",
+        "mesure": null,
+        "montant": 0.138,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-495.html",
+        "ecart": "Pas de programme chiffré publié par Marine Tondelier ; pas de mesure nucléaire au catalogue."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Cet amendement abonde de 110 millions d'euros le Fnap pour financer volets et brasseurs d'air dans les logements sociaux.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "ps",
+        "qui": "Yannick Jadot",
+        "fonction": "Sénateur écologiste, membre du comité politique de Raphaël Glucksmann",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Cohésion des territoires, amendement II-1262",
+        "quoi": "Abonde de 110 M€ le Fnap pour des volets et brasseurs d'air dans les logements sociaux ; rejeté, comme ses autres amendements logement du jour (APL, RLS, Anah, PNRU).",
+        "mesure": null,
+        "montant": 0.11,
+        "type": "depense",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_1271",
+        "ecart": "Pas de programme chiffré publié par Raphaël Glucksmann ; amendement parlementaire."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "Nous réduisons de 225 millions d'euros la RLS dès 2027.",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "ps",
+        "qui": "Viviane Artigalas",
+        "fonction": "Sénatrice socialiste, amendement II-1612 du groupe SER ; ni porte-parole ni présidente de groupe",
+        "media": "Sénat, séance du 1er décembre 2026, PLF 2027, mission Cohésion des territoires",
+        "quoi": "Réduit de 225 M€ dès 2027 la réduction de loyer de solidarité prélevée sur les bailleurs sociaux ; rejeté.",
+        "mesure": null,
+        "montant": 0.225,
+        "type": "depense",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_1326",
+        "ecart": "Pas de programme chiffré publié par Raphaël Glucksmann ; pas de mesure RLS au catalogue."
+      },
+      {
+        "date": "2026-12-01",
+        "verbatim": "nous allons ramener l'âge de la retraite à 60 ou 62 ans et ouvrir la capitalisation et les services financiers à tous les travailleurs",
+        "verifie": true,
+        "contredit": "inconnu",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député RN de la Somme, associé au chiffrage du programme Le Pen-Bardella",
+        "media": "Assemblée nationale, questions au gouvernement du 1er décembre 2026",
+        "quoi": "Conteste une note du ministère du Travail sur la réforme des retraites du RN et redit le cap « 60 ou 62 ans » avec la capitalisation ouverte à tous, sans montant ; le ministre répond que la réforme ferait baisser de 10 % les pensions de près de 4 millions de pères de famille nombreuse.",
+        "mesure": "retr62",
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-01-decembre-2026#4244612",
+        "ecart": "Compte rendu provisoire ; le chiffrage critique vient du ministre, pas du RN."
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "qui": "Jordan Bardella",
+        "fonction": "président du RN",
+        "media": "point presse à Ducos (Martinique), rapporté par Martinique La 1ère",
+        "quoi": "Veut renforcer les moyens de l'État pour porter les places de prison au niveau de la moyenne nationale ; chiffre le manque à 40 000 places, sans coût ni nombre de places à construire en Martinique",
+        "verbatim": "Nous souhaitons renforcer les moyens de l'Etat pour que les places en prison soient du niveau de la moyenne nationale, il manque 40 000 places en prison",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://la1ere.franceinfo.fr/martinique/la-france-devrait-etre-le-pays-de-la-tolerance-zero-jordan-bardella-en-martinique-en-visite-au-commissariat-et-en-prison-1763441.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Nombre de places, pas un montant ; non rapproché du chiffrage RN des places de prison."
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "candidate RN",
+        "media": "Grand oral du tourisme des candidats (direct du Figaro)",
+        "quoi": "Veut « un coût à l'embauche des étrangers » et juge l'immigration de travail injustifiée ; ne s'engage pas à baisser les taxes sur l'aérien, vu le contexte budgétaire",
+        "verbatim": "Nous voulons qu'il y a un coût à l'embauche des étrangers",
+        "mesure": "immigration",
+        "montant": null,
+        "type": "recette",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-lisnard-dit-n-accepter-ni-arrangement-ni-connivence-glucksmann-veut-aller-jusqu-au-bout-malgre-hollande-20261201",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de montant. À rapprocher de la contribution RN sur les salariés extra-européens (1,3 Md€, amendement au Sénat relevé le 29 nov.)."
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lr",
+        "qui": "Bruno Retailleau",
+        "fonction": "candidat LR",
+        "media": "Grand oral du tourisme (direct du Figaro)",
+        "quoi": "Veut plafonner les aides sociales à 70 % du Smic, des baisses massives de charges sur les salaires et réduire les taxes sur l'aérien « à mesure que les économies le permettront »",
+        "verbatim": "diminuer les taxes à mesure que les économies le permettront",
+        "mesure": null,
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-lisnard-dit-n-accepter-ni-arrangement-ni-connivence-glucksmann-veut-aller-jusqu-au-bout-malgre-hollande-20261201",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le plafond de 70 % du Smic est rapporté par Le Figaro, pas en citation ; non rapproché du chiffrage LR."
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "eco",
+        "qui": null,
+        "fonction": "Texte du projet d'accord LFI–Écologistes, soutenu par Marine Tondelier, soumis aux adhérents du 10 au 13 décembre",
+        "media": "LCP (Maxence Kagni) et franceinfo/AFP",
+        "quoi": "Contenu du texte publié le 1er déc. : Smic à 1 700 € net, point d'indice +10 %, ISF climatique, fin de la flat tax, impôt plancher sur les grandes fortunes, imposition des méga-héritages, retour à 60 ans avec 40 annuités, garantie d'autonomie d'environ 1 337 €/mois (d'abord pour les 18 ans et plus), blocage des prix de l'énergie, des carburants et d'un panier de produits, gel des loyers ; aucun coût chiffré",
+        "verbatim": null,
+        "mesure": "autonomie",
+        "montant": null,
+        "type": "depense",
+        "source": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme chiffré des Écologistes et aucun coût dans le texte ; seul le détail est nouveau par rapport au projet relevé le 30 novembre, notamment la garantie d'autonomie à environ 1 337 € par mois."
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lfi",
+        "qui": "Manuel Bompard",
+        "fonction": "coordinateur LFI",
+        "media": "Les 4 Vérités, France 2",
+        "quoi": "Rejette le gel du point d'indice et demande plus que la hausse de 1,6 % du Smic, sans chiffrer ; menace de censurer le budget s'il n'est pas changé en profondeur",
+        "verbatim": "dans le budget que le gouvernement propose aujourd'hui, c'est le gel du point d'indice [...] Ça, c'est inacceptable.",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html",
+        "verifie": true,
+        "contredit": "non",
+        "ecart": "Cohérent avec L'Avenir en commun ; pas de montant."
+      }
+    ],
+    "partis": {
+      "ren": {
+        "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+        "source": {
+          "t": "« Ceux qui refusent la primaire de la droite et du centre sont irresponsables », Jad Zahab — franceinfo, 1er décembre 2026",
+          "u": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html"
+        }
+      }
+    },
+    "europe": {
+      "positions": [
+        {
+          "candidat": "eco",
+          "axe": "europe",
+          "critere": "desobeissance",
+          "position": "oui",
+          "texte": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient et que les adhérents écologistes votent du 10 au 13 décembre 2026, prévoit des décisions « temporairement dérogatoires » aux règles européennes quand elles empêchent de tenir les engagements écologiques et sociaux, et la fin du Semestre européen.",
+          "citation": "Quand nécessaire, nous prendrons des décisions temporairement dérogatoires aux règles européennes lorsque celles-ci ne nous permettent pas de tenir nos engagements écologiques et sociaux",
+          "source": {
+            "t": "Ce que contient l'accord entre les insoumis et les écologistes — LCP, 1er décembre 2026",
+            "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+            "d": "2026-12-01"
+          },
+          "evolution": "Case inconnue jusque-là : aucune proposition de ce type n'avait été trouvée dans le projet 2027 des Écologistes (septembre 2026)."
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-02",
+    "applique": "2026-12-02",
+    "ajouts": [
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Oppose au PLF le contre-budget du RN, qui améliorerait selon elle le solde de 70 Md€ ; refuse la désindexation des pensions et promet une règle d'or fiscale dans la Constitution.",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_349"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Chiffre à 20 Md€ les économies du RN sur les agences et opérateurs, le parc immobilier de l'État et son train de vie, réunis en une seule enveloppe ; veut la TVA prélevée à la source et la carte Vitale biométrique contre la fraude.",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_351"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Redit le plan de Marine Le Pen : 140 Md€ d'économies d'ici 2032, dette ramenée à 112 % du PIB, règle d'or soumise à référendum, aucun nouvel impôt.",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_760"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Réserve l'APL aux étrangers extracommunautaires justifiant de cinq ans d'affiliation à la sécurité sociale au titre d'une activité professionnelle, pour 1,2 Md€ d'économies ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1458.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Supprime la dotation de l'Anah (5,4 Md€ en autorisations d'engagement, 1,23 Md€ en crédits de paiement) et crée un programme « 100 % Rénov' » de 300 M€ qui paierait les intérêts d'un prêt à taux zéro ouvert à tous les propriétaires ; solde de 933 M€ de crédits de paiement en moins ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1460.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Supprime la subvention pour charges de service public de l'ANCT (52,6 M€), ses missions étant reprises par les préfectures ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1464.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lr",
+        "quoi": "Réduit de 155 M€ les crédits de l'Anah (130 M€) et de l'ANCT (25 M€) au vu de leur trésorerie ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-930.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lr",
+        "quoi": "Ne remplace qu'un départ à la retraite sur deux dans la fonction publique d'État, hors Éducation nationale et ministères régaliens : environ 23 000 ETP et 350 M€ de crédits en moins selon l'amendement (700 M€ en année pleine selon la commission, d'après Public Sénat) ; adopté contre l'avis du Gouvernement.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-17.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lr",
+        "quoi": "Porte à trois jours le délai de carence dans la fonction publique d'État, pour 112 M€ d'économies ; adopté contre l'avis du Gouvernement.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-19.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lr",
+        "quoi": "Ramène à 90 % du traitement la rémunération des fonctionnaires d'État en temps partiel thérapeutique, pour 100 M€ de crédits en moins ; adopté par assis et levé.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-20.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "hor",
+        "quoi": "Reprend la répartition du budget alternatif des députés Horizons : 57 M€ d'économies, dont 34 M€ sur l'immobilier de l'État ; rejeté. Rattachement à Horizons par cette seule référence.",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_425"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "ren",
+        "quoi": "Module selon la catégorie le traitement des trois premiers mois de congé maladie ordinaire (60 % en A, 80 % en B, 90 % en C) dans les trois fonctions publiques : 1,2 Md€ d'économies selon l'objet (environ 1 Md€ à l'oral) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1299.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "ren",
+        "quoi": "Crée un fonds souverain amorçant une part de capitalisation dans les retraites, doté de 645 M€ prélevés sur les opérations en capital de l'APE (solde nul) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-373.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lfi",
+        "quoi": "Amendement d'appel de 100 M€ pour revaloriser le point d'indice ; compenser l'inflation depuis 2023 coûterait selon lui 6 à 7 Md€ ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1315.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "eco",
+        "quoi": "Supprime les 137,8 M€ du nouveau programme de bonification des prêts pour six EPR2 ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-495.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "ps",
+        "quoi": "Abonde de 110 M€ le Fnap pour des volets et brasseurs d'air dans les logements sociaux ; rejeté, comme ses autres amendements logement du jour (APL, RLS, Anah, PNRU).",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_1271"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "ps",
+        "quoi": "Réduit de 225 M€ dès 2027 la réduction de loyer de solidarité prélevée sur les bailleurs sociaux ; rejeté.",
+        "source": "https://www.senat.fr/cra/s20261201/s20261201_mono.html#par_1326"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Conteste une note du ministère du Travail sur la réforme des retraites du RN et redit le cap « 60 ou 62 ans » avec la capitalisation ouverte à tous, sans montant ; le ministre répond que la réforme ferait baisser de 10 % les pensions de près de 4 millions de pères de famille nombreuse.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-01-decembre-2026#4244612"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Veut renforcer les moyens de l'État pour porter les places de prison au niveau de la moyenne nationale ; chiffre le manque à 40 000 places, sans coût ni nombre de places à construire en Martinique",
+        "source": "https://la1ere.franceinfo.fr/martinique/la-france-devrait-etre-le-pays-de-la-tolerance-zero-jordan-bardella-en-martinique-en-visite-au-commissariat-et-en-prison-1763441.html"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "rn",
+        "quoi": "Veut « un coût à l'embauche des étrangers » et juge l'immigration de travail injustifiée ; ne s'engage pas à baisser les taxes sur l'aérien, vu le contexte budgétaire",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-lisnard-dit-n-accepter-ni-arrangement-ni-connivence-glucksmann-veut-aller-jusqu-au-bout-malgre-hollande-20261201"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lr",
+        "quoi": "Veut plafonner les aides sociales à 70 % du Smic, des baisses massives de charges sur les salaires et réduire les taxes sur l'aérien « à mesure que les économies le permettront »",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-lisnard-dit-n-accepter-ni-arrangement-ni-connivence-glucksmann-veut-aller-jusqu-au-bout-malgre-hollande-20261201"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "eco",
+        "quoi": "Contenu du texte publié le 1er déc. : Smic à 1 700 € net, point d'indice +10 %, ISF climatique, fin de la flat tax, impôt plancher sur les grandes fortunes, imposition des méga-héritages, retour à 60 ans avec 40 annuités, garantie d'autonomie d'environ 1 337 €/mois (d'abord pour les 18 ans et plus), blocage des prix de l'énergie, des carburants et d'un panier de produits, gel des loyers ; aucun coût chiffré",
+        "source": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+      },
+      {
+        "date": "2026-12-01",
+        "parti": "lfi",
+        "quoi": "Rejette le gel du point d'indice et demande plus que la hausse de 1,6 % du Smic, sans chiffrer ; menace de censurer le budget s'il n'est pas changé en profondeur",
+        "source": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ren.statutCandidature",
+        "avant": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates »",
+        "apres": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+        "source": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html"
+      },
+      {
+        "quoi": "europe.eco.europe.desobeissance",
+        "avant": {
+          "position": "inconnu",
+          "texte": "Aucune proposition de s'affranchir unilatéralement de règles européennes n'a été trouvée dans les extraits lus du projet 2027 ; le texte intégral (PDF de 557 mesures) n'a pas pu être lu.",
+          "citation": null,
+          "source": {
+            "t": "Projet 2027 des Écologistes, volet Europe, relayé par Votons 2027",
+            "u": "https://votons-2027.fr/candidats/tondelier/programme/europe",
+            "d": "2026-09-21"
+          },
+          "evolution": null
+        },
+        "apres": {
+          "position": "oui",
+          "texte": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient et que les adhérents écologistes votent du 10 au 13 décembre 2026, prévoit des décisions « temporairement dérogatoires » aux règles européennes quand elles empêchent de tenir les engagements écologiques et sociaux, et la fin du Semestre européen.",
+          "citation": "Quand nécessaire, nous prendrons des décisions temporairement dérogatoires aux règles européennes lorsque celles-ci ne nous permettent pas de tenir nos engagements écologiques et sociaux",
+          "source": {
+            "t": "Ce que contient l'accord entre les insoumis et les écologistes — LCP, 1er décembre 2026",
+            "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+            "d": "2026-12-01"
+          },
+          "evolution": "Case inconnue jusque-là : aucune proposition de ce type n'avait été trouvée dans le projet 2027 des Écologistes (septembre 2026)."
+        },
+        "source": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+      }
+    ]
+  }
+}

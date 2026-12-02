@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-01",
+ "citation": "quipaie2027.fr, données au 2026-12-02",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -1913,7 +1913,7 @@
    "parti": "Renaissance",
    "sigle": "REN",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates »",
+   "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "150 Md€ d'économies sur le quinquennat",
@@ -2128,6 +2128,10 @@
     {
      "t": "Ce qu'il faut retenir de l'interview de Gabriel Attal dans « L'Heure de vérité » — franceinfo, 19 novembre 2026",
      "u": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html"
+    },
+    {
+     "t": "« Ceux qui refusent la primaire de la droite et du centre sont irresponsables », Jad Zahab — franceinfo, 1er décembre 2026",
+     "u": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-gabriel-attal.html",
@@ -3561,12 +3565,12 @@
    "page": "https://quipaie2027.fr/candidat-marine-tondelier.html",
    "europeUkraine": {
     "europe": {
-     "points": 1,
+     "points": 0,
      "min": -7,
      "max": 2,
-     "connues": 2,
+     "connues": 3,
      "questions": 5,
-     "provisoire": true,
+     "provisoire": false,
      "reponses": [
       {
        "question": "Sortir de l'UE ou de l'euro",
@@ -3590,11 +3594,15 @@
       },
       {
        "question": "Ne plus appliquer, seul, certaines règles européennes",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
+       "reponse": "Le propose",
+       "points": -1,
+       "texte": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient et que les adhérents écologistes votent du 10 au 13 décembre 2026, prévoit des décisions « temporairement dérogatoires » aux règles européennes quand elles empêchent de tenir les engagements écologiques et sociaux, et la fin du Semestre européen.",
+       "source": {
+        "t": "Ce que contient l'accord entre les insoumis et les écologistes — LCP, 1er décembre 2026",
+        "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+        "d": "2026-12-01"
+       },
+       "auparavant": "Case inconnue jusque-là : aucune proposition de ce type n'avait été trouvée dans le projet 2027 des Écologistes (septembre 2026)."
       },
       {
        "question": "Contribution de la France au budget européen",
@@ -4946,7 +4954,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0.",
   "axes": {
    "europe": {

@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « Europe et Ukraine » : position de chaque candidat sur une grille identique, chaque case sourcée, et votes des partis au Parlement. Mis à jour à la main ; une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "criteres": {
   "europe": [
    {
@@ -1165,15 +1165,15 @@
      "evolution": null
     },
     "desobeissance": {
-     "position": "inconnu",
-     "texte": "Aucune proposition de s'affranchir unilatéralement de règles européennes n'a été trouvée dans les extraits lus du projet 2027 ; le texte intégral (PDF de 557 mesures) n'a pas pu être lu.",
-     "citation": null,
+     "position": "oui",
+     "texte": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient et que les adhérents écologistes votent du 10 au 13 décembre 2026, prévoit des décisions « temporairement dérogatoires » aux règles européennes quand elles empêchent de tenir les engagements écologiques et sociaux, et la fin du Semestre européen.",
+     "citation": "Quand nécessaire, nous prendrons des décisions temporairement dérogatoires aux règles européennes lorsque celles-ci ne nous permettent pas de tenir nos engagements écologiques et sociaux",
      "source": {
-      "t": "Projet 2027 des Écologistes, volet Europe, relayé par Votons 2027",
-      "u": "https://votons-2027.fr/candidats/tondelier/programme/europe",
-      "d": "2026-09-21"
+      "t": "Ce que contient l'accord entre les insoumis et les écologistes — LCP, 1er décembre 2026",
+      "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+      "d": "2026-12-01"
      },
-     "evolution": null
+     "evolution": "Case inconnue jusque-là : aucune proposition de ce type n'avait été trouvée dans le projet 2027 des Écologistes (septembre 2026)."
     },
     "budgetUE": {
      "position": "inconnu",
