@@ -49,8 +49,9 @@ CHAMPS_SONDAGE = {"institut", "commanditaire", "terrain_debut", "terrain_fin", "
 # La carte « Europe et Ukraine » (europe.json) : la grille (critères, points, règle) se règle à la
 # main ; la veille n'y ajoute que des positions sourcées, des faits datés et des votes.
 CHAMPS_EU_POSITION = {"candidat", "axe", "critere", "position", "texte", "citation", "source", "evolution"}
-CHAMPS_EU_FAIT = {"candidat", "date", "fait", "citation", "source"}
-CHAMPS_EU_SCRUTIN = {"assemblee", "date", "numero", "intitule", "resultat", "source", "votes"}
+CHAMPS_EU_FAIT = {"candidat", "puissance", "date", "fait", "citation", "source"}
+CHAMPS_EU_SCRUTIN = {"theme", "assemblee", "date", "numero", "intitule", "sens", "resultat", "source", "votes"}
+PUISSANCES = {"russie", "usa", "chine"}
 POSITIONS_VOTE = {"pour", "contre", "abstention", "partage", "absent"}
 CHAMPS_PARTI_HAUT = {"annonce", "source", "candidat", "statutCandidature", "avatar", "retrait",
                      "set"}
@@ -184,7 +185,7 @@ def etat(d):
               f"  statut : {off.get('statut', '—')}")
     eu = d.get("europe")
     if eu:
-        print(f"\nEurope et Ukraine — positions au {eu['updated']}, {len(eu['votes']['scrutins'])} "
+        print(f"\nEurope et grandes puissances — positions au {eu['updated']}, {len(eu['votes']['scrutins'])} "
               f"votes relevés (dernier le {max(s['date'] for s in eu['votes']['scrutins'])}). "
               "Réponses connues par candidat ; les cases « inconnu » sont à chercher :")
         for p in partis:
@@ -487,7 +488,7 @@ def valider_europe(d, lot, suivis, erreurs, plan):
     if not eu:
         erreurs.append("europe : dataset/simulateur/europe.json introuvable")
         return
-    trop = set(lot) - {"positions", "russie", "scrutins"}
+    trop = set(lot) - {"positions", "russie", "faits", "venant", "scrutins"}
     if trop:
         erreurs.append(f"europe : clés inconnues {sorted(trop)}")
     for i, x in enumerate(lot.get("positions") or []):
@@ -514,8 +515,15 @@ def valider_europe(d, lot, suivis, erreurs, plan):
                 erreurs.append(f"{ou}.source.d : {pourquoi}")
         avant = ((eu["candidats"].get(cid) or {}).get(ax) or {}).get(cr) or {}
         plan.append(f"  ± europe {cid}.{ax}.{cr} : {avant.get('position', 'inconnu')} → {x.get('position')}")
-    for i, f in enumerate(lot.get("russie") or []):
-        ou = f"europe.russie[{i}]"
+    faits = ([("russie", i, dict(f, puissance="russie")) for i, f in enumerate(lot.get("russie") or [])]
+             + [("faits", i, f) for i, f in enumerate(lot.get("faits") or [])]
+             + [("venant", i, f) for i, f in enumerate(lot.get("venant") or [])])
+    for cle, i, f in faits:
+        ou = f"europe.{cle}[{i}]"
+        if f.get("puissance") not in PUISSANCES:
+            erreurs.append(f"{ou} : 'puissance' vaut russie, usa ou chine")
+        elif cle == "faits" and f["puissance"] != "russie" and f["puissance"] not in eu["criteres"]:
+            erreurs.append(f"{ou} : pas de grille {f['puissance']} dans europe.json")
         if set(f) - CHAMPS_EU_FAIT:
             erreurs.append(f"{ou} : champs non autorisés {sorted(set(f) - CHAMPS_EU_FAIT)}")
         if f.get("candidat") not in suivis:
@@ -527,12 +535,14 @@ def valider_europe(d, lot, suivis, erreurs, plan):
             erreurs.append(f"{ou} : 'fait' obligatoire")
         if not source_ok(f.get("source")):
             erreurs.append(f"{ou} : une source (titre + URL) est obligatoire")
-        plan.append(f"  + europe fait Russie {f.get('candidat')} ({f.get('date')}) : {str(f.get('fait'))[:70]}")
+        plan.append(f"  + europe {cle} {f.get('puissance')} {f.get('candidat')} ({f.get('date')}) : {str(f.get('fait'))[:70]}")
     connus = {(s["assemblee"], s.get("numero")) for s in eu["votes"]["scrutins"]}
     for i, s in enumerate(lot.get("scrutins") or []):
         ou = f"europe.scrutins[{i}]"
         if set(s) - CHAMPS_EU_SCRUTIN:
             erreurs.append(f"{ou} : champs non autorisés {sorted(set(s) - CHAMPS_EU_SCRUTIN)}")
+        if s.get("theme", "russie") not in PUISSANCES:
+            erreurs.append(f"{ou} : 'theme' vaut russie, usa ou chine")
         if s.get("assemblee") not in ("AN", "PE"):
             erreurs.append(f"{ou} : 'assemblee' vaut AN ou PE")
         ok, pourquoi = date_valide(s.get("date"))
@@ -696,19 +706,28 @@ def appliquer(d, patch, ecrire_vraiment):
                 case[x["critere"]] = neuf
                 trace["revisions"].append({"quoi": f"europe.{x['candidat']}.{x['axe']}.{x['critere']}",
                                            "avant": avant, "apres": neuf, "source": x["source"]["u"]})
-        for f in lot.get("russie") or []:
+        faits = ([("faits", dict(f, puissance="russie")) for f in lot.get("russie") or []]
+                 + [("faits", f) for f in lot.get("faits") or []] + [("venant", f) for f in lot.get("venant") or []])
+        for cle, f in faits:
             c = eu["candidats"].setdefault(f["candidat"], {"europe": {}, "ukraine": {}})
-            liste = c.setdefault("ukraine", {}).setdefault("russie", [])
-            fait = {k: f[k] for k in ("date", "fait", "citation", "source") if k in f}
+            if cle == "venant":
+                liste = c.setdefault("venant", [])
+                fait = {k: f[k] for k in ("puissance", "date", "fait", "citation", "source") if k in f}
+            elif f["puissance"] == "russie":
+                liste = c.setdefault("ukraine", {}).setdefault("russie", [])
+                fait = {k: f[k] for k in ("date", "fait", "citation", "source") if k in f}
+            else:
+                liste = c.setdefault(f["puissance"], {}).setdefault("faits", [])
+                fait = {k: f[k] for k in ("date", "fait", "citation", "source") if k in f}
             if any(g.get("date") == fait["date"] and (g.get("source") or {}).get("u") == fait["source"]["u"]
                    and g.get("fait") == fait["fait"] for g in liste):
                 continue
             liste.append(fait)
-            trace["ajouts"].append({"europe": f"{f['candidat']}.russie", "date": f["date"],
+            trace["ajouts"].append({"europe": f"{f['candidat']}.{cle}.{f['puissance']}", "date": f["date"],
                                     "quoi": f["fait"], "source": f["source"]["u"]})
         for sc in lot.get("scrutins") or []:
-            eu["votes"]["scrutins"].append({k: sc[k] for k in ("assemblee", "date", "numero", "intitule",
-                                                               "resultat", "source", "votes") if k in sc})
+            eu["votes"]["scrutins"].append({k: sc[k] for k in ("theme", "assemblee", "date", "numero", "intitule",
+                                                               "sens", "resultat", "source", "votes") if k in sc})
             trace["ajouts"].append({"europe": "scrutin", "date": sc["date"], "quoi": sc["intitule"],
                                     "source": sc["source"]["u"]})
         eu["updated"] = releve

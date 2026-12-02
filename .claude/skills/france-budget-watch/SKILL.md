@@ -153,6 +153,14 @@ rendus :
   scrutin) ou au Parlement européen (HowTheyVote.eu), avec la position de chaque parti suivi selon
   la règle des deux tiers.
 
+La même carte couvre aussi **les États-Unis et la Chine** (5 questions chacun : OTAN, armement,
+droits de douane, numérique, Donald Trump ; voitures électriques, investissements, applications,
+dépendances, droits de l'homme), avec des faits datés sur le rapport du candidat à chaque puissance,
+les **actes des puissances envers les candidats** (soutiens ou critiques publics d'un dirigeant,
+sanctions, campagnes d'influence attribuées par une autorité officielle comme Viginum : c'est
+l'action de la puissance, pas du candidat) et des votes thématiques (`theme` : russie, usa ou chine,
+avec une phrase `sens` qui dit ce que voter pour signifie).
+
 Tout cela entre par la section `europe` du patch (voir references/patch.md). La grille elle-même
 — questions, points, règle — ne bouge pas par patch : elle se discute.
 

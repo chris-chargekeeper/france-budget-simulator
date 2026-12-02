@@ -247,7 +247,7 @@ Le sondage remplacé part dans `sondages_historique`.
 
 ---
 
-## `europe` — la carte « Europe et Ukraine »
+## `europe` — la carte « L'Europe et les grandes puissances »
 
 Trois listes, toutes facultatives. La grille (critères, valeurs, points, règle) est dans
 `dataset/simulateur/europe.json` et ne se change qu'à la main.
@@ -281,6 +281,9 @@ Trois listes, toutes facultatives. La grille (critères, valeurs, points, règle
 | `positions[].position` | une valeur de la grille du critère (`watch.py` refuse le reste) ; jamais « inconnu » : on n'efface pas |
 | `positions[].source.d` | date de la déclaration, obligatoire |
 | `russie[]` | un fait daté, sourcé, vérifiable ; les deux sens (condamnations comme liens) ; jamais une enquête dont le candidat est la cible |
+| `faits[]` | même chose pour les États-Unis ou la Chine : `{candidat, puissance: "usa"|"chine", date, fait, source}` (`russie[]` reste pour la Russie) |
+| `venant[]` | un acte d'une puissance envers le candidat ou son parti : `{candidat, puissance: "russie"|"usa"|"chine", date, fait, source}` — déclaration publique d'un dirigeant ou d'un média d'État, sanction, campagne attribuée par une autorité officielle (Viginum, gouvernement, justice) ; jamais un soupçon de presse ; le texte précise que c'est l'action de la puissance |
+| `scrutins[].theme` | `russie` (par défaut), `usa` ou `chine` ; `sens` : une phrase neutre, « pour = … » |
 | `scrutins[].votes` | une entrée par candidat suivi ; `pour`, `contre`, `abstention`, `partage` (pas de majorité des deux tiers) ou `absent` (aucun élu) ; `detail` obligatoire sauf `absent` |
 
 Même règle pour tous : une position ne s'appuie que sur les mots du candidat, de son programme ou
