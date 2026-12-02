@@ -50,7 +50,7 @@ CHAMPS_SONDAGE = {"institut", "commanditaire", "terrain_debut", "terrain_fin", "
 # main ; la veille n'y ajoute que des positions sourcées, des faits datés et des votes.
 CHAMPS_EU_POSITION = {"candidat", "axe", "critere", "position", "texte", "citation", "source", "evolution"}
 CHAMPS_EU_FAIT = {"candidat", "puissance", "date", "fait", "citation", "source"}
-CHAMPS_EU_SCRUTIN = {"theme", "assemblee", "date", "numero", "intitule", "sens", "resultat", "source", "votes"}
+CHAMPS_EU_SCRUTIN = {"theme", "assemblee", "date", "numero", "intitule", "sens", "sensPour", "resultat", "source", "votes"}
 PUISSANCES = {"russie", "usa", "chine"}
 POSITIONS_VOTE = {"pour", "contre", "abstention", "partage", "absent"}
 CHAMPS_PARTI_HAUT = {"annonce", "source", "candidat", "statutCandidature", "avatar", "retrait",
@@ -543,6 +543,8 @@ def valider_europe(d, lot, suivis, erreurs, plan):
             erreurs.append(f"{ou} : champs non autorisés {sorted(set(s) - CHAMPS_EU_SCRUTIN)}")
         if s.get("theme", "russie") not in PUISSANCES:
             erreurs.append(f"{ou} : 'theme' vaut russie, usa ou chine")
+        if s.get("sensPour", "distance") not in ("distance", "rapprochement"):
+            erreurs.append(f"{ou} : 'sensPour' vaut distance (voter pour éloigne de la puissance ou soutient l'Ukraine) ou rapprochement")
         if s.get("assemblee") not in ("AN", "PE"):
             erreurs.append(f"{ou} : 'assemblee' vaut AN ou PE")
         ok, pourquoi = date_valide(s.get("date"))
@@ -727,7 +729,7 @@ def appliquer(d, patch, ecrire_vraiment):
                                     "quoi": f["fait"], "source": f["source"]["u"]})
         for sc in lot.get("scrutins") or []:
             eu["votes"]["scrutins"].append({k: sc[k] for k in ("theme", "assemblee", "date", "numero", "intitule",
-                                                               "sens", "resultat", "source", "votes") if k in sc})
+                                                               "sens", "sensPour", "resultat", "source", "votes") if k in sc})
             trace["ajouts"].append({"europe": "scrutin", "date": sc["date"], "quoi": sc["intitule"],
                                     "source": sc["source"]["u"]})
         eu["updated"] = releve

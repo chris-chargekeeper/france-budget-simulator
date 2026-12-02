@@ -405,6 +405,13 @@ PUISSANCES = {"russie": ("ukraine", "Russie et Ukraine", "à la Russie", "de la 
 VOTE = {"pour": "pour", "contre": "contre", "abstention": "abstention", "partage": "partagé"}
 
 
+def sens_vote(s, v):
+    """Le sens d'un vote sur l'axe de la puissance : voter pour un texte va vers la droite de l'axe
+    (distance, fermeté, soutien à l'Ukraine), sauf pour un texte qui rapproche (sensPour)."""
+    rap = s.get("sensPour") == "rapprochement"
+    return {"pour": "proche" if rap else "distant", "contre": "distant" if rap else "proche"}.get(v, v)
+
+
 def fr_date(d):
     if not d:
         return ""
@@ -459,19 +466,19 @@ def europe_ukraine(R):
                          for pu in out["faits"]}
         out["votes"] = {}
         for pu in out["faits"]:
-            n = {k: 0 for k in VOTE}
+            n = {k: 0 for k in ("distant", "proche", "abstention", "partage")}
             lot = [s for s in sc if theme(s) == pu]
             for s in lot:
                 v = (s["votes"].get(cid) or {}).get("position")
-                if v in n:
-                    n[v] += 1
+                if v in VOTE:
+                    n[sens_vote(s, v)] += 1
             out["votes"][pu] = {**n, "total": sum(n.values()),
                                 "assembleeNationale": any(s["assemblee"] == "AN" and (s["votes"].get(cid) or {}).get("position") in VOTE for s in lot)}
         par[cid] = out
     meta = {"date": EU["updated"], "regle": EU["regle"], "axes": axes,
             "votes": {"regle": EU["votes"]["regle"], "sources": EU["votes"]["sources"],
                       "scrutins": [{"theme": theme(s), "date": s["date"], "assemblee": s["assemblee"], "numero": s.get("numero"),
-                                    "intitule": s["intitule"], "sens": s.get("sens"), "resultat": s.get("resultat"), "source": s.get("source"),
+                                    "intitule": s["intitule"], "sens": s.get("sens"), "sensPour": s.get("sensPour") or "distance", "resultat": s.get("resultat"), "source": s.get("source"),
                                     "positions": {cid: (s["votes"].get(cid) or {}).get("position", "absent") for cid in ids}}
                                    for s in sc]}}
     return meta, par
@@ -485,12 +492,14 @@ def place_txt(a, ax):
     return s + (" : place provisoire" if a["provisoire"] else "")
 
 
-def votes_txt(v):
+def votes_txt(v, pu):
     if not v["total"]:
         return "Aucun élu, ni député ni député européen : pas de vote à relever."
-    s = (f"{v['pour']} pour, {v['abstention']} abstention{'s' if v['abstention'] > 1 else ''}, {v['contre']} contre"
+    _, g, d = AXES[PUISSANCES[pu][0]]
+    s = (f"{v['distant']} vote{'s' if v['distant'] > 1 else ''} vers « {d} », {v['proche']} vers « {g} », "
+         f"{v['abstention']} abstention{'s' if v['abstention'] > 1 else ''}"
          + (f", {v['partage']} partagé{'s' if v['partage'] > 1 else ''}" if v["partage"] else "")
-         + f", sur {v['total']} votes où le parti avait des élus")
+         + f", sur {v['total']} votes où le parti avait des élus (chaque vote compté selon ce qu'il signifie, pas selon « pour » ou « contre »)")
     return s + ("" if v["assembleeNationale"] else " (au Parlement européen seulement : aucun député)") + "."
 
 
@@ -529,7 +538,7 @@ def europe_html(c, EUM):
         if E["votes"][pu]["total"] or any(s["theme"] == pu for s in EUM["votes"]["scrutins"]):
             n = sum(1 for s in EUM["votes"]["scrutins"] if s["theme"] == pu)
             blocs.append(f"    <h3>Ce que son parti a voté ({e(lab)}, {n} vote{'s' if n > 1 else ''})</h3>\n"
-                         f"    <p>{e(votes_txt(E['votes'][pu]))} Détail : <a href=\"/comparatif.html#europe\">comparatif</a>.</p>")
+                         f"    <p>{e(votes_txt(E['votes'][pu], pu))} Détail : <a href=\"/comparatif.html#europe\">comparatif</a>.</p>")
     return f"""  <section class="carte">
     <h2>L'Europe et les grandes puissances</h2>
     <p>Même grille de questions pour tous les candidats ; « non précisé » signifie qu'aucune source fiable n'a été trouvée. {e(EUM['regle'])} {e(EUM['votes']['regle'])}</p>
@@ -606,7 +615,7 @@ def europe_llms(c):
             out.append(f"- Actes {de} envers sa candidature ou son parti (pas du candidat) :")
             out += [f"  - {fr_date(f.get('date'))} : {f['fait']}" + (f" ({f['source'].get('u')})" if f.get("source") else "") for f in E["venant"][pu]]
         if E["votes"][pu]["total"]:
-            out.append(f"- Votes de son parti ({lab}) : {votes_txt(E['votes'][pu])}")
+            out.append(f"- Votes de son parti ({lab}) : {votes_txt(E['votes'][pu], pu)}")
     return out
 
 

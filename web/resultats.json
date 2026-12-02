@@ -804,24 +804,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 5,
-      "contre": 9,
+      "distant": 5,
+      "proche": 9,
       "abstention": 8,
       "partage": 0,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 2,
-      "contre": 2,
+      "distant": 4,
+      "proche": 0,
       "abstention": 1,
       "partage": 0,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 3,
-      "contre": 0,
+      "distant": 3,
+      "proche": 0,
       "abstention": 2,
       "partage": 1,
       "total": 6,
@@ -1886,24 +1886,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 7,
-      "contre": 6,
+      "distant": 7,
+      "proche": 6,
       "abstention": 9,
       "partage": 0,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 1,
-      "contre": 2,
+      "distant": 3,
+      "proche": 0,
       "abstention": 2,
       "partage": 0,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 1,
-      "contre": 3,
+      "distant": 1,
+      "proche": 3,
       "abstention": 1,
       "partage": 0,
       "total": 5,
@@ -2546,24 +2546,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 15,
-      "contre": 0,
+      "distant": 15,
+      "proche": 0,
       "abstention": 3,
       "partage": 4,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 5,
-      "contre": 0,
+      "distant": 3,
+      "proche": 2,
       "abstention": 0,
       "partage": 0,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 6,
-      "contre": 0,
+      "distant": 6,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 6,
@@ -3176,24 +3176,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 22,
-      "contre": 0,
+      "distant": 22,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 2,
-      "contre": 2,
+      "distant": 4,
+      "proche": 0,
       "abstention": 0,
       "partage": 1,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 6,
-      "contre": 0,
+      "distant": 6,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 6,
@@ -3869,24 +3869,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 22,
-      "contre": 0,
+      "distant": 22,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 3,
-      "contre": 2,
+      "distant": 5,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 5,
-      "contre": 0,
+      "distant": 5,
+      "proche": 0,
       "abstention": 0,
       "partage": 1,
       "total": 6,
@@ -4554,24 +4554,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 22,
-      "contre": 0,
+      "distant": 22,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 3,
-      "contre": 2,
+      "distant": 5,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 6,
-      "contre": 0,
+      "distant": 6,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 6,
@@ -5231,24 +5231,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 22,
-      "contre": 0,
+      "distant": 22,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 22,
       "assembleeNationale": true
      },
      "usa": {
-      "pour": 3,
-      "contre": 2,
+      "distant": 5,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 5,
       "assembleeNationale": true
      },
      "chine": {
-      "pour": 6,
-      "contre": 0,
+      "distant": 6,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 6,
@@ -6194,24 +6194,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 0,
-      "contre": 0,
+      "distant": 0,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 0,
       "assembleeNationale": false
      },
      "usa": {
-      "pour": 0,
-      "contre": 0,
+      "distant": 0,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 0,
       "assembleeNationale": false
      },
      "chine": {
-      "pour": 0,
-      "contre": 0,
+      "distant": 0,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 0,
@@ -6778,24 +6778,24 @@
     },
     "votes": {
      "russie": {
-      "pour": 3,
-      "contre": 3,
+      "distant": 3,
+      "proche": 3,
       "abstention": 7,
       "partage": 0,
       "total": 13,
       "assembleeNationale": false
      },
      "usa": {
-      "pour": 0,
-      "contre": 0,
+      "distant": 0,
+      "proche": 0,
       "abstention": 2,
       "partage": 0,
       "total": 2,
       "assembleeNationale": false
      },
      "chine": {
-      "pour": 5,
-      "contre": 0,
+      "distant": 5,
+      "proche": 0,
       "abstention": 0,
       "partage": 0,
       "total": 5,
@@ -6887,6 +6887,7 @@
      "numero": "16e législature, scrutin n° 652",
      "intitule": "Proposition de résolution (art. 34-1) affirmant le soutien de l'Assemblée nationale à l'Ukraine et condamnant la guerre menée par la Fédération de Russie",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 303 pour, 1 contre, 95 abstentions (399 votants)",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 652 (16e législature)",
@@ -6911,6 +6912,7 @@
      "numero": "16e législature, scrutin n° 1483",
      "intitule": "Proposition de résolution (art. 34-1) appelant la France et l'UE à inscrire le groupe militaire privé Wagner sur la liste des organisations terroristes",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 331 pour, 0 contre, 0 abstentions (331 votants)",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 1483 (16e législature)",
@@ -6935,6 +6937,7 @@
      "numero": "16e législature, scrutin n° 3461",
      "intitule": "Déclaration du Gouvernement (art. 50-1) sur l'accord de sécurité franco-ukrainien et la situation en Ukraine, suivie d'un vote",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 372 pour, 99 contre, 101 abstentions (572 votants)",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 3461 (16e législature)",
@@ -6959,6 +6962,7 @@
      "numero": "17e législature, scrutin n° 981",
      "intitule": "Amendement n° 5 de Mme Le Grip (EPR) à la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine : saisie et utilisation des avoirs russes gelés",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 150 pour, 103 contre, 7 abstentions (260 votants)",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 981 (17e législature)",
@@ -6983,6 +6987,7 @@
      "numero": "17e législature, scrutin n° 988",
      "intitule": "Proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine (article unique, vote solennel)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 288 pour, 54 contre, 132 abstentions (474 votants)",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 988 (17e législature)",
@@ -7007,6 +7012,7 @@
      "numero": "B10-0007/2024 (HowTheyVote id 169362)",
      "intitule": "Résolution sur la nécessité du soutien continu de l'UE à l'Ukraine (B10-0007/2024)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 495 pour, 137 contre, 47 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2024-07-17-RCV_FR.xml)",
@@ -7031,6 +7037,7 @@
      "numero": "RC-B10-0028/2024 (HowTheyVote id 169676)",
      "intitule": "Résolution sur la poursuite du soutien financier et militaire des États membres à l'Ukraine",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 425 pour, 131 contre, 63 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2024-09-19-RCV_FR.xml)",
@@ -7055,6 +7062,7 @@
      "numero": "A10-0006/2024 (HowTheyVote id 169889)",
      "intitule": "Mécanisme de coopération pour les prêts à l'Ukraine et assistance macrofinancière exceptionnelle (jusqu'à 35 Md€, remboursée par les recettes des avoirs russes immobilisés)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 518 pour, 56 contre, 61 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2024-10-22-RCV_FR.xml)",
@@ -7079,6 +7087,7 @@
      "numero": "RC-B10-0191/2024 (HowTheyVote id 170917)",
      "intitule": "Résolution sur le renforcement du soutien de l'UE à l'Ukraine face à la guerre d'agression russe et à la coopération militaire croissante entre la Corée du Nord et la Russie",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 390 pour, 135 contre, 52 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2024-11-28-RCV_FR.xml)",
@@ -7103,6 +7112,7 @@
      "numero": "RC-B10-0156/2025 (HowTheyVote id 172663)",
      "intitule": "Résolution sur la poursuite du soutien de l'UE à l'Ukraine après trois ans de guerre d'agression russe",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 442 pour, 98 contre, 126 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-03-12-RCV_FR.xml)",
@@ -7127,6 +7137,7 @@
      "numero": "A10-0087/2025 (HowTheyVote id 176844)",
      "intitule": "Règlement relevant les droits de douane sur certains produits russes et biélorusses (engrais, produits agricoles)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 411 pour, 100 contre, 78 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-05-22-RCV_FR.xml)",
@@ -7151,6 +7162,7 @@
      "numero": "RC-B10-0304/2025 (HowTheyVote id 178062)",
      "intitule": "Résolution sur le coût humain de la guerre de la Russie contre l'Ukraine (civils et prisonniers détenus illégalement)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 507 pour, 77 contre, 45 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_FR.xml)",
@@ -7175,6 +7187,7 @@
      "numero": "A10-0154/2025 (HowTheyVote id 178334)",
      "intitule": "Rapport 2023-2024 de la Commission sur l'Ukraine (élargissement)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 418 pour, 135 contre, 41 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-09-09-RCV_FR.xml)",
@@ -7199,6 +7212,7 @@
      "numero": "RC-B10-0419/2025 (HowTheyVote id 179770)",
      "intitule": "Résolution sur une réponse unie aux violations russes de l'espace aérien et des infrastructures critiques des États membres",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 469 pour, 97 contre, 38 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-10-09-RCV_FR.xml)",
@@ -7223,6 +7237,7 @@
      "numero": "RC-B10-0545/2025 (HowTheyVote id 182353)",
      "intitule": "Résolution sur la position de l'UE sur le plan de paix proposé et son engagement pour une paix juste et durable en Ukraine",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 401 pour, 70 contre, 90 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-11-27-RCV_FR.xml)",
@@ -7247,6 +7262,7 @@
      "numero": "A10-0195/2025 (HowTheyVote id 182807)",
      "intitule": "Règlement sur la sortie progressive des importations de gaz naturel russe (accord provisoire)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 500 pour, 120 contre, 32 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_FR.xml)",
@@ -7271,6 +7287,7 @@
      "numero": "C10-0005/2026 (HowTheyVote id 184699)",
      "intitule": "Règlement sur le prêt de soutien à l'Ukraine pour 2026 et 2027 (90 Md€, coopération renforcée)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 458 pour, 140 contre, 44 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-11-RCV_FR.xml)",
@@ -7295,6 +7312,7 @@
      "numero": "RC-B10-0143/2026 (HowTheyVote id 185885)",
      "intitule": "Résolution sur les quatre ans de guerre d'agression russe contre l'Ukraine et les contributions européennes à une paix juste",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 437 pour, 82 contre, 70 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2026-02-24-RCV_FR.xml)",
@@ -7319,6 +7337,7 @@
      "numero": "RC-B10-0201/2026 (HowTheyVote id 192341)",
      "intitule": "Résolution sur la responsabilité et la justice face aux attaques russes contre la population civile ukrainienne",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 446 pour, 63 contre, 52 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2026-04-30-RCV_FR.xml)",
@@ -7343,6 +7362,7 @@
      "numero": "A10-0172/2026 (HowTheyVote id 195067)",
      "intitule": "Rapport 2025 de la Commission sur l'Ukraine (élargissement)",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 460 pour, 136 contre, 59 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-08-RCV_FR.xml)",
@@ -7367,6 +7387,7 @@
      "numero": "RC-B10-0476/2026 (HowTheyVote id 199517)",
      "intitule": "Résolution sur l'escalade des frappes russes, notamment contre la navigation en mer Noire",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 432 pour, 52 contre, 88 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_FR.xml)",
@@ -7391,6 +7412,7 @@
      "numero": "RC-B10-0497/2026 (HowTheyVote id 200503)",
      "intitule": "Résolution sur les enfants ukrainiens déportés en Russie ou vivant dans les territoires occupés",
      "sens": null,
+     "sensPour": "distance",
      "resultat": "Adopté : 536 pour, 8 contre, 37 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen : https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_FR.xml)",
@@ -7415,6 +7437,7 @@
      "numero": "B10-0101/2024 (HowTheyVote 169857)",
      "intitule": "Résolution sur les Ouïghours injustement emprisonnés en Chine, notamment Ilham Tohti et Gulshan Abbas",
      "sens": "pour = condamner la détention des Ouïghours Ilham Tohti et Gulshan Abbas et demander leur libération",
+     "sensPour": "distance",
      "resultat": "Adopté : 540 pour, 23 contre, 47 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 10 octobre 2024)",
@@ -7439,6 +7462,7 @@
      "numero": "RC-B10-0134/2024 (HowTheyVote 170351)",
      "intitule": "Résolution sur la lecture par la Chine de la résolution 2758 de l'ONU et ses provocations militaires autour de Taïwan",
      "sens": "pour = affirmer que la résolution 2758 de l'ONU ne tranche pas le statut de Taïwan, défendre le statu quo dans le détroit et dénoncer les pressions militaires chinoises",
+     "sensPour": "distance",
      "resultat": "Adopté : 432 pour, 60 contre, 71 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 24 octobre 2024)",
@@ -7463,6 +7487,7 @@
      "numero": "RC-B10-0068/2026 (HowTheyVote 184067)",
      "intitule": "Résolution sur la condamnation de Jimmy Lai à Hong Kong",
      "sens": "pour = dénoncer la condamnation du patron de presse hongkongais Jimmy Lai au titre de la loi sur la sécurité nationale",
+     "sensPour": "distance",
      "resultat": "Adopté : 503 pour, 9 contre, 100 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 22 janvier 2026)",
@@ -7487,6 +7512,7 @@
      "numero": "RC-B10-0324/2025/REV1 (HowTheyVote 178231)",
      "intitule": "Résolution sur la réponse aux restrictions chinoises à l'exportation de matières premières critiques",
      "sens": "pour = demander une réponse européenne aux restrictions d'exportation décidées par Pékin et réduire la dépendance de l'UE à la Chine pour les matières premières critiques",
+     "sensPour": "distance",
      "resultat": "Adopté : 523 pour, 75 contre, 14 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 10 juillet 2025)",
@@ -7511,6 +7537,7 @@
      "numero": "RC-B10-0216/2026 (HowTheyVote 192365)",
      "intitule": "Résolution sur la nouvelle loi chinoise « d'unité et de progrès ethniques » et la répression des identités minoritaires",
      "sens": "pour = condamner une loi chinoise qui renforce l'assimilation des Tibétains, des Ouïghours et des Mongols",
+     "sensPour": "distance",
      "resultat": "Adopté : 439 pour, 52 contre, 71 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 30 avril 2026)",
@@ -7535,6 +7562,7 @@
      "numero": "A10-0237/2026 (HowTheyVote 197457)",
      "intitule": "Recommandation sur les relations politiques entre l'UE et la Chine",
      "sens": "pour = défendre une ligne de réciprocité commerciale et de pression sur les droits humains à l'égard de Pékin, tout en lui demandant de peser sur la Russie pour mettre fin à la guerre en Ukraine",
+     "sensPour": "distance",
      "resultat": "Adopté : 454 pour, 86 contre, 110 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 7 octobre 2026)",
@@ -7559,6 +7587,7 @@
      "numero": "RC-B10-0545/2025 (HowTheyVote 182353)",
      "intitule": "Résolution sur la position de l'UE face au plan de paix pour l'Ukraine soutenu par les États-Unis",
      "sens": "pour = exiger une paix fondée sur le droit international et l'intégrité territoriale de l'Ukraine, en réponse au plan de paix soutenu par les États-Unis",
+     "sensPour": "distance",
      "resultat": "Adopté : 401 pour, 70 contre, 90 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 27 novembre 2025)",
@@ -7583,6 +7612,7 @@
      "numero": "A10-0069/2026 – accord provisoire, vote final (HowTheyVote 193474)",
      "intitule": "Règlement baissant les droits de douane européens sur des produits américains (volet tarifaire de l'accord UE–États-Unis du 27 juillet 2025)",
      "sens": "pour = appliquer les baisses de droits de douane promises par l'UE dans l'accord du 27 juillet 2025, avec une échéance fin 2029 et une clause de sauvegarde",
+     "sensPour": "rapprochement",
      "resultat": "Adopté : 440 pour, 151 contre, 50 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 16 juin 2026)",
@@ -7607,6 +7637,7 @@
      "numero": "A10-0070/2026 – accord provisoire, vote final (HowTheyVote 193515)",
      "intitule": "Règlement prolongeant l'exemption de droits de douane sur certains produits américains, second volet de l'accord UE–États-Unis du 27 juillet 2025",
      "sens": "pour = maintenir à zéro les droits de douane européens sur ces importations américaines, comme convenu avec Washington",
+     "sensPour": "rapprochement",
      "resultat": "Adopté : 444 pour, 152 contre, 54 abstentions",
      "source": {
       "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 16 juin 2026)",
@@ -7631,6 +7662,7 @@
      "numero": "Scrutin n° 5300 – proposition de résolution européenne (article unique)",
      "intitule": "Résolution européenne de soutien au Danemark et au Groenland et pour une coopération de défense renforcée",
      "sens": "pour = soutenir le Danemark et le Groenland face aux revendications américaines sur l'île et plaider pour une défense européenne plus intégrée",
+     "sensPour": "distance",
      "resultat": "Adopté : 50 pour, 0 contre, 4 abstentions",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 5300 (3 février 2026)",
@@ -7655,6 +7687,7 @@
      "numero": "Scrutin n° 5313 – proposition de résolution européenne (article unique)",
      "intitule": "Résolution européenne demandant le rejet de l'accord UE–États-Unis du 27 juillet 2025 sur les droits de douane et le commerce",
      "sens": "pour = demander au gouvernement de s'opposer à l'accord commercial conclu entre l'UE et les États-Unis le 27 juillet 2025",
+     "sensPour": "distance",
      "resultat": "Adopté : 83 pour, 7 contre, 7 abstentions",
      "source": {
       "t": "Assemblée nationale, analyse du scrutin n° 5313 (4 février 2026)",

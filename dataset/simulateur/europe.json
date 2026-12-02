@@ -5153,7 +5153,8 @@
       "detail": "aucun élu au Parlement européen",
       "explication": null
      }
-    }
+    },
+    "sensPour": "rapprochement"
    },
    {
     "theme": "usa",
@@ -5213,7 +5214,8 @@
       "detail": "aucun élu au Parlement européen",
       "explication": null
      }
-    }
+    },
+    "sensPour": "rapprochement"
    },
    {
     "theme": "usa",

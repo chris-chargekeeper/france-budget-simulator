@@ -284,6 +284,7 @@ Trois listes, toutes facultatives. La grille (critères, valeurs, points, règle
 | `faits[]` | même chose pour les États-Unis ou la Chine : `{candidat, puissance: "usa"|"chine", date, fait, source}` (`russie[]` reste pour la Russie) |
 | `venant[]` | un acte d'une puissance envers le candidat ou son parti : `{candidat, puissance: "russie"|"usa"|"chine", date, fait, source}` — déclaration publique d'un dirigeant ou d'un média d'État, sanction, campagne attribuée par une autorité officielle (Viginum, gouvernement, justice) ; jamais un soupçon de presse ; le texte précise que c'est l'action de la puissance |
 | `scrutins[].theme` | `russie` (par défaut), `usa` ou `chine` ; `sens` : une phrase neutre, « pour = … » |
+| `scrutins[].sensPour` | `distance` (par défaut : voter pour éloigne de la puissance, ou soutient l'Ukraine) ou `rapprochement` (voter pour rapproche, par exemple un accord commercial) ; la page compte chaque vote selon ce sens, pas selon pour ou contre |
 | `scrutins[].votes` | une entrée par candidat suivi ; `pour`, `contre`, `abstention`, `partage` (pas de majorité des deux tiers) ou `absent` (aucun élu) ; `detail` obligatoire sauf `absent` |
 
 Même règle pour tous : une position ne s'appuie que sur les mots du candidat, de son programme ou

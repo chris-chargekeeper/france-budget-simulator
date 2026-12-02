@@ -714,6 +714,7 @@ body.adv .simple-only{display:none!important}
 .eu-barre{display:flex;height:18px;border-radius:5px;overflow:hidden;background:var(--rule-soft)}
 .eu-barre span{display:block;height:100%}
 .eu-barre .pour{background:var(--rec)} .eu-barre .abstention{background:color-mix(in srgb,var(--ink) 30%,var(--surface))}
+.eu-barre .distant{background:var(--rec)} .eu-barre .proche{background:var(--dep)}
 .eu-barre .contre{background:var(--dep)} .eu-barre .partage{background:repeating-linear-gradient(45deg,var(--rule) 0 3px,var(--surface) 3px 6px)}
 .eu-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin:6px 0 4px}
 .eu-leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
@@ -722,6 +723,7 @@ body.adv .simple-only{display:none!important}
 .eu-liste th,.eu-liste td{padding:4px 5px;border-bottom:1px solid var(--rule-soft);text-align:center;color:var(--ink-2)}
 .eu-liste th:first-child,.eu-liste td:first-child{text-align:left}
 .eu-liste td.pour{color:var(--rec);font-weight:600} .eu-liste td.contre{color:var(--dep);font-weight:600}
+.eu-liste td.distant{color:var(--rec);font-weight:600} .eu-liste td.proche{color:var(--dep);font-weight:600}
 .eu-regle{margin-top:12px;font-size:13px;color:var(--ink-2)}
 .eu-regle summary{cursor:pointer;color:var(--ink)}
 @media (max-width:640px){.eu-grille{grid-template-columns:1fr}.eu-vrow{grid-template-columns:1fr}.eu-vnote{grid-column:1}}
@@ -3555,30 +3557,35 @@ function renderEuropeUkraine(){
         + `<p class="eu-q">Des actes ${P.des} (soutiens, critiques, sanctions, campagnes attribuées par une autorité officielle), pas du candidat.</p><ul>${venant}</ul></details>` : '');
   }
 
-  // votes des partis, sur la puissance choisie
+  // votes des partis, sur la puissance choisie : chaque vote compté selon son sens, pas selon « pour » ou « contre »
   const VO = EU.votes, sc = VO.scrutins.filter(s => (s.theme || 'russie') === P.nom), vh = $('#euVotes');
-  const ORDRE = ['pour', 'abstention', 'contre', 'partage'];
-  const LAB = {pour: 'pour', abstention: 'abstention', contre: 'contre', partage: 'partagé'};
+  // voter pour un texte va vers la droite de l'axe (distance, fermeté, soutien à l'Ukraine), sauf si le texte rapproche (sensPour)
+  const sens = (s, v) => v === 'pour' ? (s.sensPour === 'rapprochement' ? 'proche' : 'distant')
+    : v === 'contre' ? (s.sensPour === 'rapprochement' ? 'distant' : 'proche') : v;
+  const ORDRE = ['proche', 'abstention', 'partage', 'distant'];
+  const LAB = {proche: `vers « ${P.g} »`, abstention: 'abstention', partage: 'partagé', distant: `vers « ${P.d} »`};
+  const COUL = {proche: 'var(--dep)', distant: 'var(--rec)', abstention: 'color-mix(in srgb,var(--ink) 30%,var(--surface))', partage: 'var(--rule)'};
   if (!sc.length) { vh.innerHTML = ''; }
   else {
   let html = `<h4>Ce que leur parti a voté</h4><p class="eu-q">${sc.length} vote${sc.length > 1 ? 's' : ''} ${P.votes.replace('{lieu}', [sc.some(s => s.assemblee === 'AN') && "à l'Assemblée nationale", sc.some(s => s.assemblee === 'PE') && 'au Parlement européen'].filter(Boolean).join(' et '))}</p>`
-    + `<div class="eu-leg">${ORDRE.map(k => `<span><i class="eu-barre-${k}" style="background:${k === 'pour' ? 'var(--rec)' : k === 'contre' ? 'var(--dep)' : k === 'abstention' ? 'color-mix(in srgb,var(--ink) 30%,var(--surface))' : 'var(--rule)'}"></i>${LAB[k]}</span>`).join('')}</div>`
-    + (P.ax !== 'ukraine' ? `<p class="eu-q">Voter pour un texte ne dit pas, à lui seul, une proximité ou une distance : le sens de chaque vote est précisé dans le détail.</p>` : '');
+    + `<p class="eu-q">Chaque vote est compté selon ce qu'il signifie, avec les couleurs de l'axe : voter contre un texte qui critique ${P.nom === 'russie' ? 'la Russie ou soutient l\'Ukraine' : P.nom === 'usa' ? 'Washington' : 'Pékin'} va vers « ${P.g} », voter pour va vers « ${P.d} »${sc.some(s => s.sensPour === 'rapprochement') ? ' ; pour un texte qui rapproche (un accord commercial, par exemple), c\'est l\'inverse' : ''}.</p>`
+    + `<div class="eu-leg">${ORDRE.map(k => `<span><i style="background:${COUL[k]}"></i>${LAB[k]}</span>`).join('')}</div>`;
   ids.forEach(id => {
     const p = byId[id], n = {}; let tot = 0;
-    sc.forEach(s => { const v = (s.votes[id] || {}).position; if (v && v !== 'absent') { n[v] = (n[v] || 0) + 1; tot++; } });
+    sc.forEach(s => { const v = (s.votes[id] || {}).position; if (v && v !== 'absent') { const k = sens(s, v); n[k] = (n[k] || 0) + 1; tot++; } });
     const barre = tot ? ORDRE.map(k => n[k] ? `<span class="${k}" style="width:${(n[k] / tot * 100).toFixed(1)}%" title="${n[k]} ${LAB[k]}"></span>` : '').join('') : '';
     const an = sc.filter(s => s.assemblee === 'AN' && (s.votes[id] || {}).position !== 'absent').length;
     const note = !tot ? "Aucun élu, ni député ni député européen : pas de vote à relever."
-      : `<b>${n.pour || 0} pour</b> sur ${tot} votes où le parti avait des élus` + (an ? '' : ' (au Parlement européen seulement : aucun député)') + '.';
+      : `<b>${n.distant || 0} vers « ${P.d} »</b>, ${n.proche || 0} vers « ${P.g} », sur ${tot} votes où le parti avait des élus`
+        + (an ? '' : ' (au Parlement européen seulement : aucun député)') + '.';
     html += `<div class="eu-vrow${id === sel ? ' on' : ''}"><div class="eu-who">${p.sigle}<small>${court(p)}</small></div>`
       + `<div><div class="eu-barre">${barre}</div><div class="eu-vnote">${note}</div></div></div>`;
   });
   const code = v => ({pour: 'P', contre: 'C', abstention: 'A', partage: '½', absent: '–'})[v] || '–';
   html += `<details class="adv-only eu-tout"><summary>Voir le détail des ${sc.length} votes, parti par parti</summary><div class="scroller"><table class="eu-liste"><thead><tr><th>Vote</th>${ids.map(id => `<th>${byId[id].sigle}</th>`).join('')}</tr></thead><tbody>`
     + sc.map(s => `<tr><td>${frDate(s.date)} · ${s.assemblee === 'AN' ? 'Assemblée' : 'Parl. européen'} · ${lien({t: s.intitule, u: s.source && s.source.u})}${s.sens ? `<br><small>${s.sens}</small>` : ''}</td>`
-      + ids.map(id => { const v = (s.votes[id] || {}).position; return `<td class="${v}">${code(v)}</td>`; }).join('') + '</tr>').join('')
-    + `</tbody></table><p class="repart-src">P pour, C contre, A abstention, ½ partagé, – pas d'élu. ${VO.regle}</p></div></details>`;
+      + ids.map(id => { const v = (s.votes[id] || {}).position; return `<td class="${sens(s, v)}">${code(v)}</td>`; }).join('') + '</tr>').join('')
+    + `</tbody></table><p class="repart-src">P pour, C contre, A abstention, ½ partagé, – pas d'élu ; en couleur, le sens du vote sur l'axe. ${VO.regle}</p></div></details>`;
   vh.innerHTML = html;
   }
   $('#euRegle').textContent = EU.regle + " Une case « non précisé » signifie qu'aucune source fiable n'a été trouvée : elle ne vaut ni pour ni contre.";
