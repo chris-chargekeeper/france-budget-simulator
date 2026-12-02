@@ -10,7 +10,7 @@ page, les mêmes hypothèses) et en tire, dans web/ :
   llms-full.txt          le tout en texte brut, pour les assistants d'IA
 
 Les positions sur l'Europe et l'Ukraine (dataset/simulateur/europe.json) y sont jointes, notées
-comme sur la carte « Europe et Ukraine » de la page : mêmes points, même règle pour tous.
+comme sur la carte « L'Europe et les grandes puissances » de la page : mêmes points, même règle pour tous.
 
 Mêmes règles pour tous : un seul gabarit, aucun chiffre que la page ne montre pas, et aucun
 sondage (rien à masquer pendant le silence électoral).
@@ -378,7 +378,7 @@ def llms_full(R, jour):
                        f"{nf(m['bas'])} à {nf(m['haut'])} Md€{ann}")
         eu = europe_llms(c)
         if eu:
-            out += ["", "Europe et Ukraine (même grille pour tous ; une case non précisée compte zéro) :", ""] + eu
+            out += ["", "L'Europe et les grandes puissances (même grille pour tous ; une case non précisée compte zéro) :", ""] + eu
         out.append("")
     out += ["## Méthode et limites", "",
             "Chaque mesure est chiffrée par une borne basse, une valeur centrale et une borne haute tirées de travaux "
@@ -386,15 +386,22 @@ def llms_full(R, jour):
             "Les scénarios « reconstitués » sont bâtis par le site à partir des positions publiques, faute de chiffrage "
             "publié par le parti. Ordres de grandeur arrondis, pas un modèle macroéconométrique complet.", ""]
     if R.get("europeUkraine"):
-        out += ["Europe et Ukraine : " + R["europeUkraine"]["regle"] + " " + R["europeUkraine"]["votes"]["regle"], ""]
+        out += ["L'Europe et les grandes puissances : " + R["europeUkraine"]["regle"] + " " + R["europeUkraine"]["votes"]["regle"], ""]
     return "\n".join(out)
 
 
-# ── Europe et Ukraine ────────────────────────────────────────────────────────────────────────
+# ── L'Europe et les grandes puissances ──────────────────────────────────────────────────────
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre",
         "octobre", "novembre", "décembre"]
+# axe → (titre, bout gauche, bout droit) ; l'axe « ukraine » porte le rapport à la Russie
 AXES = {"europe": ("L'Europe", "Moins d'Europe", "Plus d'Europe"),
-        "ukraine": ("L'Ukraine", "Désengagement", "Soutien renforcé")}
+        "ukraine": ("La Russie et l'Ukraine", "Désengagement", "Soutien renforcé"),
+        "usa": ("Les États-Unis", "Proche de Washington", "À distance de Washington"),
+        "chine": ("La Chine", "Ouverture à Pékin", "Fermeté envers Pékin")}
+# puissance → (axe, libellé, « son rapport … », « les actes … »)
+PUISSANCES = {"russie": ("ukraine", "Russie et Ukraine", "à la Russie", "de la Russie"),
+              "usa": ("usa", "États-Unis", "aux États-Unis", "des États-Unis"),
+              "chine": ("chine", "Chine", "à la Chine", "de la Chine")}
 VOTE = {"pour": "pour", "contre": "contre", "abstention": "abstention", "partage": "partagé"}
 
 
@@ -410,29 +417,32 @@ def fr_date(d):
 
 
 def europe_ukraine(R):
-    """Les positions sur l'Europe et l'Ukraine, notées comme sur la page (template.html,
-    renderEuropeUkraine) : chaque réponse rapporte les points de la grille, une case non précisée
-    compte zéro, et l'échelle va de la somme des minimums à la somme des maximums."""
+    """Les positions sur l'Europe et les grandes puissances, notées comme sur la page
+    (template.html, renderEuropeUkraine) : chaque réponse rapporte les points de la grille, une
+    case non précisée compte zéro, et l'échelle va de la somme des minimums à la somme des maximums."""
     f = ROOT / "dataset" / "simulateur" / "europe.json"
     if not f.exists():
         return None
     EU = json.loads(f.read_text(encoding="utf-8"))
     ids = [c["id"] for c in R["candidats"] if not c["horsCourse"] and c["id"] in EU["candidats"]]
+    presents = [ax for ax in AXES if EU["criteres"].get(ax)]
     axes = {}
-    for ax, (titre, gauche, droite) in AXES.items():
+    for ax in presents:
+        titre, gauche, droite = AXES[ax]
         cr = EU["criteres"][ax]
         axes[ax] = {"titre": titre, "gauche": gauche, "droite": droite,
                     "min": sum(min(v["points"] for v in c["valeurs"].values()) for c in cr),
                     "max": sum(max(v["points"] for v in c["valeurs"].values()) for c in cr),
                     "questions": [c["lab"] for c in cr]}
     sc = EU["votes"]["scrutins"]
+    theme = lambda s: s.get("theme") or "russie"
     par = {}
     for cid in ids:
         C, out = EU["candidats"][cid], {}
-        for ax in AXES:
+        for ax in presents:
             rep, pts = [], 0
             for c in EU["criteres"][ax]:
-                r = C[ax].get(c["id"]) or {}
+                r = (C.get(ax) or {}).get(c["id"]) or {}
                 v = c["valeurs"].get(r.get("position"))
                 pts += v["points"] if v else 0
                 rep.append({"question": c["lab"], "reponse": v["lab"] if v else "Non précisé",
@@ -442,20 +452,26 @@ def europe_ukraine(R):
             out[ax] = {"points": pts, "min": axes[ax]["min"], "max": axes[ax]["max"],
                        "connues": connues, "questions": len(rep), "provisoire": connues * 2 < len(rep),
                        "reponses": rep}
-        out["russie"] = sorted(C["ukraine"].get("russie") or [], key=lambda x: x.get("date") or "", reverse=True)
-        n = {k: 0 for k in VOTE}
-        for s in sc:
-            v = (s["votes"].get(cid) or {}).get("position")
-            if v in n:
-                n[v] += 1
-        tot = sum(n.values())
-        out["votes"] = {**n, "total": tot,
-                        "assembleeNationale": any(s["assemblee"] == "AN" and (s["votes"].get(cid) or {}).get("position") in VOTE for s in sc)}
+        tri = lambda l: sorted(l or [], key=lambda x: x.get("date") or "", reverse=True)
+        out["faits"] = {pu: tri((C.get("ukraine") or {}).get("russie") if pu == "russie" else (C.get(pu) or {}).get("faits"))
+                        for pu in PUISSANCES if PUISSANCES[pu][0] in presents}
+        out["venant"] = {pu: tri([x for x in C.get("venant") or [] if x.get("puissance") == pu])
+                         for pu in out["faits"]}
+        out["votes"] = {}
+        for pu in out["faits"]:
+            n = {k: 0 for k in VOTE}
+            lot = [s for s in sc if theme(s) == pu]
+            for s in lot:
+                v = (s["votes"].get(cid) or {}).get("position")
+                if v in n:
+                    n[v] += 1
+            out["votes"][pu] = {**n, "total": sum(n.values()),
+                                "assembleeNationale": any(s["assemblee"] == "AN" and (s["votes"].get(cid) or {}).get("position") in VOTE for s in lot)}
         par[cid] = out
     meta = {"date": EU["updated"], "regle": EU["regle"], "axes": axes,
             "votes": {"regle": EU["votes"]["regle"], "sources": EU["votes"]["sources"],
-                      "scrutins": [{"date": s["date"], "assemblee": s["assemblee"], "numero": s.get("numero"),
-                                    "intitule": s["intitule"], "resultat": s.get("resultat"), "source": s.get("source"),
+                      "scrutins": [{"theme": theme(s), "date": s["date"], "assemblee": s["assemblee"], "numero": s.get("numero"),
+                                    "intitule": s["intitule"], "sens": s.get("sens"), "resultat": s.get("resultat"), "source": s.get("source"),
                                     "positions": {cid: (s["votes"].get(cid) or {}).get("position", "absent") for cid in ids}}
                                    for s in sc]}}
     return meta, par
@@ -478,12 +494,17 @@ def votes_txt(v):
     return s + ("" if v["assembleeNationale"] else " (au Parlement européen seulement : aucun député)") + "."
 
 
+def faits_html(l):
+    return "".join(f"<li><b>{e(fr_date(f.get('date')))}</b> — {e(f['fait'])}"
+                   + (f" ({lien_source(f['source'])})" if f.get("source") else "") + "</li>" for f in l)
+
+
 def europe_html(c, EUM):
     E = c.get("europeUkraine")
     if not E:
         return ""
     blocs = []
-    for ax in AXES:
+    for ax in EUM["axes"]:
         a = E[ax]
         lignes = "".join(
             f"<tr><td>{e(r['question'])}</td><td>{e(r['reponse'])}</td><td>"
@@ -496,15 +517,23 @@ def europe_html(c, EUM):
       <thead><tr><th>Question</th><th>Réponse</th><th>Ce qui l'établit</th></tr></thead>
       <tbody>{lignes}</tbody>
     </table></div>""")
-    faits = "".join(f"<li><b>{e(fr_date(f.get('date')))}</b> — {e(f['fait'])}"
-                    + (f" ({lien_source(f['source'])})" if f.get("source") else "") + "</li>" for f in E["russie"])
-    faits = f"    <h3>Son rapport à la Russie : les faits relevés</h3>\n    <ul>{faits}</ul>\n" if faits else ""
+    for pu, (ax, lab, rapport, de) in PUISSANCES.items():
+        if pu not in E["faits"]:
+            continue
+        if E["faits"][pu]:
+            blocs.append(f"    <h3>Son rapport {rapport} : les faits relevés</h3>\n    <ul>{faits_html(E['faits'][pu])}</ul>")
+        if E["venant"][pu]:
+            blocs.append(f"    <h3>Les actes {de} envers sa candidature ou son parti</h3>\n"
+                         f"    <p>Des actes {de} (soutiens, critiques, sanctions, campagnes attribuées par une autorité officielle), pas du candidat.</p>\n"
+                         f"    <ul>{faits_html(E['venant'][pu])}</ul>")
+        if E["votes"][pu]["total"] or any(s["theme"] == pu for s in EUM["votes"]["scrutins"]):
+            n = sum(1 for s in EUM["votes"]["scrutins"] if s["theme"] == pu)
+            blocs.append(f"    <h3>Ce que son parti a voté ({e(lab)}, {n} vote{'s' if n > 1 else ''})</h3>\n"
+                         f"    <p>{e(votes_txt(E['votes'][pu]))} Détail : <a href=\"/comparatif.html#europe\">comparatif</a>.</p>")
     return f"""  <section class="carte">
-    <h2>Europe et Ukraine</h2>
-    <p>Même grille de questions pour tous les candidats ; « non précisé » signifie qu'aucune source fiable n'a été trouvée. {e(EUM['regle'])}</p>
+    <h2>L'Europe et les grandes puissances</h2>
+    <p>Même grille de questions pour tous les candidats ; « non précisé » signifie qu'aucune source fiable n'a été trouvée. {e(EUM['regle'])} {e(EUM['votes']['regle'])}</p>
 {chr(10).join(blocs)}
-{faits}    <h3>Ce que son parti a voté sur l'Ukraine et la Russie depuis 2022</h3>
-    <p>{e(votes_txt(E['votes']))} {e(EUM['votes']['regle'])} Liste des {len(EUM['votes']['scrutins'])} votes : <a href="/comparatif.html#europe">comparatif</a>.</p>
     <p class="src">Positions relevées le {e(fr_date(EUM['date']))}. Votes : {' ; '.join(lien_source(s) for s in EUM['votes']['sources'])}.</p>
   </section>"""
 
@@ -515,33 +544,41 @@ def comparatif_europe_html(R, EUM):
         return ""
     course.sort(key=lambda c: c["candidat"].split()[-1])
     ax = EUM["axes"]
+    entete = "".join(f"<th class=\"n\">{e(AXES[k][0])} ({sg(ax[k]['min'], 0)} à {sg(ax[k]['max'], 0)})</th>" for k in ax)
     lignes = "".join(
         f"<tr><td><a href=\"/{page_de(c)}\">{e(c['candidat'])}</a></td>"
-        + "".join(f"<td class=\"n\">{sg(c['europeUkraine'][k]['points'], 0)}{' *' if c['europeUkraine'][k]['provisoire'] else ''}</td>"
-                  f"<td class=\"n\">{c['europeUkraine'][k]['connues']}/{c['europeUkraine'][k]['questions']}</td>" for k in AXES)
-        + f"<td class=\"n\">{c['europeUkraine']['votes']['pour']}/{c['europeUkraine']['votes']['total']}</td></tr>"
-        for c in course)
+        + "".join(f"<td class=\"n\">{sg(c['europeUkraine'][k]['points'], 0)}{' *' if c['europeUkraine'][k]['provisoire'] else ''}"
+                  f" <span class=\"src\">({c['europeUkraine'][k]['connues']}/{c['europeUkraine'][k]['questions']})</span></td>" for k in ax)
+        + "</tr>" for c in course)
+    sens = " ".join(f"{AXES[k][0]} : négatif = {AXES[k][1].lower()}, positif = {AXES[k][2].lower()}." for k in ax)
     ids = [c["id"] for c in course]
     sig = {c["id"]: c["sigle"] for c in course}
     code = {"pour": "P", "contre": "C", "abstention": "A", "partage": "½"}
-    sc = "".join(
-        f"<tr><td>{e(fr_date(s['date']))} · {'Assemblée nationale' if s['assemblee'] == 'AN' else 'Parlement européen'} · "
-        f"{lien_source({'t': s['intitule'], 'u': (s.get('source') or {}).get('u')})}</td>"
-        + "".join(f"<td class=\"n\">{code.get(s['positions'][i], '–')}</td>" for i in ids) + "</tr>"
-        for s in EUM["votes"]["scrutins"])
-    return f"""  <section class="carte" id="europe">
-    <h2>Europe et Ukraine : où se situe chaque candidat</h2>
-    <p>Même grille pour tous : {len(ax['europe']['questions'])} questions sur l'Europe ({e(', '.join(q.lower() for q in ax['europe']['questions']))}) et {len(ax['ukraine']['questions'])} sur l'Ukraine ({e(', '.join(q.lower() for q in ax['ukraine']['questions']))}). {e(EUM['regle'])}</p>
-    <div class="table"><table>
-      <thead><tr><th>Candidat</th><th class="n">Europe ({sg(ax['europe']['min'], 0)} à {sg(ax['europe']['max'], 0)})</th><th class="n">réponses connues</th><th class="n">Ukraine ({sg(ax['ukraine']['min'], 0)} à {sg(ax['ukraine']['max'], 0)})</th><th class="n">réponses connues</th><th class="n">Votes « pour » du parti</th></tr></thead>
-      <tbody>{lignes}</tbody>
-    </table></div>
-    <p class="src">Europe : négatif = moins d'Europe, positif = plus d'Europe. Ukraine : négatif = désengagement, positif = soutien renforcé. * place provisoire : moins de la moitié des réponses sont connues. Le détail de chaque réponse, avec sa source, est sur la page de chaque candidat. Positions relevées le {e(fr_date(EUM['date']))}.</p>
-    <h3>Les {len(EUM['votes']['scrutins'])} votes sur l'Ukraine et la Russie depuis 2022</h3>
+    votes = []
+    for pu, (_, lab, _, _) in PUISSANCES.items():
+        lot = [s for s in EUM["votes"]["scrutins"] if s["theme"] == pu]
+        if not lot:
+            continue
+        sc = "".join(
+            f"<tr><td>{e(fr_date(s['date']))} · {'Assemblée nationale' if s['assemblee'] == 'AN' else 'Parlement européen'} · "
+            f"{lien_source({'t': s['intitule'], 'u': (s.get('source') or {}).get('u')})}"
+            + (f"<br><span class=\"src\">{e(s['sens'])}</span>" if s.get("sens") else "") + "</td>"
+            + "".join(f"<td class=\"n\">{code.get(s['positions'][i], '–')}</td>" for i in ids) + "</tr>"
+            for s in lot)
+        votes.append(f"""    <h3>Les votes des partis : {e(lab)} ({len(lot)})</h3>
     <div class="table"><table>
       <thead><tr><th>Vote</th>{''.join(f'<th class="n">{e(sig[i])}</th>' for i in ids)}</tr></thead>
       <tbody>{sc}</tbody>
+    </table></div>""")
+    return f"""  <section class="carte" id="europe">
+    <h2>L'Europe et les grandes puissances : où se situe chaque candidat</h2>
+    <p>Même grille de questions pour tous. {e(EUM['regle'])}</p>
+    <div class="table"><table>
+      <thead><tr><th>Candidat</th>{entete}</tr></thead>
+      <tbody>{lignes}</tbody>
     </table></div>
+    <p class="src">{e(sens)} Entre parenthèses : réponses connues. * place provisoire : moins de la moitié des réponses sont connues. Le détail de chaque réponse, avec sa source, est sur la page de chaque candidat. Positions relevées le {e(fr_date(EUM['date']))}.</p>
+{chr(10).join(votes)}
     <p class="src">P pour, C contre, A abstention, ½ partagé, – pas d'élu. {e(EUM['votes']['regle'])} Sources : {' ; '.join(lien_source(s) for s in EUM['votes']['sources'])}.</p>
   </section>"""
 
@@ -552,15 +589,24 @@ def europe_llms(c):
         return []
     out = []
     for ax in AXES:
+        if ax not in E:
+            continue
         a = E[ax]
         out.append(f"- {AXES[ax][0]} : {place_txt(a, ax)}")
         for r in a["reponses"]:
             src = f" ({r['source'].get('t')}, {r['source'].get('u')})" if r["source"] else ""
             out.append(f"  - {r['question']} : {r['reponse']}{' — ' + r['texte'] if r['texte'] else ''}{src}")
-    if E["russie"]:
-        out.append("- Rapport à la Russie, faits relevés :")
-        out += [f"  - {fr_date(f.get('date'))} : {f['fait']}" + (f" ({f['source'].get('u')})" if f.get("source") else "") for f in E["russie"]]
-    out.append(f"- Votes de son parti sur l'Ukraine et la Russie depuis 2022 : {votes_txt(E['votes'])}")
+    for pu, (_, lab, rapport, de) in PUISSANCES.items():
+        if pu not in E["faits"]:
+            continue
+        if E["faits"][pu]:
+            out.append(f"- Rapport {rapport}, faits relevés :")
+            out += [f"  - {fr_date(f.get('date'))} : {f['fait']}" + (f" ({f['source'].get('u')})" if f.get("source") else "") for f in E["faits"][pu]]
+        if E["venant"][pu]:
+            out.append(f"- Actes {de} envers sa candidature ou son parti (pas du candidat) :")
+            out += [f"  - {fr_date(f.get('date'))} : {f['fait']}" + (f" ({f['source'].get('u')})" if f.get("source") else "") for f in E["venant"][pu]]
+        if E["votes"][pu]["total"]:
+            out.append(f"- Votes de son parti ({lab}) : {votes_txt(E['votes'][pu])}")
     return out
 
 
