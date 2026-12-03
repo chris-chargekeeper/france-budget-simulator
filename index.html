@@ -2859,7 +2859,7 @@ function renderCompare(base){
     const scen = run(state.P, active);
     const S = scen[scen.length-1];
     return {id:p.id, nom:p.candidat, sub:p.nom, couleur:p.couleur, photo:p.photo, avatar:p.avatar,
-            statut:p.statut, ia:!!p.horsCourse, vals:scen.map(r => r.soldePct),
+            statut:p.statut, annonce:p.annonce, ia:!!p.horsCourse, vals:scen.map(r => r.soldePct),
             solde:S.soldePct, dette:S.dettePct, net:activeSplit(active).net};
   });
   rows.push({id:'tend', nom:"Si rien ne change", sub:"aucune mesure nouvelle", couleur:'var(--ink-3)',
@@ -2897,7 +2897,7 @@ function renderCompare(base){
     const tx = el('div');
     tx.appendChild(el('div','cmp-name', r.nom));
     tx.appendChild(el('div','cmp-sub', r.statut === 'ia' ? 'exercice hors course'
-      : r.statut === 'reconstitution' ? 'reconstitution' : r.sub));
+      : r.statut === 'reconstitution' ? (r.annonce && r.annonce.revendique != null ? 'total sans détail' : 'reconstitution') : r.sub));
     who.append(av, tx); b.appendChild(who);
 
     // Vert : le déficit baisse d'ici 2032 (ou passe sous 3 %). Bleu : il se creuse, mais moins
@@ -3419,7 +3419,7 @@ function buildCards(){
     p.horsCourse ? p.annonce.titre
       : p.annonce.revendique != null ? p.annonce.titre : "Pas de chiffrage présidentiel",
     p.horsCourse ? ['ia','calculé par une IA · pas un candidat']
-      : p.statut === 'reconstitution' ? ['rec','reconstitution'] : ['pub','chiffres publics'],
+      : p.statut === 'reconstitution' ? ['rec', p.annonce.revendique != null ? 'total sans détail' : 'reconstitution'] : ['pub','chiffres publics'],
     p.couleur, p.photo, p.avatar, p.horsCourse));
   /* le point de repère ferme la marche : en mode jeu, les candidats d'abord */
   mk('tend','—',"Si rien ne change","Le repère : aucune mesure nouvelle après 2026","", null, 'var(--ink-3)', null);
@@ -5125,7 +5125,8 @@ function presentation(p){
     tags.appendChild(el('span','si-tag', `${sign(nf(r, r % 1 ? 1 : 0))} % dans les sondages`
       + (sd.n > 1 ? ` (moyenne de ${sd.n})` : '')));
   }
-  tags.appendChild(el('span','si-tag', p.statut === 'reconstitution' ? "Scénario reconstitué par le site"
+  tags.appendChild(el('span','si-tag', p.statut === 'reconstitution' ? (p.annonce.revendique != null
+      ? "Total annoncé, sans détail par mesure" : "Scénario reconstitué par le site")
     : p.statut === 'partiel' ? "Programme en partie chiffré" : "Programme chiffré publié"));
   tags.appendChild(el('span','si-tag', Object.keys(state.active).length + " mesures chargées"));
   const amp = ampleur(p);
@@ -5175,7 +5176,9 @@ function progList(p){
   const box = el('div','ia-why prog');
   box.appendChild(el('h4', null, "Ce que contient son programme, du plus gros au plus petit"));
   box.appendChild(el('p','ia-intro', p.statut === 'reconstitution'
-    ? "Pas de chiffrage d'ensemble du programme présidentiel : cette liste est reconstituée par ce site à partir "
+    ? (p.annonce.revendique != null
+        ? "Le parti annonce un total sans le répartir mesure par mesure : cette liste est reconstituée par ce site à partir "
+        : "Pas de chiffrage d'ensemble du programme présidentiel : cette liste est reconstituée par ce site à partir ")
       + "de ses positions publiques. Chaque montant est celui du simulateur en 2032, à la même échelle pour tous ; "
       + "quand le parti a chiffré une mesure, son chiffre est indiqué à côté."
     : "Montants calculés par le simulateur en 2032, à la même échelle pour tous ; quand le parti avance "

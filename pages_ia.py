@@ -32,9 +32,21 @@ STATUT = {
     "partiel": "Programme en partie chiffré par le parti, complété par le simulateur",
     "reconstitution": ("Scénario reconstitué par le site : le parti n'a pas publié de chiffrage, "
                        "les mesures sont tirées de ses positions publiques"),
+    "total": ("Total annoncé par le parti, sans détail par mesure : le scénario est reconstitué par le site "
+              "à partir de ses positions publiques"),
     "programme": "Programme chiffré publié par le parti",
     "ia": "Budget calculé par une intelligence artificielle, hors course : ce n'est le programme de personne",
 }
+
+
+def cle_statut(c):
+    """Un scénario reconstitué dont le parti a pourtant annoncé un total n'est pas « sans chiffrage »."""
+    s = c["statutChiffrage"]
+    if s == "reconstitution" and (c.get("annonce") or {}).get("revendique") is not None:
+        return "total"
+    return s
+
+
 SENS = {"dep-": "économie", "dep+": "dépense nouvelle", "rec+": "recette nouvelle", "rec-": "baisse d'impôt"}
 
 
@@ -228,7 +240,7 @@ def page_candidat(c, R, jour):
       <div><dt>Effet net des mesures en 2032</dt><dd>{mdsg(c['effetNet2032'])}</dd><small>par an, sur le solde public (chiffrages indépendants)</small></div>
       <div><dt>Avec les chiffres du parti</dt><dd>{nf(c['deficit2032Promesses'])} %</dd><small>de déficit en 2032 · effet net annoncé {mdsg(c['effetNet2032Promesses'])}</small></div>
     </dl>
-    <p class="src">Statut : {e(STATUT.get(c['statutChiffrage'], c['statutChiffrage']))}.</p>
+    <p class="src">Statut : {e(STATUT.get(cle_statut(c), c['statutChiffrage']))}.</p>
   </section>"""]
     a = c.get("annonce") or {}
     if a.get("titre") or a.get("texte"):
@@ -309,7 +321,7 @@ def page_comparatif(R, jour):
         f"<td class=\"n\">{nf(c['deficit2032'])} %</td><td class=\"n\">{nf(c['dette2032'])} %</td>"
         f"<td class=\"n\">{mdsg(c['effetNet2032'])}</td><td class=\"n\">{nf(c['deficit2032Promesses'])} %</td>"
         f"<td class=\"n\">{sg(c['effets2032']['emplois']['centre'], 0)}</td>"
-        f"<td>{'reconstitué' if c['statutChiffrage'] == 'reconstitution' else 'en partie chiffré' if c['statutChiffrage'] == 'partiel' else 'chiffré'}</td></tr>"
+        f"<td>{'total sans détail' if cle_statut(c) == 'total' else 'reconstitué' if c['statutChiffrage'] == 'reconstitution' else 'en partie chiffré' if c['statutChiffrage'] == 'partiel' else 'chiffré'}</td></tr>"
         for c in sorted(course, key=lambda c: c["candidat"].split()[-1]))
     ia = next((c for c in R["candidats"] if c["horsCourse"]), None)
     ia_txt = (f"<p>Pour repère, le <a href=\"/{page_de(ia)}\">budget apolitique calculé par une IA</a> "
@@ -362,7 +374,7 @@ def llms_full(R, jour):
         out += [f"## {c['candidat']} ({c['parti']})" if not c["horsCourse"] else "## Budget apolitique (calculé par une IA, hors course)", "",
                 f"Page : {SITE}/{page_de(c)}", "",
                 resume_candidat(c, R, jour), "",
-                f"- Statut : {STATUT.get(c['statutChiffrage'], c['statutChiffrage'])}"]
+                f"- Statut : {STATUT.get(cle_statut(c), c['statutChiffrage'])}"]
         if c["statutCandidature"]:
             out.append(f"- Candidature : {c['statutCandidature']}")
         a = c.get("annonce") or {}
