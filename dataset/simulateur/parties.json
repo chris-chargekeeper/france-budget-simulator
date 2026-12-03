@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -355,7 +355,7 @@
       "candidat": "Gabriel Attal",
       "avatar": "h",
       "couleur": "#D9A227",
-      "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "150 Md€ d'économies sur le quinquennat",
@@ -418,6 +418,10 @@
         {
           "t": "« Ceux qui refusent la primaire de la droite et du centre sont irresponsables », Jad Zahab — franceinfo, 1er décembre 2026",
           "u": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html"
+        },
+        {
+          "t": "« Jusqu'à Noël pour décider » : Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier — LCP, 2 décembre 2026",
+          "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
         }
       ]
     },
@@ -733,7 +737,7 @@
         "irbaisse": "Départage : son effet sur l'activité est comparable à celui de « Baisse de la CSG ou des cotisations sur les revenus d'activité » (les fourchettes publiées se recouvrent), qui profite davantage aux classes moyennes, aux bas salaires, aux retraités et aux agents publics ; c'est celle-ci qui est retenue.",
         "tvaener": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,33 point de PIB, production +0,23 % en 2032 et +0,23 % à long terme.",
         "prod": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,16 point de PIB, production +0,06 % en 2032 et +0,03 % à long terme.",
-        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,67 point de PIB, production +0,61 % en 2032 et +0,31 % à long terme.",
+        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,68 point de PIB, production +0,61 % en 2032 et +0,31 % à long terme.",
         "retr62": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −0,72 %).",
         "retr60": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −1,33 %).",
         "indexation": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,12 point de PIB, production +0,10 % en 2032 et +0,07 % à long terme.",
@@ -773,8 +777,8 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-01",
-        "deficit2032": 7.08,
+        "date": "2026-12-03",
+        "deficit2032": 7.1,
         "dette2032": 138.1,
         "economies": 0.1,
         "recettes": 21.6,

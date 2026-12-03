@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-02",
+ "citation": "quipaie2027.fr, données au 2026-12-03",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,7 +19,7 @@
   "croissance": 1,
   "inflation": 1.8,
   "derive": 0.7,
-  "tauxMarche": 4.67,
+  "tauxMarche": 4.69,
   "multiplicateur": 0.9,
   "erosion": 25
  },
@@ -119,7 +119,7 @@
     {
      "annee": 2030,
      "deficitPct": 6.8,
-     "dettePct": 132.4
+     "dettePct": 132.5
     },
     {
      "annee": 2031,
@@ -845,7 +845,7 @@
     "detaille": 106.4
    },
    "deficit2032": 9.9,
-   "dette2032": 148.2,
+   "dette2032": 148.3,
    "deficit2032Promesses": 8.2,
    "dette2032Promesses": 141.9,
    "effetNet2032": -88.8,
@@ -868,13 +868,13 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 7.3,
+     "deficitPct": 7.4,
      "dettePct": 125.2
     },
     {
      "annee": 2029,
      "deficitPct": 8.2,
-     "dettePct": 130.2
+     "dettePct": 130.3
     },
     {
      "annee": 2030,
@@ -889,7 +889,7 @@
     {
      "annee": 2032,
      "deficitPct": 9.9,
-     "dettePct": 148.2
+     "dettePct": 148.3
     }
    ],
    "effets2032": {
@@ -1927,7 +1927,7 @@
     "detaille": 133.5
    },
    "deficit2032": 6.6,
-   "dette2032": 137.6,
+   "dette2032": 137.7,
    "deficit2032Promesses": 5.6,
    "dette2032Promesses": 134.1,
    "effetNet2032": 32,
@@ -1966,12 +1966,12 @@
     {
      "annee": 2031,
      "deficitPct": 6.5,
-     "dettePct": 134.7
+     "dettePct": 134.8
     },
     {
      "annee": 2032,
      "deficitPct": 6.6,
-     "dettePct": 137.6
+     "dettePct": 137.7
     }
    ],
    "effets2032": {
@@ -2578,7 +2578,7 @@
    "parti": "Renaissance",
    "sigle": "REN",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+   "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "150 Md€ d'économies sur le quinquennat",
@@ -2587,9 +2587,9 @@
     "detaille": 27
    },
    "deficit2032": 6.7,
-   "dette2032": 136.8,
+   "dette2032": 136.9,
    "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 135.5,
+   "dette2032Promesses": 135.6,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2621,7 +2621,7 @@
     {
      "annee": 2030,
      "deficitPct": 6.3,
-     "dettePct": 131
+     "dettePct": 131.1
     },
     {
      "annee": 2031,
@@ -2631,7 +2631,7 @@
     {
      "annee": 2032,
      "deficitPct": 6.7,
-     "dettePct": 136.8
+     "dettePct": 136.9
     }
    ],
    "effets2032": {
@@ -2797,6 +2797,10 @@
     {
      "t": "« Ceux qui refusent la primaire de la droite et du centre sont irresponsables », Jad Zahab — franceinfo, 1er décembre 2026",
      "u": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html"
+    },
+    {
+     "t": "« Jusqu'à Noël pour décider » : Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier — LCP, 2 décembre 2026",
+     "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-gabriel-attal.html",
@@ -3217,7 +3221,7 @@
     "detaille": null
    },
    "deficit2032": 7.3,
-   "dette2032": 140.9,
+   "dette2032": 141,
    "deficit2032Promesses": 6.5,
    "dette2032Promesses": 138.1,
    "effetNet2032": 11,
@@ -3261,7 +3265,7 @@
     {
      "annee": 2032,
      "deficitPct": 7.3,
-     "dettePct": 140.9
+     "dettePct": 141
     }
    ],
    "effets2032": {
@@ -3910,9 +3914,9 @@
     "detaille": null
    },
    "deficit2032": 7.5,
-   "dette2032": 139.5,
+   "dette2032": 139.6,
    "deficit2032Promesses": 7.2,
-   "dette2032Promesses": 137.9,
+   "dette2032Promesses": 138,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -3933,7 +3937,7 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.3,
+     "deficitPct": 6.4,
      "dettePct": 125.4
     },
     {
@@ -3943,18 +3947,18 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.9,
+     "deficitPct": 7,
      "dettePct": 132
     },
     {
      "annee": 2031,
      "deficitPct": 7.2,
-     "dettePct": 135.6
+     "dettePct": 135.7
     },
     {
      "annee": 2032,
      "deficitPct": 7.5,
-     "dettePct": 139.5
+     "dettePct": 139.6
     }
    ],
    "effets2032": {
@@ -4596,7 +4600,7 @@
    },
    "deficit2032": 7.7,
    "dette2032": 140.2,
-   "deficit2032Promesses": 7.5,
+   "deficit2032Promesses": 7.6,
    "dette2032Promesses": 139.7,
    "effetNet2032": -10.5,
    "effetNet2032Promesses": -6.6,
@@ -4629,7 +4633,7 @@
     {
      "annee": 2030,
      "deficitPct": 7.1,
-     "dettePct": 132.2
+     "dettePct": 132.3
     },
     {
      "annee": 2031,
@@ -5305,13 +5309,13 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.6,
+     "deficitPct": 6.7,
      "dettePct": 131.4
     },
     {
      "annee": 2031,
      "deficitPct": 6.9,
-     "dettePct": 134.6
+     "dettePct": 134.7
     },
     {
      "annee": 2032,
@@ -5603,7 +5607,7 @@
    "deficit2032": 6.6,
    "dette2032": 137.4,
    "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 137.2,
+   "dette2032Promesses": 137.3,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5635,12 +5639,12 @@
     {
      "annee": 2030,
      "deficitPct": 6.4,
-     "dettePct": 131.8
+     "dettePct": 131.9
     },
     {
      "annee": 2031,
      "deficitPct": 6.5,
-     "dettePct": 134.5
+     "dettePct": 134.6
     },
     {
      "annee": 2032,
@@ -6235,9 +6239,9 @@
     "detaille": 90
    },
    "deficit2032": 6.4,
-   "dette2032": 136.6,
+   "dette2032": 136.7,
    "deficit2032Promesses": 5.2,
-   "dette2032Promesses": 131.9,
+   "dette2032Promesses": 132,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6268,7 +6272,7 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.2,
+     "deficitPct": 6.3,
      "dettePct": 131.2
     },
     {
@@ -6279,7 +6283,7 @@
     {
      "annee": 2032,
      "deficitPct": 6.4,
-     "dettePct": 136.6
+     "dettePct": 136.7
     }
    ],
    "effets2032": {

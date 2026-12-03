@@ -1,0 +1,151 @@
+{
+  "patch": {
+    "_comment": "Veille du 3 décembre 2026 : Attal présente son livret programme (2 déc.) ; Sénat (2 déc., PLF 2027, 2e partie) : amendements RN et LR sur l'Élysée et l'ANTS ; OAT et spread du 2 déc. ; pas de nouveau sondage.",
+    "releve": "2026-12-03",
+    "annonces": [
+      {
+        "date": "2026-12-02",
+        "parti": "ren",
+        "qui": "Gabriel Attal",
+        "fonction": "Candidat, président de Renaissance",
+        "media": "Conférence de presse de présentation de son projet présidentiel (74 engagements), Pavillon Élysée, Paris — compte rendu CNews",
+        "quoi": "Propose de supprimer la CSG sur les salaires inférieurs à 3 000 € (jusqu'à 270 € par mois) ; selon CNews, la mesure est chiffrée à 40 Md€ et financée, selon son programme, par un gel des dépenses de l'État (15 Md€), la fin du mille-feuille administratif (7 à 10 Md€), une réforme de l'assurance chômage (5 Md€) et un an de gel des prestations sociales (5 à 10 Md€). Montant non retenu : ni prononcé par le candidat dans l'article, ni trouvé sur son site de campagne.",
+        "verbatim": null,
+        "mesure": "csgbaisse",
+        "montant": null,
+        "type": "recette",
+        "source": "https://www.cnews.fr/france/2026-12-02/presidentielle-2027-mi-chemin-dans-sa-campagne-gabriel-attal-appelle-investir",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le 19 novembre (France 2), il annonçait un « choc » de 50 Md€ de baisse des cotisations des salariés sans partage CSG / cotisations ; ici, une suppression de CSG ciblée sous 3 000 €, que CNews chiffre à 40 Md€. Le gel d'un an des prestations sociales (5 à 10 Md€) diffère de l'« année blanche » des dépenses de l'État (15 Md€) annoncée le 19 novembre."
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "rn",
+        "qui": "Fabien Bravi",
+        "fonction": "Sénateur RN (groupe UNT), premier signataire ; amendement cosigné par Edwige Diaz, présidente du groupe",
+        "media": "Sénat, séance du 2 décembre 2026, PLF 2027, mission Pouvoirs publics, amendement II-1355",
+        "quoi": "Réduit de 15 M€ la dotation de la présidence de la République (représentation, déplacements, communication) ; rejeté.",
+        "verbatim": null,
+        "mesure": "institutions",
+        "montant": 0.015,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1355.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ; ne remplace pas le montant de la mesure institutions du scénario RN (règle 3)."
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "rn",
+        "qui": "Fabien Bravi",
+        "fonction": "Sénateur RN (groupe UNT), premier signataire ; amendement cosigné par Edwige Diaz, présidente du groupe",
+        "media": "Sénat, séance du 2 décembre 2026, PLF 2027, mission Administration générale et territoriale de l'État, amendement II-1362 rect.",
+        "quoi": "Réduit de 29,5 M€ les crédits de transfert du programme 354 destinés à l'Agence nationale des titres sécurisés (ANTS) ; identique à l'amendement LR II-928 rect., adopté par le scrutin public n° 215 (215 pour, 130 contre).",
+        "verbatim": null,
+        "mesure": "agences",
+        "montant": 0.0295,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1362.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ; ne remplace pas le chiffrage de la mesure agences du contre-budget RN (règle 3)."
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "lr",
+        "qui": "Pauline Martin",
+        "fonction": "Sénatrice LR, première signataire ; amendement cosigné par Mathieu Darnaud (président du groupe LR) ; Bruno Retailleau non signataire",
+        "media": "Sénat, séance du 2 décembre 2026, PLF 2027, mission Administration générale et territoriale de l'État, amendement II-928 rect.",
+        "quoi": "Minore de 29,5 M€ les crédits de transfert du programme 354 destinés à l'ANTS, au motif de son excédent ; adopté par le scrutin public n° 215 (215 pour, 130 contre).",
+        "verbatim": "Nous minorons de 29,5 millions d'euros les crédits de transfert inscrits au programme 354 et destinés à l'Agence nationale des titres sécurisés (ANTS).",
+        "mesure": "agences",
+        "montant": 0.0295,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-928.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement du groupe sénatorial ; ne remplace pas le chiffrage de la mesure agences du candidat (règle 3)."
+      }
+    ],
+    "partis": {
+      "ren": {
+        "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+        "source": {
+          "t": "« Jusqu'à Noël pour décider » : Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier — LCP, 2 décembre 2026",
+          "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.69,
+        "date": "2026-12-02",
+        "detail": "TEC 10 de la Banque de France à 4,686 % le 2 décembre (4,669 % le 1er, 4,651 % le 30 novembre).",
+        "source": {
+          "t": "Banque de France — indices obligataires TEC du 2 décembre 2026",
+          "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-02"
+        }
+      },
+      "spread": {
+        "valeur": 135.6,
+        "date": "2026-12-02",
+        "detail": "OAT 10 ans 4,69 %, Bund 3,33 % : écart de 135,6 pb le 2 décembre (138,9 pb le 1er, 139,1 pb le 30 novembre).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-03",
+    "applique": "2026-12-03",
+    "ajouts": [
+      {
+        "date": "2026-12-02",
+        "parti": "ren",
+        "quoi": "Propose de supprimer la CSG sur les salaires inférieurs à 3 000 € (jusqu'à 270 € par mois) ; selon CNews, la mesure est chiffrée à 40 Md€ et financée, selon son programme, par un gel des dépenses de l'État (15 Md€), la fin du mille-feuille administratif (7 à 10 Md€), une réforme de l'assurance chômage (5 Md€) et un an de gel des prestations sociales (5 à 10 Md€). Montant non retenu : ni prononcé par le candidat dans l'article, ni trouvé sur son site de campagne.",
+        "source": "https://www.cnews.fr/france/2026-12-02/presidentielle-2027-mi-chemin-dans-sa-campagne-gabriel-attal-appelle-investir"
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "rn",
+        "quoi": "Réduit de 15 M€ la dotation de la présidence de la République (représentation, déplacements, communication) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1355.html"
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "rn",
+        "quoi": "Réduit de 29,5 M€ les crédits de transfert du programme 354 destinés à l'Agence nationale des titres sécurisés (ANTS) ; identique à l'amendement LR II-928 rect., adopté par le scrutin public n° 215 (215 pour, 130 contre).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1362.html"
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "lr",
+        "quoi": "Minore de 29,5 M€ les crédits de transfert du programme 354 destinés à l'ANTS, au motif de son excédent ; adopté par le scrutin public n° 215 (215 pour, 130 contre).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-928.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ren.statutCandidature",
+        "avant": "Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+        "apres": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+        "source": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.67,
+        "apres": 4.69,
+        "source": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-02"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 138.9,
+        "apres": 135.6,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}

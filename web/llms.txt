@@ -2,7 +2,7 @@
 
 > Simulateur budgétaire neutre et gratuit pour l'élection présidentielle française de 2027. On choisit un candidat et on voit ce que son programme changerait au budget de la France d'ici 2032 : déficit public, dette publique, qui paie et qui reçoit, effets sur l'emploi, le chômage, la richesse par habitant et les taux d'intérêt, et l'écart entre ce que le candidat annonce et ce que donnent des chiffrages indépendants.
 
-Données au 2026-12-02, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
+Données au 2026-12-03, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
 
 ## Ce que fait le site
 
@@ -18,7 +18,7 @@ Données au 2026-12-02, mises à jour chaque matin (veille des déclarations chi
 - Marine Le Pen (Rassemblement national) : Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient
 - Jean-Luc Mélenchon (La France insoumise) : Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre
 - Bruno Retailleau (Les Républicains) : Investi par les militants LR (19 avril 2026) ; propose par lettre à Attal, Philippe et Lisnard une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), Philippe y reste opposé
-- Gabriel Attal (Renaissance) : Candidat déclaré (22 mai 2026) ; appelle à « une grande primaire des démocrates » ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)
+- Gabriel Attal (Renaissance) : Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)
 - Édouard Philippe (Horizons) : Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord
 - Raphaël Glucksmann (Parti socialiste / Place publique) : Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026)
 - Marine Tondelier (Les Écologistes) : Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature
@@ -37,7 +37,7 @@ Données au 2026-12-02, mises à jour chaque matin (veille des déclarations chi
 - David Lisnard : 200 Md€ d'économies d'ici 2032
 - Éric Zemmour : 280 Md€ d'économies par an en 2032
 
-## Résultats au 2026-12-02
+## Résultats au 2026-12-03
 
 Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs centrales), comme les affiche le simulateur :
 
@@ -45,15 +45,15 @@ Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs ce
 |---|---|---|---|---|
 | Si rien ne change | 7,4 | 139,8 | — | — |
 | Marine Le Pen (RN) | 7,3 | 139,4 | 6,0 | https://quipaie2027.fr/candidat-marine-le-pen.html |
-| Jean-Luc Mélenchon (LFI) | 9,9 | 148,2 | 8,2 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
-| Bruno Retailleau (LR) | 6,6 | 137,6 | 5,6 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
-| Gabriel Attal (REN) | 6,7 | 136,8 | 6,4 | https://quipaie2027.fr/candidat-gabriel-attal.html |
-| Édouard Philippe (HOR) | 7,3 | 140,9 | 6,5 | https://quipaie2027.fr/candidat-edouard-philippe.html |
-| Raphaël Glucksmann (PS) | 7,5 | 139,5 | 7,2 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
-| Marine Tondelier (ÉCO) | 7,7 | 140,2 | 7,5 | https://quipaie2027.fr/candidat-marine-tondelier.html |
+| Jean-Luc Mélenchon (LFI) | 9,9 | 148,3 | 8,2 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
+| Bruno Retailleau (LR) | 6,6 | 137,7 | 5,6 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
+| Gabriel Attal (REN) | 6,7 | 136,9 | 6,4 | https://quipaie2027.fr/candidat-gabriel-attal.html |
+| Édouard Philippe (HOR) | 7,3 | 141,0 | 6,5 | https://quipaie2027.fr/candidat-edouard-philippe.html |
+| Raphaël Glucksmann (PS) | 7,5 | 139,6 | 7,2 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
+| Marine Tondelier (ÉCO) | 7,7 | 140,2 | 7,6 | https://quipaie2027.fr/candidat-marine-tondelier.html |
 | Budget apolitique (IA, hors course) | 7,1 | 138,1 | 7,1 | https://quipaie2027.fr/budget-apolitique.html |
 | David Lisnard (NE) | 6,6 | 137,4 | 6,6 | https://quipaie2027.fr/candidat-david-lisnard.html |
-| Éric Zemmour (REC) | 6,4 | 136,6 | 5,2 | https://quipaie2027.fr/candidat-eric-zemmour.html |
+| Éric Zemmour (REC) | 6,4 | 136,7 | 5,2 | https://quipaie2027.fr/candidat-eric-zemmour.html |
 
 ## Limites
 
