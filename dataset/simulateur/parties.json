@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -10,7 +10,7 @@
       "candidat": "Marine Le Pen",
       "avatar": "f",
       "couleur": "#1C3F63",
-      "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient",
+      "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "140 Md€ d'économies",
@@ -85,6 +85,10 @@
         {
           "t": "Public Sénat, « Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen », 17 novembre 2026 (coût brut évalué par le RN à 18,6 Md€ en 2032)",
           "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+        },
+        {
+          "t": "Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'« il n'y a aucune chance » qu'elle ne soit pas candidate — franceinfo, 2 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
         }
       ]
     },
@@ -432,7 +436,7 @@
       "candidat": "Édouard Philippe",
       "avatar": "h",
       "couleur": "#4FB0C6",
-      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
+      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -503,6 +507,10 @@
         {
           "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
           "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        },
+        {
+          "t": "Édouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027 — franceinfo avec ICI RCFM, 3 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
         }
       ]
     },
@@ -648,7 +656,7 @@
       "horsCourse": true,
       "annonce": {
         "titre": "Un budget calculé, pas promis",
-        "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 7,1 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+        "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 7,0 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
         "revendique": null,
         "detaille": null,
         "cote": null
@@ -737,7 +745,7 @@
         "irbaisse": "Départage : son effet sur l'activité est comparable à celui de « Baisse de la CSG ou des cotisations sur les revenus d'activité » (les fourchettes publiées se recouvrent), qui profite davantage aux classes moyennes, aux bas salaires, aux retraités et aux agents publics ; c'est celle-ci qui est retenue.",
         "tvaener": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,33 point de PIB, production +0,23 % en 2032 et +0,23 % à long terme.",
         "prod": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,16 point de PIB, production +0,06 % en 2032 et +0,03 % à long terme.",
-        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,68 point de PIB, production +0,61 % en 2032 et +0,31 % à long terme.",
+        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,67 point de PIB, production +0,61 % en 2032 et +0,31 % à long terme.",
         "retr62": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −0,72 %).",
         "retr60": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −1,33 %).",
         "indexation": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,12 point de PIB, production +0,10 % en 2032 et +0,07 % à long terme.",
@@ -777,9 +785,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-03",
-        "deficit2032": 7.1,
-        "dette2032": 138.1,
+        "date": "2026-12-04",
+        "deficit2032": 6.99,
+        "dette2032": 137.7,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,

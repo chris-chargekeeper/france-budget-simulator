@@ -1,0 +1,186 @@
+{
+  "patch": {
+    "_comment": "Veille du 4 décembre 2026 : Sénat (3 déc., PLF 2027, mission Santé) : AME transformée en aide médicale d'urgence, amendements Retailleau (LR) et RN identiques adoptés (−400 M€) ; RN sur l'Action européenne (rejeté) ; Bardella en Guadeloupe (eau, 1 à 2 Md€) ; Attal sur la primaire (2 déc.) ; statuts Le Pen et Philippe ; OAT et spread du 3 déc. ; pas de nouveau sondage plus récent.",
+    "releve": "2026-12-04",
+    "annonces": [
+      {
+        "date": "2026-12-03",
+        "parti": "lr",
+        "qui": "Bruno Retailleau",
+        "fonction": "Candidat LR, président de LR, sénateur ; premier signataire, amendement cosigné par Mathieu Darnaud (président du groupe LR au Sénat)",
+        "media": "Sénat, séance du 3 décembre 2026, PLF 2027, mission Santé, amendement II-1890 rect. ter",
+        "quoi": "Diminue de 400 M€ les crédits de l'aide médicale d'État (programme 183) pour la transformer en aide médicale d'urgence ; identique aux amendements II-10 rect. (commission des finances), II-852 rect. (RN), II-225 et II-1553 ; adopté (scrutin public n° 220 : 196 pour, 130 contre).",
+        "verbatim": "Cet amendement a pour objet de diminuer de 400 millions d'euros les autorisations d'engagement et les crédits de paiement de l'action 02 « Aide médicale de l'État »",
+        "mesure": "ame",
+        "montant": 0.4,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1890.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire, déposé par le candidat lui-même ; la mesure AME ne figure pas au scénario LR et l'amendement ne remplace pas le chiffrage d'un plan d'ensemble (règle 3)."
+      },
+      {
+        "date": "2026-12-03",
+        "parti": "rn",
+        "qui": "Joshua Hochart",
+        "fonction": "Sénateur du Nord, groupe RN (UNT), premier signataire ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 3 décembre 2026, PLF 2027, mission Santé, amendement II-852 rect.",
+        "quoi": "Remplace l'AME par une aide médicale d'urgence ; tableau de crédits à −400 M€ (identique à l'amendement LR II-1890), alors que l'exposé, se référant au contre-budget du RN, annonce une économie de 1,1 Md€ ; adopté (scrutin n° 220). Rattaché au RN avec prudence : le signataire n'engage pas la campagne.",
+        "verbatim": "une économie de 1,1 milliard d'euros",
+        "mesure": "ame",
+        "montant": 0.4,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-852.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "L'exposé cite 1,1 Md€ d'économie, le scénario RN affiche 1,3 Md€ pour l'AME ; amendement parlementaire, qui ne remplace pas le chiffrage du contre-budget (règle 3)."
+      },
+      {
+        "date": "2026-12-03",
+        "parti": "rn",
+        "qui": "Aymeric Durox",
+        "fonction": "Sénateur, groupe RN (UNT), présente l'amendement de Joshua Giletti et plusieurs sénateurs RN ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 3 décembre 2026, PLF 2027, mission Action extérieure de l'État, amendement II-1279",
+        "quoi": "Réduit de 54,8 M€ (environ un tiers) les crédits d'intervention « Action européenne » du programme 105, dont les crédits de la Facilité européenne pour la paix ; rejeté. Ne relève pas de la contribution au budget de l'UE : pas de mesure du catalogue.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1279.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de sénateurs sans fonction dans la campagne ; aucun chiffrage du RN sur ces crédits."
+      },
+      {
+        "date": "2026-12-03",
+        "parti": "rn",
+        "qui": "Jordan Bardella",
+        "fonction": "Président du Rassemblement national",
+        "media": "ETV (Guadeloupe), reportage aux Abymes",
+        "quoi": "En visite aux Abymes, propose selon ETV d'investir « entre 1 et 2 milliards d'euros » pour rénover les réseaux d'eau et d'assainissement de la Guadeloupe, travaux dès la première année ; réaffirme la suppression de l'octroi de mer, sans chiffre. Fourchette rapportée par la chaîne, non citée entre guillemets : montant non retenu.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.etv.gp/tv/guadeloupe-jordan-bardella-promet-jusqua-2-milliards-pour-lacces-a-leau-en-guadeloupe/",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le plan outre-mer du RN (27 novembre) était chiffré à près de 3 Md€ sur le quinquennat ; on ne sait pas si l'eau y est comprise."
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "ren",
+        "qui": "Gabriel Attal",
+        "fonction": "Candidat, président de Renaissance",
+        "media": "HEC Débats, en partenariat avec Public Sénat",
+        "quoi": "Estime que la primaire de la droite et du centre n'aura pas lieu sans Édouard Philippe et rejette la proposition de David Lisnard d'y faire entrer Éric Zemmour (« C'est lunaire »). Pas de chiffre.",
+        "verbatim": "Si Edouard Philippe ne veut pas de la primaire, la primaire n'aura pas lieu",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://publicsenat.fr/actualites/politique/presidentielle-2027-si-edouard-philippe-ne-veut-pas-de-la-primaire-la-primaire-naura-pas-lieu-estime-gabriel-attal",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Déclaration sur la candidature, sans programme chiffré publié à comparer."
+      }
+    ],
+    "partis": {
+      "rn": {
+        "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "source": {
+          "t": "Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'« il n'y a aucune chance » qu'elle ne soit pas candidate — franceinfo, 2 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
+        }
+      },
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
+        "source": {
+          "t": "Édouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027 — franceinfo avec ICI RCFM, 3 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.57,
+        "date": "2026-12-03",
+        "detail": "TEC 10 de la Banque de France à 4,573 % le 3 décembre (4,686 % le 2).",
+        "source": {
+          "t": "Banque de France — indices obligataires TEC du 3 décembre 2026",
+          "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-03"
+        }
+      },
+      "spread": {
+        "valeur": 129.3,
+        "date": "2026-12-03",
+        "detail": "OAT 10 ans 4,57 %, Bund 3,28 % : écart de 129,3 pb le 3 décembre (135,6 pb le 2).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-04",
+    "applique": "2026-12-04",
+    "ajouts": [
+      {
+        "date": "2026-12-03",
+        "parti": "lr",
+        "quoi": "Diminue de 400 M€ les crédits de l'aide médicale d'État (programme 183) pour la transformer en aide médicale d'urgence ; identique aux amendements II-10 rect. (commission des finances), II-852 rect. (RN), II-225 et II-1553 ; adopté (scrutin public n° 220 : 196 pour, 130 contre).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1890.html"
+      },
+      {
+        "date": "2026-12-03",
+        "parti": "rn",
+        "quoi": "Remplace l'AME par une aide médicale d'urgence ; tableau de crédits à −400 M€ (identique à l'amendement LR II-1890), alors que l'exposé, se référant au contre-budget du RN, annonce une économie de 1,1 Md€ ; adopté (scrutin n° 220). Rattaché au RN avec prudence : le signataire n'engage pas la campagne.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-852.html"
+      },
+      {
+        "date": "2026-12-03",
+        "parti": "rn",
+        "quoi": "Réduit de 54,8 M€ (environ un tiers) les crédits d'intervention « Action européenne » du programme 105, dont les crédits de la Facilité européenne pour la paix ; rejeté. Ne relève pas de la contribution au budget de l'UE : pas de mesure du catalogue.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1279.html"
+      },
+      {
+        "date": "2026-12-03",
+        "parti": "rn",
+        "quoi": "En visite aux Abymes, propose selon ETV d'investir « entre 1 et 2 milliards d'euros » pour rénover les réseaux d'eau et d'assainissement de la Guadeloupe, travaux dès la première année ; réaffirme la suppression de l'octroi de mer, sans chiffre. Fourchette rapportée par la chaîne, non citée entre guillemets : montant non retenu.",
+        "source": "https://www.etv.gp/tv/guadeloupe-jordan-bardella-promet-jusqua-2-milliards-pour-lacces-a-leau-en-guadeloupe/"
+      },
+      {
+        "date": "2026-12-02",
+        "parti": "ren",
+        "quoi": "Estime que la primaire de la droite et du centre n'aura pas lieu sans Édouard Philippe et rejette la proposition de David Lisnard d'y faire entrer Éric Zemmour (« C'est lunaire »). Pas de chiffre.",
+        "source": "https://publicsenat.fr/actualites/politique/presidentielle-2027-si-edouard-philippe-ne-veut-pas-de-la-primaire-la-primaire-naura-pas-lieu-estime-gabriel-attal"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.rn.statutCandidature",
+        "avant": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient",
+        "apres": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "source": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
+      },
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
+        "source": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.69,
+        "apres": 4.57,
+        "source": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-03"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 135.6,
+        "apres": 129.3,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}

@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-03",
+ "citation": "quipaie2027.fr, données au 2026-12-04",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 1.8,
   "derive": 0.7,
-  "tauxMarche": 4.69,
+  "tauxMarche": 4.57,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
-  "deficit2032": 7.4,
-  "dette2032": 139.8,
+  "deficit2032": 7.3,
+  "dette2032": 139.4,
   "trajectoire": [
    {
     "annee": 2025,
@@ -45,27 +45,27 @@
    {
     "annee": 2028,
     "deficitPct": 6.5,
-    "dettePct": 125.8
+    "dettePct": 125.7
    },
    {
     "annee": 2029,
     "deficitPct": 6.7,
-    "dettePct": 129.1
+    "dettePct": 128.9
    },
    {
     "annee": 2030,
-    "deficitPct": 7,
-    "dettePct": 132.5
+    "deficitPct": 6.9,
+    "dettePct": 132.3
    },
    {
     "annee": 2031,
-    "deficitPct": 7.2,
-    "dettePct": 136.1
+    "deficitPct": 7.1,
+    "dettePct": 135.8
    },
    {
     "annee": 2032,
-    "deficitPct": 7.4,
-    "dettePct": 139.8
+    "deficitPct": 7.3,
+    "dettePct": 139.4
    }
   ]
  },
@@ -76,7 +76,7 @@
    "parti": "Rassemblement national",
    "sigle": "RN",
    "horsCourse": false,
-   "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient",
+   "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "140 Md€ d'économies",
@@ -84,10 +84,10 @@
     "revendique": 140,
     "detaille": 82.4
    },
-   "deficit2032": 7.3,
-   "dette2032": 139.4,
-   "deficit2032Promesses": 6,
-   "dette2032Promesses": 134.2,
+   "deficit2032": 7.2,
+   "dette2032": 139,
+   "deficit2032Promesses": 5.9,
+   "dette2032Promesses": 133.9,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -104,32 +104,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.5,
-     "dettePct": 123
+     "dettePct": 122.9
     },
     {
      "annee": 2028,
      "deficitPct": 6.5,
-     "dettePct": 126.1
+     "dettePct": 126
     },
     {
      "annee": 2029,
      "deficitPct": 6.6,
-     "dettePct": 129.3
+     "dettePct": 129.2
     },
     {
      "annee": 2030,
      "deficitPct": 6.8,
-     "dettePct": 132.5
+     "dettePct": 132.3
     },
     {
      "annee": 2031,
-     "deficitPct": 7.1,
-     "dettePct": 135.8
+     "deficitPct": 7,
+     "dettePct": 135.5
     },
     {
      "annee": 2032,
-     "deficitPct": 7.3,
-     "dettePct": 139.4
+     "deficitPct": 7.2,
+     "dettePct": 139
     }
    ],
    "effets2032": {
@@ -344,6 +344,10 @@
     {
      "t": "Public Sénat, « Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen », 17 novembre 2026 (coût brut évalué par le RN à 18,6 Md€ en 2032)",
      "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+    },
+    {
+     "t": "Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'« il n'y a aucune chance » qu'elle ne soit pas candidate — franceinfo, 2 décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-marine-le-pen.html",
@@ -844,10 +848,10 @@
     "revendique": 106.4,
     "detaille": 106.4
    },
-   "deficit2032": 9.9,
-   "dette2032": 148.3,
-   "deficit2032Promesses": 8.2,
-   "dette2032Promesses": 141.9,
+   "deficit2032": 9.8,
+   "dette2032": 147.9,
+   "deficit2032Promesses": 8.1,
+   "dette2032Promesses": 141.6,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -864,32 +868,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.7,
-     "dettePct": 121.7
+     "dettePct": 121.6
     },
     {
      "annee": 2028,
-     "deficitPct": 7.4,
+     "deficitPct": 7.3,
      "dettePct": 125.2
     },
     {
      "annee": 2029,
-     "deficitPct": 8.2,
-     "dettePct": 130.3
+     "deficitPct": 8.1,
+     "dettePct": 130.1
     },
     {
      "annee": 2030,
      "deficitPct": 8.8,
-     "dettePct": 136
+     "dettePct": 135.8
     },
     {
      "annee": 2031,
-     "deficitPct": 9.4,
-     "dettePct": 142
+     "deficitPct": 9.3,
+     "dettePct": 141.7
     },
     {
      "annee": 2032,
-     "deficitPct": 9.9,
-     "dettePct": 148.3
+     "deficitPct": 9.8,
+     "dettePct": 147.9
     }
    ],
    "effets2032": {
@@ -918,7 +922,7 @@
      "centre": 0.25,
      "fourchette": [
       0.07,
-      0.91
+      0.9
      ]
     }
    },
@@ -1926,10 +1930,10 @@
     "revendique": 197,
     "detaille": 133.5
    },
-   "deficit2032": 6.6,
-   "dette2032": 137.7,
-   "deficit2032Promesses": 5.6,
-   "dette2032Promesses": 134.1,
+   "deficit2032": 6.5,
+   "dette2032": 137.3,
+   "deficit2032Promesses": 5.5,
+   "dette2032Promesses": 133.8,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -1946,32 +1950,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.4,
-     "dettePct": 123.1
+     "dettePct": 123
     },
     {
      "annee": 2028,
      "deficitPct": 6.3,
-     "dettePct": 126.1
+     "dettePct": 126
     },
     {
      "annee": 2029,
-     "deficitPct": 6.4,
-     "dettePct": 129
+     "deficitPct": 6.3,
+     "dettePct": 128.9
     },
     {
      "annee": 2030,
      "deficitPct": 6.4,
-     "dettePct": 131.9
+     "dettePct": 131.7
     },
     {
      "annee": 2031,
-     "deficitPct": 6.5,
-     "dettePct": 134.8
+     "deficitPct": 6.4,
+     "dettePct": 134.5
     },
     {
      "annee": 2032,
-     "deficitPct": 6.6,
-     "dettePct": 137.7
+     "deficitPct": 6.5,
+     "dettePct": 137.3
     }
    ],
    "effets2032": {
@@ -2586,10 +2590,10 @@
     "revendique": 150,
     "detaille": 27
    },
-   "deficit2032": 6.7,
-   "dette2032": 136.9,
-   "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 135.6,
+   "deficit2032": 6.6,
+   "dette2032": 136.5,
+   "deficit2032Promesses": 6.3,
+   "dette2032Promesses": 135.2,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2611,27 +2615,27 @@
     {
      "annee": 2028,
      "deficitPct": 6.1,
-     "dettePct": 125.7
+     "dettePct": 125.6
     },
     {
      "annee": 2029,
      "deficitPct": 6.2,
-     "dettePct": 128.4
+     "dettePct": 128.2
     },
     {
      "annee": 2030,
      "deficitPct": 6.3,
-     "dettePct": 131.1
+     "dettePct": 130.9
     },
     {
      "annee": 2031,
-     "deficitPct": 6.5,
-     "dettePct": 133.9
+     "deficitPct": 6.4,
+     "dettePct": 133.6
     },
     {
      "annee": 2032,
-     "deficitPct": 6.7,
-     "dettePct": 136.9
+     "deficitPct": 6.6,
+     "dettePct": 136.5
     }
    ],
    "effets2032": {
@@ -3212,7 +3216,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -3220,10 +3224,10 @@
     "revendique": 150,
     "detaille": null
    },
-   "deficit2032": 7.3,
-   "dette2032": 141,
-   "deficit2032Promesses": 6.5,
-   "dette2032Promesses": 138.1,
+   "deficit2032": 7.2,
+   "dette2032": 140.6,
+   "deficit2032Promesses": 6.4,
+   "dette2032Promesses": 137.7,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -3239,33 +3243,33 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 7.1,
+     "deficitPct": 7,
      "dettePct": 123.4
     },
     {
      "annee": 2028,
      "deficitPct": 6.9,
-     "dettePct": 127.4
+     "dettePct": 127.3
     },
     {
      "annee": 2029,
      "deficitPct": 6.9,
-     "dettePct": 131
+     "dettePct": 130.9
     },
     {
      "annee": 2030,
-     "deficitPct": 7,
-     "dettePct": 134.2
+     "deficitPct": 6.9,
+     "dettePct": 134
     },
     {
      "annee": 2031,
-     "deficitPct": 7.1,
-     "dettePct": 137.5
+     "deficitPct": 7,
+     "dettePct": 137.2
     },
     {
      "annee": 2032,
-     "deficitPct": 7.3,
-     "dettePct": 141
+     "deficitPct": 7.2,
+     "dettePct": 140.6
     }
    ],
    "effets2032": {
@@ -3526,6 +3530,10 @@
     {
      "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
      "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+    },
+    {
+     "t": "Édouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027 — franceinfo avec ICI RCFM, 3 décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
@@ -3913,10 +3921,10 @@
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.5,
-   "dette2032": 139.6,
-   "deficit2032Promesses": 7.2,
-   "dette2032Promesses": 138,
+   "deficit2032": 7.4,
+   "dette2032": 139.2,
+   "deficit2032Promesses": 7.1,
+   "dette2032Promesses": 137.6,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -3932,33 +3940,33 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.3,
+     "deficitPct": 6.2,
      "dettePct": 122.7
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
+     "deficitPct": 6.3,
      "dettePct": 125.4
     },
     {
      "annee": 2029,
-     "deficitPct": 6.7,
-     "dettePct": 128.5
+     "deficitPct": 6.6,
+     "dettePct": 128.4
     },
     {
      "annee": 2030,
-     "deficitPct": 7,
-     "dettePct": 132
+     "deficitPct": 6.9,
+     "dettePct": 131.8
     },
     {
      "annee": 2031,
      "deficitPct": 7.2,
-     "dettePct": 135.7
+     "dettePct": 135.4
     },
     {
      "annee": 2032,
-     "deficitPct": 7.5,
-     "dettePct": 139.6
+     "deficitPct": 7.4,
+     "dettePct": 139.2
     }
    ],
    "effets2032": {
@@ -4598,10 +4606,10 @@
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.7,
-   "dette2032": 140.2,
-   "deficit2032Promesses": 7.6,
-   "dette2032Promesses": 139.7,
+   "deficit2032": 7.6,
+   "dette2032": 139.9,
+   "deficit2032Promesses": 7.5,
+   "dette2032Promesses": 139.4,
    "effetNet2032": -10.5,
    "effetNet2032Promesses": -6.6,
    "trajectoire": [
@@ -4617,33 +4625,33 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.3,
+     "deficitPct": 6.2,
      "dettePct": 122.6
     },
     {
      "annee": 2028,
      "deficitPct": 6.4,
-     "dettePct": 125.3
+     "dettePct": 125.2
     },
     {
      "annee": 2029,
-     "deficitPct": 6.8,
-     "dettePct": 128.5
+     "deficitPct": 6.7,
+     "dettePct": 128.4
     },
     {
      "annee": 2030,
      "deficitPct": 7.1,
-     "dettePct": 132.3
+     "dettePct": 132.1
     },
     {
      "annee": 2031,
-     "deficitPct": 7.4,
-     "dettePct": 136.2
+     "deficitPct": 7.3,
+     "dettePct": 135.9
     },
     {
      "annee": 2032,
-     "deficitPct": 7.7,
-     "dettePct": 140.2
+     "deficitPct": 7.6,
+     "dettePct": 139.9
     }
    ],
    "effets2032": {
@@ -5271,14 +5279,14 @@
    "statutChiffrage": "ia",
    "annonce": {
     "titre": "Un budget calculé, pas promis",
-    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 7,1 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 7,0 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.1,
-   "dette2032": 138.1,
-   "deficit2032Promesses": 7.1,
-   "dette2032Promesses": 138.1,
+   "deficit2032": 7,
+   "dette2032": 137.7,
+   "deficit2032Promesses": 7,
+   "dette2032Promesses": 137.7,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -5295,32 +5303,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.2,
-     "dettePct": 122.8
+     "dettePct": 122.7
     },
     {
      "annee": 2028,
-     "deficitPct": 6.2,
-     "dettePct": 125.4
+     "deficitPct": 6.1,
+     "dettePct": 125.3
     },
     {
      "annee": 2029,
      "deficitPct": 6.4,
-     "dettePct": 128.2
+     "dettePct": 128.1
     },
     {
      "annee": 2030,
-     "deficitPct": 6.7,
-     "dettePct": 131.4
+     "deficitPct": 6.6,
+     "dettePct": 131.2
     },
     {
      "annee": 2031,
-     "deficitPct": 6.9,
-     "dettePct": 134.7
+     "deficitPct": 6.8,
+     "dettePct": 134.4
     },
     {
      "annee": 2032,
-     "deficitPct": 7.1,
-     "dettePct": 138.1
+     "deficitPct": 7,
+     "dettePct": 137.7
     }
    ],
    "effets2032": {
@@ -5604,10 +5612,10 @@
     "revendique": 200,
     "detaille": 2.5
    },
-   "deficit2032": 6.6,
-   "dette2032": 137.4,
-   "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 137.3,
+   "deficit2032": 6.5,
+   "dette2032": 137,
+   "deficit2032Promesses": 6.5,
+   "dette2032Promesses": 136.9,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5623,33 +5631,33 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.5,
+     "deficitPct": 6.4,
      "dettePct": 123.2
     },
     {
      "annee": 2028,
      "deficitPct": 6.3,
-     "dettePct": 126.4
+     "dettePct": 126.3
     },
     {
      "annee": 2029,
      "deficitPct": 6.3,
-     "dettePct": 129.2
+     "dettePct": 129.1
     },
     {
      "annee": 2030,
-     "deficitPct": 6.4,
-     "dettePct": 131.9
+     "deficitPct": 6.3,
+     "dettePct": 131.6
     },
     {
      "annee": 2031,
-     "deficitPct": 6.5,
-     "dettePct": 134.6
+     "deficitPct": 6.4,
+     "dettePct": 134.3
     },
     {
      "annee": 2032,
-     "deficitPct": 6.6,
-     "dettePct": 137.4
+     "deficitPct": 6.5,
+     "dettePct": 137
     }
    ],
    "effets2032": {
@@ -6238,10 +6246,10 @@
     "revendique": 280,
     "detaille": 90
    },
-   "deficit2032": 6.4,
-   "dette2032": 136.7,
-   "deficit2032Promesses": 5.2,
-   "dette2032Promesses": 132,
+   "deficit2032": 6.3,
+   "dette2032": 136.3,
+   "deficit2032Promesses": 5.1,
+   "dette2032Promesses": 131.6,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6262,28 +6270,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.2,
+     "deficitPct": 6.1,
      "dettePct": 125.7
     },
     {
      "annee": 2029,
-     "deficitPct": 6.2,
-     "dettePct": 128.6
+     "deficitPct": 6.1,
+     "dettePct": 128.4
     },
     {
      "annee": 2030,
-     "deficitPct": 6.3,
-     "dettePct": 131.2
+     "deficitPct": 6.2,
+     "dettePct": 131
     },
     {
      "annee": 2031,
      "deficitPct": 6.3,
-     "dettePct": 133.9
+     "dettePct": 133.6
     },
     {
      "annee": 2032,
-     "deficitPct": 6.4,
-     "dettePct": 136.7
+     "deficitPct": 6.3,
+     "dettePct": 136.3
     }
    ],
    "effets2032": {
