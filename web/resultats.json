@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-06",
+ "citation": "quipaie2027.fr, données au 2026-12-07",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -512,13 +512,13 @@
        "question": "Place de la France dans l'OTAN",
        "reponse": "Quitter le commandement intégré",
        "points": 1,
-       "texte": "Marine Le Pen propose de retirer la France du commandement militaire intégré de l'OTAN tout en restant membre de l'Alliance.",
+       "texte": "Marine Le Pen veut sortir la France du commandement militaire intégré de l'OTAN, mais pas de l'Alliance, et dit qu'elle appliquerait l'article 5 en cas d'attaque contre un allié.",
        "source": {
-        "t": "Le Pen says France should quit NATO command structure — Reuters (repris par The Star), 23 mai 2026",
-        "u": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
-        "d": "2026-05-23"
+        "t": "« Pas de discussion là-dessus » : sur LCI, Marine Le Pen assure qu'elle ne sortira pas de l'Otan en cas de victoire en 2027 — TF1info, 6 décembre 2026",
+        "u": "https://www.tf1info.fr/politique/elections/presidentielle/pas-de-discussion-la-dessus-sur-lci-marine-le-pen-assure-qu-elle-ne-sortira-pas-de-l-otan-en-cas-de-victoire-en-2027-2480189.html",
+        "d": "2026-12-05"
        },
-       "auparavant": "En mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
+       "auparavant": "Même position que le 23 mai 2026 (Reuters : « We should remain in NATO ») ; en mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
       },
       {
        "question": "Acheter européen plutôt qu'américain pour l'armement",
@@ -3216,7 +3216,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais accepte le débat des candidats de la droite et du centre proposé par 187 parlementaires dans La Tribune Dimanche, envisagé le 12 janvier 2027 : « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là » (6 décembre 2026) ; écarte tout retrait : « Je prendrai, comme tous les autres, mes responsabilités le moment venu »",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -3534,6 +3534,10 @@
     {
      "t": "Édouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027 — franceinfo avec ICI RCFM, 3 décembre 2026",
      "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
+    },
+    {
+     "t": "« Débattons, on a du commun », répond Édouard Philippe à la proposition d'un débat des candidats de la droite et du centre — franceinfo, 6 décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
@@ -5604,7 +5608,7 @@
    "parti": "Nouvelle Énergie",
    "sigle": "NE",
    "horsCourse": false,
-   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
+   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "200 Md€ d'économies d'ici 2032",
@@ -5875,6 +5879,10 @@
     {
      "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
      "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+    },
+    {
+     "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
+     "u": "https://www.commission-des-sondages.fr/notices/open/2443"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-david-lisnard.html",
@@ -6818,7 +6826,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-02",
+  "date": "2026-12-07",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {

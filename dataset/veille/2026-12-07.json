@@ -1,0 +1,492 @@
+{
+  "patch": {
+    "_comment": "Relève du 7 décembre 2026 (lundi) : week-end des 5-6 décembre. Sondage Toluna Harris Interactive vague 11 (2-3 déc., notice du 6 déc.) ; meeting de Raphaël Glucksmann (6 déc., sans total) ; Grand Jury de J.-P. Tanguy (6 déc.) ; Sénat, PLF 2027, Outre-mer (5 déc. soir), Solidarité (5 déc., compléments), Direction de l'action du Gouvernement et Écologie (6 déc.). Marine Le Pen sur l'OTAN (LCI, 5 déc.). Pas de nouvelle cotation OAT (week-end) ; prévisions OCDE du 4 déc. non retenues (nature différente des hypothèses en base).",
+    "releve": "2026-12-07",
+    "annonces": [
+      {
+        "date": "2026-12-06",
+        "parti": "ps",
+        "qui": "Raphaël Glucksmann",
+        "fonction": "Candidat PS – Place publique",
+        "media": "Premier grand meeting, La Villette, Paris (compte rendu TF1info)",
+        "quoi": "Promet une hausse du salaire net de 85 à 150 € par mois au 1er septembre 2027 pour les salariés sous 4 000 €, par une baisse de la CSG financée par une contribution sur les très grands héritages ; aucun coût total annoncé, programme complet annoncé pour janvier.",
+        "verbatim": "Dès le 1ᵉʳ septembre 2027, les travailleurs qui touchent moins de 4.000 euros verront leur salaire net augmenter sur leurs fiches de paie de 85 à 150 euros par mois, grâce à la baisse de la CSG, financée par la contribution des méga héritages",
+        "mesure": null,
+        "montant": null,
+        "type": "recette",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-2480242.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de chiffrage présidentiel publié ; la fourchette est un gain par salarié, pas un coût budgétaire, et aucun total n'est donné par le candidat."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député RN, auteur du contre-budget",
+        "media": "Grand Jury RTL – Public Sénat – Ouest-France – M6",
+        "quoi": "Dit avoir obtenu du Gouvernement, dans le PLF 2027, le maintien de l'aide à l'agrivoltaïsme (dont l'arrêt aurait coûté « 700 à 800 millions » aux agriculteurs) et l'indexation des retraites et du barème de l'impôt sur le revenu ; la décision de censure revient à Marine Le Pen.",
+        "verbatim": "il voulait rompre du jour au lendemain l'aide à l'agro-photovoltaïsme, ce qui représentait 700 à 800 millions d'euros de pertes pour les agriculteurs du jour au lendemain",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.rtl.fr/actu/politique/nous-n-avons-eu-aucune-reponse-jean-philippe-tanguy-deplore-sur-rtl-l-absence-de-plan-du-gouvernement-pour-sortir-de-la-recession-7900704285",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Porte sur le PLF 2027 du Gouvernement, pas sur le programme présidentiel ; le montant est une perte pour les agriculteurs, pas un chiffrage budgétaire du RN."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Bravi premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Outre-mer, amendement II-1827",
+        "quoi": "Ajoute 600 M€ au programme 123 « Conditions de vie outre-mer » (logement, eau, investissement, continuité territoriale), gagés pour la forme sur le programme 138 ; rejeté.",
+        "verbatim": "Le groupe Union nationale pour les territoires propose une augmentation de 600 millions d'euros des crédits budgétaires consacrés aux outre-mer",
+        "mesure": null,
+        "montant": 0.6,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1827.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement (solde nul, gage formel dont le groupe demande la levée) ; non signé par la candidate."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Bravi premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT) ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Outre-mer, amendement II-1831",
+        "quoi": "Crée un « Fonds national de lutte contre l'insécurité outre-mer » doté de 50 M€ ; rejeté.",
+        "verbatim": "Fonds national de lutte contre l'insécurité outre-mer",
+        "mesure": null,
+        "montant": 0.05,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1831.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Bravi premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT) ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Outre-mer, amendement II-1830",
+        "quoi": "Ajoute 40 M€ à la lutte contre l'orpaillage illégal en Guyane ; rejeté.",
+        "verbatim": "renforcer les crédits de la lutte contre l'orpaillage illégal en Guyane",
+        "mesure": null,
+        "montant": 0.04,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1830.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "lr",
+        "qui": "M. Robin",
+        "fonction": "Sénateur LR, premier signataire avec Mme Quentin, MM. de Montgolfier, Sautarel et d'autres ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 6 décembre 2026, PLF 2027, mission Direction de l'action du Gouvernement, amendement II-1530",
+        "quoi": "Réduit de 10 M€ le programme 129 en supprimant les crédits de fonctionnement du Haut-Commissariat à la stratégie et au plan ; adopté (avis favorable de la commission, défavorable du Gouvernement).",
+        "verbatim": "supprimer les crédits consacrés au fonctionnement du Haut-Commissariat à la stratégie et au plan, dans un objectif de rationalisation des structures administratives de l'État",
+        "mesure": null,
+        "montant": 0.01,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1530.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire non signé par le candidat ; le tableau retire 10 M€ mais l'exposé parle d'un montant de 2 694 562 €."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "hor",
+        "qui": "M. Vincent Louault",
+        "fonction": "Sénateur du groupe Les Indépendants – République et Territoires, premier signataire ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 6 décembre 2026, PLF 2027, mission Direction de l'action du Gouvernement, amendement II-514",
+        "quoi": "Réduit de 10 M€ les moyens du Haut-Commissariat à la stratégie et au Plan (programme 129) ; adopté. Le groupe Les Indépendants n'est pas le seul parti d'Édouard Philippe : rattachement prudent.",
+        "verbatim": "Le présent amendement réduit de 10 millions d'euros les crédits du programme 129 « Coordination du travail Gouvernemental »",
+        "mesure": null,
+        "montant": 0.01,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-514.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement d'un groupe sénatorial qui n'engage pas formellement Horizons ; pas de programme chiffré publié par Édouard Philippe."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "hor",
+        "qui": "M. Vincent Louault",
+        "fonction": "Sénateur du groupe Les Indépendants – République et Territoires, premier signataire ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 6 décembre 2026, PLF 2027, mission Direction de l'action du Gouvernement, amendement II-513",
+        "quoi": "Réduit de 10 M€ les crédits du Défenseur des droits (programme 308) ; rejeté. Rattachement prudent à Horizons.",
+        "verbatim": "Le présent amendement réduit de 10 millions d'euros les crédits du programme 308 « Protection des droits et libertés », afin de diminuer les moyens consacrés au Défenseur des droits",
+        "mesure": null,
+        "montant": 0.01,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-513.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement d'un groupe sénatorial qui n'engage pas formellement Horizons ; pas de programme chiffré publié par Édouard Philippe."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "ps",
+        "qui": "M. Jacquin",
+        "fonction": "Sénateur PS, premier signataire avec le groupe Socialiste, Écologiste et Républicain ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 6 décembre 2026, PLF 2027, mission Écologie, amendement II-1048",
+        "quoi": "Crée un « Fonds dédié au désenclavement des territoires » doté de 300 M€, prélevés sur le Service public de l'énergie ; rejeté.",
+        "verbatim": "vise à proposer la mise en place d'un grand plan pour le désenclavement des territoires",
+        "mesure": null,
+        "montant": 0.3,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1048.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "ps",
+        "qui": "M. Gillé",
+        "fonction": "Sénateur PS, premier signataire avec le groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 6 décembre 2026, PLF 2027, mission Écologie, amendement II-1006",
+        "quoi": "Rétablit le Fonds territorial climat avec 100 M€, prélevés sur le Fonds vert ; adopté, identique à l'amendement écologiste II-794.",
+        "verbatim": "vise à rétablir les crédits dédiés au « Fonds territorial climat » supprimé dans le projet de loi de finances pour 2027",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1006.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "eco",
+        "qui": "M. Dantec",
+        "fonction": "Sénateur écologiste, premier signataire avec MM. Salmon, Jadot, Benarroche et d'autres ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 6 décembre 2026, PLF 2027, mission Écologie, amendement II-794",
+        "quoi": "Rétablit et sanctuarise le Fonds territorial climat avec 100 M€ ; adopté, identique à l'amendement PS II-1006.",
+        "verbatim": "vise à rétablir et sanctuariser le Fonds territorial climat (FTC), mis en place par le Sénat en loi de finances pour 2025",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-794.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "ps",
+        "qui": "Mme Bélim",
+        "fonction": "Sénatrice PS, première signataire avec MM. Lurel, Omar Oili, M. Kanner et le groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Outre-mer, amendement II-2523",
+        "quoi": "Ajoute aux contrats de convergence et de transformation 52,7 M€ de crédits de paiement (89,52 M€ d'autorisations d'engagement) ; adopté, identique à II-2363.",
+        "verbatim": "Les contrats de convergence et de transformation (CCT), conclus entre l'État et les collectivités ultramarines pour la période 2024-2027",
+        "mesure": null,
+        "montant": 0.0527,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2523.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Montant retenu : crédits de paiement ; redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "eco",
+        "qui": "M. Mellouli",
+        "fonction": "Sénateur écologiste, premier signataire avec les membres du groupe ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Outre-mer, amendement II-2591",
+        "quoi": "Ajoute 100 M€ pour un plan de rénovation du bâti scolaire outre-mer ; rejeté.",
+        "verbatim": "Cet amendement vise à financer un plan de rénovation du bâti scolaire dans les collectivités et territoires d'outre-mer",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2591.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "lr",
+        "qui": "M. Mouiller",
+        "fonction": "Sénateur LR, premier signataire avec une quarantaine de sénateurs LR ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Solidarité, amendement II-2433",
+        "quoi": "Prolonge le cumul de l'allocation de solidarité spécifique et de l'AAH pour environ 15 000 bénéficiaires : 90 M€ portés au programme Handicap et dépendance, prélevés sur la prime d'activité ; adopté.",
+        "verbatim": "Le coût de cette opération, estimé à 90 millions d'euros, est traduit par une hausse des moyens alloués au programme « Handicap et dépendance »",
+        "mesure": null,
+        "montant": 0.09,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2433.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul ; non signé par le candidat."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "ps",
+        "qui": "Mme Canalès",
+        "fonction": "Sénatrice PS, première signataire avec M. Kanner et le groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Solidarité, amendement II-2510",
+        "quoi": "Ajoute 800 M€ à l'action 17 du programme 304 pour un fonds national pluriannuel de protection de l'enfance ; rejeté (l'amendement voisin II-2508, 800 M€ pour les jeunes majeurs sortis de l'ASE, est une alternative, aussi rejetée).",
+        "verbatim": "vise à abonder de 800 millions d'euros les crédits de l'action 17 du programme 304",
+        "mesure": null,
+        "montant": 0.8,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2510.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul ; à ne pas additionner avec II-2508."
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "ps",
+        "qui": "Mme Féret",
+        "fonction": "Sénatrice PS, première signataire avec le groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 5 décembre 2026, PLF 2027, mission Solidarité, amendement II-2513",
+        "quoi": "Crée un fonds d'urgence de 400 M€ pour les Ehpad et services publics et associatifs pour personnes âgées en difficulté ; rejeté.",
+        "verbatim": "Fonds d'urgence pour les établissements et services publics et associatifs pour personnes âgées en difficulté",
+        "mesure": null,
+        "montant": 0.4,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2513.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      }
+    ],
+    "partis": {
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais accepte le débat des candidats de la droite et du centre proposé par 187 parlementaires dans La Tribune Dimanche, envisagé le 12 janvier 2027 : « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là » (6 décembre 2026) ; écarte tout retrait : « Je prendrai, comme tous les autres, mes responsabilités le moment venu »",
+        "source": {
+          "t": "« Débattons, on a du commun », répond Édouard Philippe à la proposition d'un débat des candidats de la droite et du centre — franceinfo, 6 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html"
+        }
+      },
+      "ne": {
+        "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
+        "source": {
+          "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
+          "u": "https://www.commission-des-sondages.fr/notices/open/2443"
+        }
+      }
+    },
+    "sondages": [
+      {
+        "institut": "Toluna Harris Interactive",
+        "commanditaire": "M6, RTL et L'Express",
+        "terrain_debut": "2026-12-02",
+        "terrain_fin": "2026-12-03",
+        "date": "2026-12-06",
+        "echantillon": 2103,
+        "hypothese": "Hypothèse Gabriel Attal, Édouard Philippe et Marine Tondelier (Villepin, Riner, Roussel, Arthaud et Dupont-Aignan aussi testés)",
+        "scores": {
+          "rn": 31,
+          "lfi": 17,
+          "lr": 4,
+          "ren": 5,
+          "hor": 6,
+          "ps": 9,
+          "eco": 1,
+          "ne": 16,
+          "rec": 5
+        },
+        "source": {
+          "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
+          "u": "https://www.commission-des-sondages.fr/notices/open/2443"
+        }
+      }
+    ],
+    "europe": {
+      "positions": [
+        {
+          "candidat": "rn",
+          "axe": "usa",
+          "critere": "otan",
+          "position": "commandement",
+          "texte": "Marine Le Pen veut sortir la France du commandement militaire intégré de l'OTAN, mais pas de l'Alliance, et dit qu'elle appliquerait l'article 5 en cas d'attaque contre un allié.",
+          "citation": "Quand je souhaite sortir du commandement intégré de l'Otan, je ne souhaite pas sortir de l'Otan",
+          "source": {
+            "t": "« Pas de discussion là-dessus » : sur LCI, Marine Le Pen assure qu'elle ne sortira pas de l'Otan en cas de victoire en 2027 — TF1info, 6 décembre 2026",
+            "u": "https://www.tf1info.fr/politique/elections/presidentielle/pas-de-discussion-la-dessus-sur-lci-marine-le-pen-assure-qu-elle-ne-sortira-pas-de-l-otan-en-cas-de-victoire-en-2027-2480189.html",
+            "d": "2026-12-05"
+          },
+          "evolution": "Même position que le 23 mai 2026 (Reuters : « We should remain in NATO ») ; en mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-07",
+    "applique": "2026-12-07",
+    "ajouts": [
+      {
+        "date": "2026-12-06",
+        "parti": "ps",
+        "quoi": "Promet une hausse du salaire net de 85 à 150 € par mois au 1er septembre 2027 pour les salariés sous 4 000 €, par une baisse de la CSG financée par une contribution sur les très grands héritages ; aucun coût total annoncé, programme complet annoncé pour janvier.",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-2480242.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "rn",
+        "quoi": "Dit avoir obtenu du Gouvernement, dans le PLF 2027, le maintien de l'aide à l'agrivoltaïsme (dont l'arrêt aurait coûté « 700 à 800 millions » aux agriculteurs) et l'indexation des retraites et du barème de l'impôt sur le revenu ; la décision de censure revient à Marine Le Pen.",
+        "source": "https://www.rtl.fr/actu/politique/nous-n-avons-eu-aucune-reponse-jean-philippe-tanguy-deplore-sur-rtl-l-absence-de-plan-du-gouvernement-pour-sortir-de-la-recession-7900704285"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "rn",
+        "quoi": "Ajoute 600 M€ au programme 123 « Conditions de vie outre-mer » (logement, eau, investissement, continuité territoriale), gagés pour la forme sur le programme 138 ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1827.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "rn",
+        "quoi": "Crée un « Fonds national de lutte contre l'insécurité outre-mer » doté de 50 M€ ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1831.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "rn",
+        "quoi": "Ajoute 40 M€ à la lutte contre l'orpaillage illégal en Guyane ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1830.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "lr",
+        "quoi": "Réduit de 10 M€ le programme 129 en supprimant les crédits de fonctionnement du Haut-Commissariat à la stratégie et au plan ; adopté (avis favorable de la commission, défavorable du Gouvernement).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1530.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "hor",
+        "quoi": "Réduit de 10 M€ les moyens du Haut-Commissariat à la stratégie et au Plan (programme 129) ; adopté. Le groupe Les Indépendants n'est pas le seul parti d'Édouard Philippe : rattachement prudent.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-514.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "hor",
+        "quoi": "Réduit de 10 M€ les crédits du Défenseur des droits (programme 308) ; rejeté. Rattachement prudent à Horizons.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-513.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "ps",
+        "quoi": "Crée un « Fonds dédié au désenclavement des territoires » doté de 300 M€, prélevés sur le Service public de l'énergie ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1048.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "ps",
+        "quoi": "Rétablit le Fonds territorial climat avec 100 M€, prélevés sur le Fonds vert ; adopté, identique à l'amendement écologiste II-794.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1006.html"
+      },
+      {
+        "date": "2026-12-06",
+        "parti": "eco",
+        "quoi": "Rétablit et sanctuarise le Fonds territorial climat avec 100 M€ ; adopté, identique à l'amendement PS II-1006.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-794.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "ps",
+        "quoi": "Ajoute aux contrats de convergence et de transformation 52,7 M€ de crédits de paiement (89,52 M€ d'autorisations d'engagement) ; adopté, identique à II-2363.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2523.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "eco",
+        "quoi": "Ajoute 100 M€ pour un plan de rénovation du bâti scolaire outre-mer ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2591.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "lr",
+        "quoi": "Prolonge le cumul de l'allocation de solidarité spécifique et de l'AAH pour environ 15 000 bénéficiaires : 90 M€ portés au programme Handicap et dépendance, prélevés sur la prime d'activité ; adopté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2433.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "ps",
+        "quoi": "Ajoute 800 M€ à l'action 17 du programme 304 pour un fonds national pluriannuel de protection de l'enfance ; rejeté (l'amendement voisin II-2508, 800 M€ pour les jeunes majeurs sortis de l'ASE, est une alternative, aussi rejetée).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2510.html"
+      },
+      {
+        "date": "2026-12-05",
+        "parti": "ps",
+        "quoi": "Crée un fonds d'urgence de 400 M€ pour les Ehpad et services publics et associatifs pour personnes âgées en difficulté ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2513.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais accepte le débat des candidats de la droite et du centre proposé par 187 parlementaires dans La Tribune Dimanche, envisagé le 12 janvier 2027 : « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là » (6 décembre 2026) ; écarte tout retrait : « Je prendrai, comme tous les autres, mes responsabilités le moment venu »",
+        "source": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html"
+      },
+      {
+        "quoi": "parties.ne.statutCandidature",
+        "avant": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
+        "apres": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
+        "source": "https://www.commission-des-sondages.fr/notices/open/2443"
+      },
+      {
+        "quoi": "parties.sondages.Toluna Harris Interactive",
+        "avant": {
+          "rn": 31,
+          "lfi": 18,
+          "lr": 4,
+          "ren": 4,
+          "hor": 9,
+          "ps": 11,
+          "eco": 1,
+          "ne": 11,
+          "rec": 3
+        },
+        "apres": {
+          "rn": 31,
+          "lfi": 17,
+          "lr": 4,
+          "ren": 5,
+          "hor": 6,
+          "ps": 9,
+          "eco": 1,
+          "ne": 16,
+          "rec": 5
+        },
+        "source": "https://www.commission-des-sondages.fr/notices/open/2443"
+      },
+      {
+        "quoi": "europe.rn.usa.otan",
+        "avant": {
+          "position": "commandement",
+          "texte": "Marine Le Pen propose de retirer la France du commandement militaire intégré de l'OTAN tout en restant membre de l'Alliance.",
+          "citation": "We should remain in NATO",
+          "source": {
+            "t": "Le Pen says France should quit NATO command structure — Reuters (repris par The Star), 23 mai 2026",
+            "u": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
+            "d": "2026-05-23"
+          },
+          "evolution": "En mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
+        },
+        "apres": {
+          "position": "commandement",
+          "texte": "Marine Le Pen veut sortir la France du commandement militaire intégré de l'OTAN, mais pas de l'Alliance, et dit qu'elle appliquerait l'article 5 en cas d'attaque contre un allié.",
+          "citation": "Quand je souhaite sortir du commandement intégré de l'Otan, je ne souhaite pas sortir de l'Otan",
+          "source": {
+            "t": "« Pas de discussion là-dessus » : sur LCI, Marine Le Pen assure qu'elle ne sortira pas de l'Otan en cas de victoire en 2027 — TF1info, 6 décembre 2026",
+            "u": "https://www.tf1info.fr/politique/elections/presidentielle/pas-de-discussion-la-dessus-sur-lci-marine-le-pen-assure-qu-elle-ne-sortira-pas-de-l-otan-en-cas-de-victoire-en-2027-2480189.html",
+            "d": "2026-12-05"
+          },
+          "evolution": "Même position que le 23 mai 2026 (Reuters : « We should remain in NATO ») ; en mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
+        },
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/pas-de-discussion-la-dessus-sur-lci-marine-le-pen-assure-qu-elle-ne-sortira-pas-de-l-otan-en-cas-de-victoire-en-2027-2480189.html"
+      }
+    ]
+  }
+}

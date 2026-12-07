@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -436,7 +436,7 @@
       "candidat": "Édouard Philippe",
       "avatar": "h",
       "couleur": "#4FB0C6",
-      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais s'est dit favorable à des débats entre les quatre candidats de la droite et du centre lors du dîner de Gérard Larcher (30 novembre 2026), resté sans accord ; écarte tout retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » (ICI RCFM, 3 décembre 2026)",
+      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais accepte le débat des candidats de la droite et du centre proposé par 187 parlementaires dans La Tribune Dimanche, envisagé le 12 janvier 2027 : « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là » (6 décembre 2026) ; écarte tout retrait : « Je prendrai, comme tous les autres, mes responsabilités le moment venu »",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -511,6 +511,10 @@
         {
           "t": "Édouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027 — franceinfo avec ICI RCFM, 3 décembre 2026",
           "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
+        },
+        {
+          "t": "« Débattons, on a du commun », répond Édouard Philippe à la proposition d'un débat des candidats de la droite et du centre — franceinfo, 6 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html"
         }
       ]
     },
@@ -802,7 +806,7 @@
       "candidat": "David Lisnard",
       "avatar": "h",
       "couleur": "#0E7C86",
-      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026)",
+      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
       "statut": "partiel",
       "annonce": {
         "titre": "200 Md€ d'économies d'ici 2032",
@@ -859,6 +863,10 @@
         {
           "t": "Primaire de la droite : « Les divergences demeurent » — Public Sénat avec AFP, 1er décembre 2026",
           "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard"
+        },
+        {
+          "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
+          "u": "https://www.commission-des-sondages.fr/notices/open/2443"
         }
       ],
       "depuis": "2026-10-30"
@@ -939,6 +947,30 @@
   },
   "sondages": [
     {
+      "scores": {
+        "rn": 31,
+        "lfi": 17,
+        "lr": 4,
+        "ren": 5,
+        "hor": 6,
+        "ps": 9,
+        "eco": 1,
+        "ne": 16,
+        "rec": 5
+      },
+      "terrain_fin": "2026-12-03",
+      "commanditaire": "M6, RTL et L'Express",
+      "institut": "Toluna Harris Interactive",
+      "hypothese": "Hypothèse Gabriel Attal, Édouard Philippe et Marine Tondelier (Villepin, Riner, Roussel, Arthaud et Dupont-Aignan aussi testés)",
+      "echantillon": 2103,
+      "date": "2026-12-06",
+      "source": {
+        "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
+        "u": "https://www.commission-des-sondages.fr/notices/open/2443"
+      },
+      "terrain_debut": "2026-12-02"
+    },
+    {
       "source": {
         "t": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, Baromètre de l'élection présidentielle, vague 8, rapport FD n° 122961, décembre 2026",
         "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
@@ -1009,30 +1041,6 @@
       "echantillon": 1534,
       "terrain_debut": "2026-11-24",
       "institut": "Cluster17"
-    },
-    {
-      "source": {
-        "t": "Toluna Harris Interactive — Baromètre Présidentielle 2027, vague 10, M6/RTL/L'Express, 23 novembre 2026 (rapport, p. 12-13)",
-        "u": "https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf"
-      },
-      "commanditaire": "M6, RTL et L'Express",
-      "terrain_debut": "2026-11-18",
-      "echantillon": 2088,
-      "hypothese": "Attal et Philippe tous deux candidats (seule hypothèse testant les 9 candidats suivis) ; Arthaud, Roussel, Dupont-Aignan, Villepin et Riner aussi testés",
-      "scores": {
-        "rn": 31,
-        "lfi": 18,
-        "lr": 4,
-        "ren": 4,
-        "hor": 9,
-        "ps": 11,
-        "eco": 1,
-        "ne": 11,
-        "rec": 3
-      },
-      "institut": "Toluna Harris Interactive",
-      "date": "2026-11-23",
-      "terrain_fin": "2026-11-19"
     },
     {
       "echantillon": 1030,
@@ -1129,6 +1137,23 @@
     }
   ],
   "sondages_historique": [
+    {
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL et L'Express",
+      "terrain_fin": "2026-11-19",
+      "scores": {
+        "rn": 31,
+        "lfi": 18,
+        "lr": 4,
+        "ren": 4,
+        "hor": 9,
+        "ps": 11,
+        "eco": 1,
+        "ne": 11,
+        "rec": 3
+      },
+      "u": "https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf"
+    },
     {
       "institut": "Cluster17",
       "commanditaire": "Politico",

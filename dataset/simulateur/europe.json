@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "criteres": {
   "europe": [
    {
@@ -608,14 +608,14 @@
    "usa": {
     "otan": {
      "position": "commandement",
-     "texte": "Marine Le Pen propose de retirer la France du commandement militaire intégré de l'OTAN tout en restant membre de l'Alliance.",
-     "citation": "We should remain in NATO",
+     "texte": "Marine Le Pen veut sortir la France du commandement militaire intégré de l'OTAN, mais pas de l'Alliance, et dit qu'elle appliquerait l'article 5 en cas d'attaque contre un allié.",
+     "citation": "Quand je souhaite sortir du commandement intégré de l'Otan, je ne souhaite pas sortir de l'Otan",
      "source": {
-      "t": "Le Pen says France should quit NATO command structure — Reuters (repris par The Star), 23 mai 2026",
-      "u": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
-      "d": "2026-05-23"
+      "t": "« Pas de discussion là-dessus » : sur LCI, Marine Le Pen assure qu'elle ne sortira pas de l'Otan en cas de victoire en 2027 — TF1info, 6 décembre 2026",
+      "u": "https://www.tf1info.fr/politique/elections/presidentielle/pas-de-discussion-la-dessus-sur-lci-marine-le-pen-assure-qu-elle-ne-sortira-pas-de-l-otan-en-cas-de-victoire-en-2027-2480189.html",
+      "d": "2026-12-05"
      },
-     "evolution": "En mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
+     "evolution": "Même position que le 23 mai 2026 (Reuters : « We should remain in NATO ») ; en mars 2022, Marine Le Pen avait dit qu'elle ne quitterait pas le commandement intégré tant que durerait la guerre en Ukraine (Public Sénat, 25 mars 2022) ; en mars 2026, Jordan Bardella a dit qu'il ne retirerait pas la France du commandement intégré en temps de guerre (Reuters, 23 mai 2026)."
     },
     "armement": {
      "position": "inconnu",
