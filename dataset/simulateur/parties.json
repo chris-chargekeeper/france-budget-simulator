@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -359,7 +359,7 @@
       "candidat": "Gabriel Attal",
       "avatar": "h",
       "couleur": "#D9A227",
-      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; juge une primaire « assez compliqué[e] » et espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "150 Md€ d'économies sur le quinquennat",
@@ -426,6 +426,10 @@
         {
           "t": "« Jusqu'à Noël pour décider » : Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier — LCP, 2 décembre 2026",
           "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+        },
+        {
+          "t": "Grand oral des candidats à la présidentielle sur la liberté d'informer — Public Sénat, direct du 7 décembre 2026",
+          "u": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
         }
       ]
     },
@@ -660,7 +664,7 @@
       "horsCourse": true,
       "annonce": {
         "titre": "Un budget calculé, pas promis",
-        "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 7,0 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+        "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,9 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
         "revendique": null,
         "detaille": null,
         "cote": null
@@ -789,9 +793,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-04",
-        "deficit2032": 6.99,
-        "dette2032": 137.7,
+        "date": "2026-12-08",
+        "deficit2032": 6.93,
+        "dette2032": 137.5,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,
@@ -806,7 +810,7 @@
       "candidat": "David Lisnard",
       "avatar": "h",
       "couleur": "#0E7C86",
-      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
+      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour",
       "statut": "partiel",
       "annonce": {
         "titre": "200 Md€ d'économies d'ici 2032",
@@ -867,6 +871,10 @@
         {
           "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
           "u": "https://www.commission-des-sondages.fr/notices/open/2443"
+        },
+        {
+          "t": "Présidentielle 2027 : Guillaume Kasbarian, député d'Eure-et-Loir, annonce soutenir David Lisnard — France 3 Centre-Val de Loire avec l'AFP, 6 décembre 2026",
+          "u": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/presidentielle-2027-guillaume-kasbarian-depute-d-eure-et-loir-annonce-soutenir-david-lisnard-3461672.html"
         }
       ],
       "depuis": "2026-10-30"
@@ -968,6 +976,52 @@
         "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
         "u": "https://www.commission-des-sondages.fr/notices/open/2443"
       },
+      "terrain_debut": "2026-12-02"
+    },
+    {
+      "source": {
+        "t": "Enquête électorale française, vague 4 (décembre 2026) — Ipsos BVA pour Le Monde, le CEVIPOF, la Fondation Jean Jaurès et l'Institut Montaigne, notice de la Commission des sondages, 6 décembre 2026",
+        "u": "https://www.commission-des-sondages.fr/notices/open/2444"
+      },
+      "institut": "Ipsos BVA",
+      "echantillon": 12490,
+      "hypothese": "Hypothèse Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard (Villepin, Riner, Polony, Roussel, Arthaud et Dupont-Aignan aussi testés)",
+      "terrain_fin": "2026-12-03",
+      "date": "2026-12-06",
+      "scores": {
+        "rn": 29.5,
+        "lfi": 17.5,
+        "lr": 3,
+        "ren": 3,
+        "hor": 7.5,
+        "ps": 11,
+        "eco": 2.5,
+        "ne": 13.5,
+        "rec": 3
+      },
+      "commanditaire": "Le Monde, CEVIPOF, Fondation Jean Jaurès et Institut Montaigne (avec Cesi École d'ingénieurs)",
+      "terrain_debut": "2026-11-26"
+    },
+    {
+      "source": {
+        "t": "Intentions de vote des Français à l'élection présidentielle 2027, vague de décembre 2026 — Odoxa pour Public Sénat, la Presse régionale et Le Nouvel Obs, rapport de l'institut, 8 décembre 2026",
+        "u": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf"
+      },
+      "institut": "Odoxa",
+      "echantillon": 1302,
+      "hypothese": "Hypothèse 1, Édouard Philippe et David Lisnard tous deux candidats (sans Attal ni Retailleau ; Riner, Roussel, Arthaud et Dupont-Aignan aussi testés)",
+      "terrain_fin": "2026-12-03",
+      "date": "2026-12-08",
+      "scores": {
+        "rn": 30.5,
+        "lfi": 19.5,
+        "hor": 9,
+        "ps": 11.5,
+        "eco": 2,
+        "ne": 17.5,
+        "rec": 3.5
+      },
+      "commanditaire": "Public Sénat, la Presse régionale et Le Nouvel Obs",
       "terrain_debut": "2026-12-02"
     },
     {
@@ -1089,10 +1143,28 @@
         "t": "Les Français et l'élection présidentielle 2027 – sondage Elabe pour BFMTV et La Tribune Dimanche, 14 novembre 2026",
         "u": "https://elabe.fr/fichier-pdf/13399-les-francais-et-lelection-presidentielle-2027/"
       }
+    }
+  ],
+  "sondages_historique": [
+    {
+      "institut": "Odoxa",
+      "commanditaire": "Backbone, Public Sénat, la presse régionale et Le Nouvel Obs",
+      "terrain_fin": "2026-10-07",
+      "scores": {
+        "rn": 37,
+        "lfi": 18,
+        "lr": 6.5,
+        "hor": 17,
+        "ps": 9.5,
+        "eco": 3,
+        "rec": 4.5
+      },
+      "u": "https://www.odoxa.fr/wp-content/uploads/2026/10/Odoxa-Backbone-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-IV-a-lelection-presidentielle-de-2027.pdf"
     },
     {
+      "institut": "Ipsos BVA",
+      "commanditaire": "Le Parisien",
       "terrain_fin": "2026-10-22",
-      "terrain_debut": "2026-10-21",
       "scores": {
         "rn": 33.5,
         "lfi": 17,
@@ -1103,40 +1175,8 @@
         "eco": 3.5,
         "rec": 4.5
       },
-      "date": "2026-10-24",
-      "institut": "Ipsos BVA",
-      "echantillon": 1500,
-      "source": {
-        "t": "Notice technique Ipsos bva pour Le Parisien, Commission des sondages (n° 10338)",
-        "u": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-      },
-      "commanditaire": "Le Parisien",
-      "hypothese": "Hypothèse Gabriel Attal et Édouard Philippe"
+      "u": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
     },
-    {
-      "date": "2026-10-14",
-      "terrain_debut": "2026-09-24",
-      "commanditaire": "Backbone, Public Sénat, la presse régionale et Le Nouvel Obs",
-      "echantillon": 12005,
-      "scores": {
-        "rn": 37,
-        "lfi": 18,
-        "lr": 6.5,
-        "hor": 17,
-        "ps": 9.5,
-        "eco": 3,
-        "rec": 4.5
-      },
-      "institut": "Odoxa",
-      "hypothese": "Hypothèse principale : Édouard Philippe candidat, Le Pen pour le RN, Glucksmann pour le PS (mesuré avant la primaire socialiste) ; Attal non testé dans cette hypothèse",
-      "terrain_fin": "2026-10-07",
-      "source": {
-        "t": "Odoxa, intentions de vote à l'élection présidentielle de 2027, rapport complet (p. 12)",
-        "u": "https://www.odoxa.fr/wp-content/uploads/2026/10/Odoxa-Backbone-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-IV-a-lelection-presidentielle-de-2027.pdf"
-      }
-    }
-  ],
-  "sondages_historique": [
     {
       "institut": "Toluna Harris Interactive",
       "commanditaire": "M6, RTL et L'Express",

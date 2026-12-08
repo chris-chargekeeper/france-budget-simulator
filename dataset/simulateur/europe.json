@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "criteres": {
   "europe": [
    {
@@ -5334,6 +5334,55 @@
       "position": "absent",
       "detail": "aucun député à l'Assemblée nationale",
       "explication": null
+     }
+    }
+   },
+   {
+    "theme": "chine",
+    "assemblee": "PE",
+    "date": "2026-11-26",
+    "numero": "B10-0521/2026 (HowTheyVote id 201490)",
+    "intitule": "Résolution sur la condamnation du militant prodémocratie et ancien député Au Kam San à Macao",
+    "sens": "pour = dénoncer la condamnation à 12 ans et demi de prison, au titre de la loi de sécurité nationale de Macao, d'un ancien député prodémocratie",
+    "resultat": "Adopté : 469 pour, 9 contre, 87 abstentions",
+    "source": {
+     "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 26 novembre 2026)",
+     "u": "https://howtheyvote.eu/votes/201490"
+    },
+    "votes": {
+     "rn": {
+      "position": "abstention",
+      "detail": "0 pour, 0 contre, 26 abstentions, 3 n'ont pas voté"
+     },
+     "lfi": {
+      "position": "pour",
+      "detail": "7 pour, 0 contre, 0 abstention, 2 n'ont pas voté"
+     },
+     "lr": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention, 1 n'a pas voté"
+     },
+     "ren": {
+      "position": "pour",
+      "detail": "4 pour, 0 contre, 0 abstention, 2 n'ont pas voté"
+     },
+     "hor": {
+      "position": "pour",
+      "detail": "1 pour, 0 contre, 0 abstention, 1 n'a pas voté"
+     },
+     "ps": {
+      "position": "pour",
+      "detail": "8 pour, 0 contre, 0 abstention, 5 n'ont pas voté (Parti socialiste 6 pour ; Place publique 2 pour)"
+     },
+     "eco": {
+      "position": "pour",
+      "detail": "5 pour, 0 contre, 0 abstention"
+     },
+     "rec": {
+      "position": "absent"
+     },
+     "ne": {
+      "position": "absent"
      }
     }
    }

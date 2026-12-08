@@ -1,0 +1,846 @@
+{
+  "patch": {
+    "_comment": "Relève du 8 décembre 2026 (mardi) : lundi 7 décembre. Sondages Ipsos BVA (Enquête électorale vague 4, 26 nov.-3 déc., notice du 6 déc.) et Odoxa (2-3 déc., rapport du 8 déc.) ; Jordan Bardella au 20 h de France 2 (66 Md€) ; grand oral de la presse présidentielle (Le Pen, Attal) ; Sénat, PLF 2027, missions Défense, Économie, France 2030, Culture, Sport (7 déc.) ; ralliement de Guillaume Kasbarian à David Lisnard ; OAT 10 ans et spread au 7 déc. ; scrutin PE du 26 nov. sur Macao.",
+    "releve": "2026-12-08",
+    "annonces": [
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Jordan Bardella",
+        "fonction": "Président du Rassemblement national",
+        "media": "Journal de 20 h de France 2 (Jean-Baptiste Marteau et Neïla Latrous)",
+        "quoi": "Annonce que le premier budget d'un gouvernement RN réduira de 66 Md€ la « mauvaise dépense publique », après une loi de finances rectificative dès l'été 2027, avec une règle d'or constitutionnelle interdisant de voter un budget qui aggrave la dette ; le RN votera contre le PLF 2027 mais « ne fera pas le choix du désordre » sur la censure.",
+        "verbatim": "Le premier budget que nous ferons adopter dès l'année suivante est un budget qui réduira de 66 milliards d'euros la mauvaise dépense publique.",
+        "mesure": null,
+        "montant": 66,
+        "type": "economie",
+        "source": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le contre-budget RN a été présenté comme améliorant le solde de 70 Md€ (Edwige Diaz, 1er décembre 2026) et comme 71,5 Md€ d'économie nette (Hélène Laporte, 3 novembre 2026) ; le plan de Marine Le Pen (6 octobre 2026) vise 140 Md€ en 2032. Les 66 Md€ d'un premier budget ne recoupent aucun de ces chiffres, et Jordan Bardella ne dit pas s'il s'agit d'économies brutes ou nettes."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du Rassemblement national",
+        "media": "Grand oral de l'Association de la presse présidentielle (LCP et Public Sénat), direct de Public Sénat",
+        "quoi": "Les députés RN voteront contre le budget 2027, qu'elle juge « scandaleux », sans s'abstenir ; reste la question de la censure face au 49.3. Elle préfère un mauvais budget à une loi spéciale qui « enfermerait » le président élu en mai. Aucun chiffre.",
+        "verbatim": "Ce n'est pas une abstention. La question, c'est celle de la censure, puisqu'il va y avoir un 49.3",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Porte sur le PLF 2027 du Gouvernement, pas sur le programme présidentiel ; aucun montant."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Giletti premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT) ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Défense, amendement II-1277 (identique au II-2772 du groupe socialiste)",
+        "quoi": "Supprime l'article 80 du PLF, qui éteignait au 1er janvier 2028 la commission de réparation des harkis ; adopté avec l'amendement identique du groupe socialiste, contre l'avis de la commission et du Gouvernement. Aucun montant : l'objet relève que le Gouvernement n'a chiffré aucun rendement.",
+        "verbatim": "La Nation ne solde pas sa dette envers les harkis par une mesure d'économie – dont l'exposé des motifs ne chiffre d'ailleurs pas le moindre rendement.",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1277.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire sans chiffrage, non signé par la candidate ; il porte sur le PLF 2027, pas sur le programme."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "qui": "Mme Pauline Martin",
+        "fonction": "Sénatrice LR, première signataire avec Mathieu Darnaud (président du groupe), Jean-François Husson et une soixantaine de sénateurs LR ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-1884 rect.",
+        "quoi": "Réduit de 65 M€ les crédits d'intervention de Bpifrance (programme 134) ; adopté par scrutin public n° 242 (188 pour, 140 contre), sagesse de la commission et du Gouvernement.",
+        "verbatim": "Le présent amendement propose de réduire de 65 millions d'euros les crédits consacrés au financement des interventions de Bpifrance.",
+        "mesure": null,
+        "montant": 0.065,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1884.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire sur une ligne du PLF 2027, non signé par le candidat."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "qui": "M. Somon",
+        "fonction": "Sénateur LR, premier signataire avec Mathieu Darnaud (président du groupe), Jean-François Husson et le groupe LR ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Investir pour la France de 2030, amendement II-1887 rect.",
+        "quoi": "Réduit de 200 M€ supplémentaires les crédits de paiement de France 2030 (programme 424), en plus des 600 M€ retirés par la commission ; adopté.",
+        "verbatim": "minorer de 200 millions d'euros supplémentaires les crédits de paiement du programme 424 « Financement des investissements stratégiques »",
+        "mesure": null,
+        "montant": 0.2,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1887.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de calendrier de crédits de paiement (pas d'annulation d'engagements), non signé par le candidat."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "qui": "M. Max Brisson",
+        "fonction": "Sénateur LR, premier signataire avec Jean-François Husson, Mathieu Darnaud (président du groupe) et des sénateurs LR ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Culture, amendement II-2657 rect.",
+        "quoi": "Retire 90 M€ à la part individuelle du pass Culture ; adopté par scrutin public n° 243 (182 pour, 155 contre), demandé par le groupe LR. Identique à l'amendement de la commission II-28 rect. et à II-2382 rect. (M. Robin, LR), qui voulait au départ supprimer tout le pass.",
+        "verbatim": "La part individuelle du Pass Culture soulève d'importantes interrogations tant sur le plan de son efficacité que sur celui de son coût pour les finances publiques.",
+        "mesure": null,
+        "montant": 0.09,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2657.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire sur le seul budget 2027, non signé par le candidat ; amendements identiques à ne pas additionner."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "qui": "M. Robin",
+        "fonction": "Sénateur LR, premier signataire avec Mme Quentin et MM. de Montgolfier, Sautarel, Doussot et Panunzi ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-2384",
+        "quoi": "Réduit de 45 M€ les moyens de l'Agence nationale des fréquences (8 M€), d'Atout France (12 M€) et de l'Insee (25 M€), au nom de la commission d'enquête sur les agences ; rejeté.",
+        "verbatim": "minorer de 45 millions d'euros, en autorisations d'engagement et en crédits de paiement, les crédits de la mission « Économie »",
+        "mesure": null,
+        "montant": 0.045,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2384.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ponctuel ; le poste agences du programme LR n'est pas détaillé par opérateur."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "qui": "M. Robin",
+        "fonction": "Sénateur LR, premier signataire avec Mme Quentin et MM. de Montgolfier, Sautarel, Doussot et Panunzi ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Culture, amendement II-2387",
+        "quoi": "Supprime les 39 M€ du Fonds national pour l'emploi pérenne dans le spectacle (FONPEPS) ; rejeté.",
+        "verbatim": "supprimer les crédits consacrés au Fonds national pour l'emploi pérenne dans le spectacle (FONPEPS), inscrits à hauteur de 39 millions d'euros",
+        "mesure": null,
+        "montant": 0.039,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2387.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire sur une ligne du PLF 2027, non signé par le candidat."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "qui": "M. Mouiller",
+        "fonction": "Sénateur LR, premier signataire avec des sénateurs LR ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-104 rect. bis",
+        "quoi": "Ajoute 50 M€ au fonds postal national de péréquation territoriale de La Poste ; adopté, avec dix amendements identiques dont II-113 rect. quater (Les Indépendants), II-139 rect. et II-2378 rect. (PS).",
+        "verbatim": "abonder de 50 millions d'euros l'action « 04 – Développement des postes, des télécommunications et du numérique »",
+        "mesure": null,
+        "montant": 0.05,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-104.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul ; identique à des amendements PS et Les Indépendants, à ne pas additionner."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Durox premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Sport, jeunesse et vie associative, amendement II-516",
+        "quoi": "Supprime le service civique : −484,7 M€ sur l'action 04 du programme 163 ; rejeté (avis défavorables de la commission et du Gouvernement).",
+        "verbatim": "Le présent amendement supprime ce dispositif.",
+        "mesure": null,
+        "montant": 0.485,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-516.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ; mesure hors catalogue, non signée par la candidate."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Durox premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Sport, jeunesse et vie associative, amendement II-519",
+        "quoi": "Réduit de 32,7 M€ les crédits du programme Sport en vue de réinternaliser l'Agence nationale du sport ; rejeté (la commission a fait adopter à la place −6 M€, scrutin n° 245).",
+        "verbatim": "en vue de la réinternalisation à terme de l'ANS – Agence nationale du sport",
+        "mesure": null,
+        "montant": 0.0327,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-519.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ; composante possible du poste agences du RN, non rattachée pour ne pas la confondre avec le chiffre du plan."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. d'Aigremont premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-2724",
+        "quoi": "Réduit de 17,2 M€ les crédits de Business France en vue de sa réinternalisation ; rejeté. Même démarche, rejetée aussi, pour Atout France (II-2725, −4,47 M€) et l'Arcep (II-2727, −4,98 M€).",
+        "verbatim": "en vue de la réinternalisation à terme de Business France",
+        "mesure": null,
+        "montant": 0.0172,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2724.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ; composante possible du poste agences du RN, non rattachée."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Durox premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Sport, jeunesse et vie associative, amendement II-528",
+        "quoi": "Baisse d'environ 38 % (−6,1 M€) la contribution française à l'Office franco-allemand pour la jeunesse ; rejeté. Rejetés aussi : FDVA −5 M€ (II-532) et CNAJEP −0,2 M€ (II-531).",
+        "verbatim": "il apparaît justifié de baisser d'environ 38 % la contribution",
+        "mesure": null,
+        "montant": 0.0061,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-528.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire sur une ligne du PLF 2027 ; mesure hors catalogue."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. Durox premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Culture, amendement II-323",
+        "quoi": "Ramène le programme 224 (soutien du ministère de la Culture) à son niveau du PLF 2024 : −13,7 M€ de crédits de paiement ; rejeté.",
+        "verbatim": "ramener les crédits du programme 224 « Soutien aux politiques du ministère de la culture » à leur niveau du projet de loi de finances pour 2024",
+        "mesure": null,
+        "montant": 0.0137,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-323.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire ; montant retenu : crédits de paiement (12,9 M€ en autorisations d'engagement)."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "qui": "Sénateurs du groupe Union nationale pour les territoires (M. d'Aigremont premier signataire)",
+        "fonction": "Sénateurs RN (groupe UNT), amendement signé par tout le groupe ; aucun n'est porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-2723",
+        "quoi": "Crée un fonds souverain français placé sous l'égide de la Caisse des dépôts, doté de 50 M€ de frais de démarrage, gagés sur le programme 134 ; rejeté.",
+        "verbatim": "Le présent amendement crée un fonds souverain français, placé sous l'égide de la Caisse des dépôts et consignations",
+        "mesure": null,
+        "montant": 0.05,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2723.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "qui": "M. Frédéric Duché",
+        "fonction": "Sénateur du groupe Les Indépendants – République et Territoires ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Investir pour la France de 2030, amendement II-1375 rect. bis",
+        "quoi": "Réduit de 600 M€ les crédits de paiement de France 2030 (programme 424) ; adopté, rendu identique à l'amendement de la commission II-1 (l'exposé initial parlait de 750 M€). Rattachement prudent à Horizons.",
+        "verbatim": "Le projet de loi n'ouvre aucune autorisation d'engagement nouvelle pour France 2030 en 2027.",
+        "mesure": null,
+        "montant": 0.6,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1375.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement d'un groupe sénatorial qui n'engage pas formellement Horizons ; le tableau retire 600 M€, l'exposé annonce 750 M€."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "qui": "Mme Vanina Paoli-Gagin",
+        "fonction": "Sénatrice du groupe Les Indépendants – République et Territoires ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-2845",
+        "quoi": "Baisse de 5 % les crédits de la mission Économie, soit 175 M€ ; rejeté. Rattachement prudent à Horizons.",
+        "verbatim": "nous proposons une diminution de 5 % des crédits de cette mission afin de dégager 175 millions d'euros d'économies",
+        "mesure": null,
+        "montant": 0.175,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2845.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement d'un groupe sénatorial qui n'engage pas formellement Horizons ; 174,9 M€ en crédits de paiement."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "qui": "Mme Bessin-Guérin",
+        "fonction": "Sénatrice, première signataire avec les membres du groupe Les Indépendants (dont Claude Malhuret et Frédéric Duché, qui l'a présenté) ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Culture, amendement II-2754 rect.",
+        "quoi": "Baisse de 5 % les crédits de la mission Culture, soit 182,46 M€ ; retiré en séance. Rattachement prudent à Horizons.",
+        "verbatim": "nous proposons une baisse de 5 % des crédits de la mission « Culture », pour dégager une économie de 182,46 millions d'euros",
+        "mesure": null,
+        "montant": 0.1825,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2754.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement retiré ; groupe sénatorial qui n'engage pas formellement Horizons. Verbatim tiré du compte rendu (présentation de M. Duché)."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "qui": "M. Frédéric Duché",
+        "fonction": "Sénateur du groupe Les Indépendants – République et Territoires ; ni porte-parole ni responsable du programme d'Horizons",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Sport, jeunesse et vie associative, amendement II-1373",
+        "quoi": "Ramène l'objectif du service civique à 100 000 jeunes par an : −67 M€ en 2027 (126 M€ en 2028, selon la Cour des comptes) ; rejeté. Le même jour, II-2753 (−5 % sur le Sport, −62,6 M€) a été retiré.",
+        "verbatim": "La Cour chiffre l'économie à 67 millions d'euros en 2027 et à 126 millions d'euros en 2028.",
+        "mesure": null,
+        "montant": 0.067,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1373.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement d'un groupe sénatorial qui n'engage pas formellement Horizons ; chiffre repris de la Cour des comptes."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ren",
+        "qui": "Mme Nadège Havet",
+        "fonction": "Sénatrice RDPI (Renaissance), première signataire avec les membres du groupe RDPI ; ni porte-parole ni présidente de groupe",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Investir pour la France de 2030, amendement II-244",
+        "quoi": "Ouvre 398 M€ de crédits de paiement sur le programme 425 de France 2030 (deeptech, start-up) pour compenser la baisse prévue par le PLF, par transfert entre programmes ; rejeté.",
+        "verbatim": "Le présent amendement ouvre sur ce programme un montant égal à la baisse de 398 M € des crédits de la mission.",
+        "mesure": null,
+        "montant": 0.398,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-244.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul ; pas de programme chiffré publié par Gabriel Attal sur ce poste."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ren",
+        "qui": "Mme Nadège Havet",
+        "fonction": "Sénatrice RDPI (Renaissance), première signataire avec les membres du groupe RDPI",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-246",
+        "quoi": "Rétablit les 9 M€ de dotation des pôles de compétitivité ; adopté, identique à II-95 rect. bis (UC), II-175 rect. quater (LR) et d'autres.",
+        "verbatim": "inscrire dans le projet de loi de finances pour 2027 les crédits dédiés au fonctionnement des pôles de compétitivité",
+        "mesure": null,
+        "montant": 0.009,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-246.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul ; identiques à ne pas additionner."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "qui": "Mme Espagnac",
+        "fonction": "Sénatrice PS, première signataire avec Patrick Kanner (président du groupe) et le groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-1132 rect. ter",
+        "quoi": "Ajoute 125 M€ à la mission d'aménagement du territoire de La Poste ; rejeté. LFI (II-2636, Gabriel Amard) demandait 300 M€, rejeté aussi.",
+        "verbatim": "abonder de 125 millions d'euros l'action « 04 – Développement des postes, des télécommunications et du numérique »",
+        "mesure": null,
+        "montant": 0.125,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1132.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "qui": "Mme Richardot",
+        "fonction": "Sénatrice PS, première signataire avec Patrick Kanner (président du groupe) et le groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-2810 rect.",
+        "quoi": "Rétablit 250 M€ de crédits de décarbonation de l'industrie, au niveau de 2026 (le PLF les divise par deux) ; rejeté.",
+        "verbatim": "ces crédits passent de 500 à 250 millions d'euros, soit une diminution de 50 %",
+        "mesure": null,
+        "montant": 0.25,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2810.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "qui": "M. Temal",
+        "fonction": "Sénateur PS, premier signataire avec des sénateurs du groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Défense, amendement II-2761",
+        "quoi": "Ajoute 30 M€ pour la robotique terrestre (programme 146) ; rejeté.",
+        "verbatim": "renforcer de 30 millions d'euros les crédits consacrés à la robotique terrestre",
+        "mesure": null,
+        "montant": 0.03,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2761.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "qui": "Mme Matray",
+        "fonction": "Sénatrice PS, première signataire avec Patrick Kanner et les membres du groupe SER ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Culture, amendement II-2455",
+        "quoi": "Ajoute 10 M€ au fonds incitatif et partenarial pour le patrimoine (petites communes) ; adopté. Les variantes RN (II-319, 20 M€ ; II-329, 15 M€) ont été rejetées.",
+        "verbatim": "Le fonds incitatif et partenarial pour le patrimoine (FIP) a permis, depuis son instauration en 2018, le lancement plus de 1 030 opérations",
+        "mesure": null,
+        "montant": 0.01,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2455.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "eco",
+        "qui": "Mme Mélanie Vogel",
+        "fonction": "Sénatrice écologiste, première signataire avec Guillaume Gontard (président du groupe) et le groupe Écologiste – Solidarité et Territoires",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Défense, amendement II-2826",
+        "quoi": "Ajoute 100 M€ à l'aide militaire à l'Ukraine (action 13 « Soutien à l'effort de défense de pays tiers », programme 146) ; rejeté à main levée. L'amendement voisin II-2415 rect. (UC, 30 M€) a été rejeté aussi.",
+        "verbatim": "vise à accroître les moyens consacrés par la France à l'aide militaire à l'Ukraine",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2826.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul ; pas de programme chiffré publié par Marine Tondelier."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "eco",
+        "qui": "Mme Ollivier",
+        "fonction": "Sénatrice écologiste, première signataire avec Guillaume Gontard (président du groupe) et le groupe GEST",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Sport, jeunesse et vie associative, amendement II-2743",
+        "quoi": "Annule la baisse des crédits du service civique et finance un complément d'indemnité de 200 €/mois pour les volontaires à l'étranger : 14 M€ ; rejeté.",
+        "verbatim": "annuler la baisse des crédits du service civique prévue pour 2027 et mieux indemniser les volontaires en mission à l'étranger",
+        "mesure": null,
+        "montant": 0.014,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2743.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lfi",
+        "qui": "Gabriel Amard",
+        "fonction": "Sénateur LFI, non inscrit ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 7 décembre 2026, PLF 2027, mission Économie, amendement II-2640",
+        "quoi": "Crée un fonds de 80 M€ pour la reprise d'entreprises par leurs salariés, avec une garantie sur leurs prêts personnels ; rejeté (le PS proposait 20 M€ avec II-2815 rect., rejeté aussi).",
+        "verbatim": "la création d'un fonds dédié à la reprise d'entreprises par les salariés et d'une garantie sur les prêts personnels contractés par les salariés",
+        "mesure": null,
+        "montant": 0.08,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2640.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Amendement parlementaire de redéploiement, solde nul."
+      }
+    ],
+    "partis": {
+      "ren": {
+        "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; juge une primaire « assez compliqué[e] » et espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026)",
+        "source": {
+          "t": "Grand oral des candidats à la présidentielle sur la liberté d'informer — Public Sénat, direct du 7 décembre 2026",
+          "u": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        }
+      },
+      "ne": {
+        "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour",
+        "source": {
+          "t": "Présidentielle 2027 : Guillaume Kasbarian, député d'Eure-et-Loir, annonce soutenir David Lisnard — France 3 Centre-Val de Loire avec l'AFP, 6 décembre 2026",
+          "u": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/presidentielle-2027-guillaume-kasbarian-depute-d-eure-et-loir-annonce-soutenir-david-lisnard-3461672.html"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.49,
+        "date": "2026-12-07",
+        "detail": "TEC 10 de la Banque de France à 4,489 % le 7 décembre (4,568 % le 4).",
+        "source": {
+          "t": "Banque de France — indices obligataires TEC du 7 décembre 2026",
+          "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-07"
+        }
+      },
+      "spread": {
+        "valeur": 126.9,
+        "date": "2026-12-07",
+        "detail": "OAT 10 ans 4,49 %, Bund 3,22 % : écart de 126,9 pb le 7 décembre (132,8 pb le 4).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    },
+    "sondages": [
+      {
+        "institut": "Ipsos BVA",
+        "commanditaire": "Le Monde, CEVIPOF, Fondation Jean Jaurès et Institut Montaigne (avec Cesi École d'ingénieurs)",
+        "terrain_debut": "2026-11-26",
+        "terrain_fin": "2026-12-03",
+        "date": "2026-12-06",
+        "echantillon": 12490,
+        "hypothese": "Hypothèse Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard (Villepin, Riner, Polony, Roussel, Arthaud et Dupont-Aignan aussi testés)",
+        "scores": {
+          "rn": 29.5,
+          "lfi": 17.5,
+          "lr": 3,
+          "ren": 3,
+          "hor": 7.5,
+          "ps": 11,
+          "eco": 2.5,
+          "ne": 13.5,
+          "rec": 3
+        },
+        "source": {
+          "t": "Enquête électorale française, vague 4 (décembre 2026) — Ipsos BVA pour Le Monde, le CEVIPOF, la Fondation Jean Jaurès et l'Institut Montaigne, notice de la Commission des sondages, 6 décembre 2026",
+          "u": "https://www.commission-des-sondages.fr/notices/open/2444"
+        }
+      },
+      {
+        "institut": "Odoxa",
+        "commanditaire": "Public Sénat, la Presse régionale et Le Nouvel Obs",
+        "terrain_debut": "2026-12-02",
+        "terrain_fin": "2026-12-03",
+        "date": "2026-12-08",
+        "echantillon": 1302,
+        "hypothese": "Hypothèse 1, Édouard Philippe et David Lisnard tous deux candidats (sans Attal ni Retailleau ; Riner, Roussel, Arthaud et Dupont-Aignan aussi testés)",
+        "scores": {
+          "rn": 30.5,
+          "lfi": 19.5,
+          "hor": 9,
+          "ps": 11.5,
+          "eco": 2,
+          "ne": 17.5,
+          "rec": 3.5
+        },
+        "source": {
+          "t": "Intentions de vote des Français à l'élection présidentielle 2027, vague de décembre 2026 — Odoxa pour Public Sénat, la Presse régionale et Le Nouvel Obs, rapport de l'institut, 8 décembre 2026",
+          "u": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf"
+        }
+      }
+    ],
+    "europe": {
+      "scrutins": [
+        {
+          "theme": "chine",
+          "assemblee": "PE",
+          "date": "2026-11-26",
+          "numero": "B10-0521/2026 (HowTheyVote id 201490)",
+          "intitule": "Résolution sur la condamnation du militant prodémocratie et ancien député Au Kam San à Macao",
+          "resultat": "Adopté : 469 pour, 9 contre, 87 abstentions",
+          "sens": "pour = dénoncer la condamnation à 12 ans et demi de prison, au titre de la loi de sécurité nationale de Macao, d'un ancien député prodémocratie",
+          "source": {
+            "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 26 novembre 2026)",
+            "u": "https://howtheyvote.eu/votes/201490"
+          },
+          "votes": {
+            "rn": {
+              "position": "abstention",
+              "detail": "0 pour, 0 contre, 26 abstentions, 3 n'ont pas voté"
+            },
+            "lfi": {
+              "position": "pour",
+              "detail": "7 pour, 0 contre, 0 abstention, 2 n'ont pas voté"
+            },
+            "lr": {
+              "position": "pour",
+              "detail": "5 pour, 0 contre, 0 abstention, 1 n'a pas voté"
+            },
+            "ren": {
+              "position": "pour",
+              "detail": "4 pour, 0 contre, 0 abstention, 2 n'ont pas voté"
+            },
+            "hor": {
+              "position": "pour",
+              "detail": "1 pour, 0 contre, 0 abstention, 1 n'a pas voté"
+            },
+            "ps": {
+              "position": "pour",
+              "detail": "8 pour, 0 contre, 0 abstention, 5 n'ont pas voté (Parti socialiste 6 pour ; Place publique 2 pour)"
+            },
+            "eco": {
+              "position": "pour",
+              "detail": "5 pour, 0 contre, 0 abstention"
+            },
+            "rec": {
+              "position": "absent"
+            },
+            "ne": {
+              "position": "absent"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-08",
+    "applique": "2026-12-08",
+    "ajouts": [
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Annonce que le premier budget d'un gouvernement RN réduira de 66 Md€ la « mauvaise dépense publique », après une loi de finances rectificative dès l'été 2027, avec une règle d'or constitutionnelle interdisant de voter un budget qui aggrave la dette ; le RN votera contre le PLF 2027 mais « ne fera pas le choix du désordre » sur la censure.",
+        "source": "https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Les députés RN voteront contre le budget 2027, qu'elle juge « scandaleux », sans s'abstenir ; reste la question de la censure face au 49.3. Elle préfère un mauvais budget à une loi spéciale qui « enfermerait » le président élu en mai. Aucun chiffre.",
+        "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Supprime l'article 80 du PLF, qui éteignait au 1er janvier 2028 la commission de réparation des harkis ; adopté avec l'amendement identique du groupe socialiste, contre l'avis de la commission et du Gouvernement. Aucun montant : l'objet relève que le Gouvernement n'a chiffré aucun rendement.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1277.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "quoi": "Réduit de 65 M€ les crédits d'intervention de Bpifrance (programme 134) ; adopté par scrutin public n° 242 (188 pour, 140 contre), sagesse de la commission et du Gouvernement.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1884.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "quoi": "Réduit de 200 M€ supplémentaires les crédits de paiement de France 2030 (programme 424), en plus des 600 M€ retirés par la commission ; adopté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1887.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "quoi": "Retire 90 M€ à la part individuelle du pass Culture ; adopté par scrutin public n° 243 (182 pour, 155 contre), demandé par le groupe LR. Identique à l'amendement de la commission II-28 rect. et à II-2382 rect. (M. Robin, LR), qui voulait au départ supprimer tout le pass.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2657.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "quoi": "Réduit de 45 M€ les moyens de l'Agence nationale des fréquences (8 M€), d'Atout France (12 M€) et de l'Insee (25 M€), au nom de la commission d'enquête sur les agences ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2384.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "quoi": "Supprime les 39 M€ du Fonds national pour l'emploi pérenne dans le spectacle (FONPEPS) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2387.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lr",
+        "quoi": "Ajoute 50 M€ au fonds postal national de péréquation territoriale de La Poste ; adopté, avec dix amendements identiques dont II-113 rect. quater (Les Indépendants), II-139 rect. et II-2378 rect. (PS).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-104.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Supprime le service civique : −484,7 M€ sur l'action 04 du programme 163 ; rejeté (avis défavorables de la commission et du Gouvernement).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-516.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Réduit de 32,7 M€ les crédits du programme Sport en vue de réinternaliser l'Agence nationale du sport ; rejeté (la commission a fait adopter à la place −6 M€, scrutin n° 245).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-519.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Réduit de 17,2 M€ les crédits de Business France en vue de sa réinternalisation ; rejeté. Même démarche, rejetée aussi, pour Atout France (II-2725, −4,47 M€) et l'Arcep (II-2727, −4,98 M€).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2724.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Baisse d'environ 38 % (−6,1 M€) la contribution française à l'Office franco-allemand pour la jeunesse ; rejeté. Rejetés aussi : FDVA −5 M€ (II-532) et CNAJEP −0,2 M€ (II-531).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-528.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Ramène le programme 224 (soutien du ministère de la Culture) à son niveau du PLF 2024 : −13,7 M€ de crédits de paiement ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-323.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rn",
+        "quoi": "Crée un fonds souverain français placé sous l'égide de la Caisse des dépôts, doté de 50 M€ de frais de démarrage, gagés sur le programme 134 ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2723.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "quoi": "Réduit de 600 M€ les crédits de paiement de France 2030 (programme 424) ; adopté, rendu identique à l'amendement de la commission II-1 (l'exposé initial parlait de 750 M€). Rattachement prudent à Horizons.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1375.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "quoi": "Baisse de 5 % les crédits de la mission Économie, soit 175 M€ ; rejeté. Rattachement prudent à Horizons.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2845.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "quoi": "Baisse de 5 % les crédits de la mission Culture, soit 182,46 M€ ; retiré en séance. Rattachement prudent à Horizons.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2754.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "hor",
+        "quoi": "Ramène l'objectif du service civique à 100 000 jeunes par an : −67 M€ en 2027 (126 M€ en 2028, selon la Cour des comptes) ; rejeté. Le même jour, II-2753 (−5 % sur le Sport, −62,6 M€) a été retiré.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1373.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ren",
+        "quoi": "Ouvre 398 M€ de crédits de paiement sur le programme 425 de France 2030 (deeptech, start-up) pour compenser la baisse prévue par le PLF, par transfert entre programmes ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-244.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ren",
+        "quoi": "Rétablit les 9 M€ de dotation des pôles de compétitivité ; adopté, identique à II-95 rect. bis (UC), II-175 rect. quater (LR) et d'autres.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-246.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "quoi": "Ajoute 125 M€ à la mission d'aménagement du territoire de La Poste ; rejeté. LFI (II-2636, Gabriel Amard) demandait 300 M€, rejeté aussi.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1132.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "quoi": "Rétablit 250 M€ de crédits de décarbonation de l'industrie, au niveau de 2026 (le PLF les divise par deux) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2810.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "quoi": "Ajoute 30 M€ pour la robotique terrestre (programme 146) ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2761.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "ps",
+        "quoi": "Ajoute 10 M€ au fonds incitatif et partenarial pour le patrimoine (petites communes) ; adopté. Les variantes RN (II-319, 20 M€ ; II-329, 15 M€) ont été rejetées.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2455.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "eco",
+        "quoi": "Ajoute 100 M€ à l'aide militaire à l'Ukraine (action 13 « Soutien à l'effort de défense de pays tiers », programme 146) ; rejeté à main levée. L'amendement voisin II-2415 rect. (UC, 30 M€) a été rejeté aussi.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2826.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "eco",
+        "quoi": "Annule la baisse des crédits du service civique et finance un complément d'indemnité de 200 €/mois pour les volontaires à l'étranger : 14 M€ ; rejeté.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2743.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "lfi",
+        "quoi": "Crée un fonds de 80 M€ pour la reprise d'entreprises par leurs salariés, avec une garantie sur leurs prêts personnels ; rejeté (le PS proposait 20 M€ avec II-2815 rect., rejeté aussi).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2640.html"
+      },
+      {
+        "europe": "scrutin",
+        "date": "2026-11-26",
+        "quoi": "Résolution sur la condamnation du militant prodémocratie et ancien député Au Kam San à Macao",
+        "source": "https://howtheyvote.eu/votes/201490"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ren.statutCandidature",
+        "avant": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+        "apres": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; juge une primaire « assez compliqué[e] » et espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026)",
+        "source": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+      },
+      {
+        "quoi": "parties.ne.statutCandidature",
+        "avant": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
+        "apres": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour",
+        "source": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/presidentielle-2027-guillaume-kasbarian-depute-d-eure-et-loir-annonce-soutenir-david-lisnard-3461672.html"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.57,
+        "apres": 4.49,
+        "source": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-07"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 132.8,
+        "apres": 126.9,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "parties.sondages.Ipsos BVA",
+        "avant": {
+          "rn": 33.5,
+          "lfi": 17,
+          "lr": 7.5,
+          "ren": 4,
+          "hor": 13,
+          "ps": 13,
+          "eco": 3.5,
+          "rec": 4.5
+        },
+        "apres": {
+          "rn": 29.5,
+          "lfi": 17.5,
+          "lr": 3,
+          "ren": 3,
+          "hor": 7.5,
+          "ps": 11,
+          "eco": 2.5,
+          "ne": 13.5,
+          "rec": 3
+        },
+        "source": "https://www.commission-des-sondages.fr/notices/open/2444"
+      },
+      {
+        "quoi": "parties.sondages.Odoxa",
+        "avant": {
+          "rn": 37,
+          "lfi": 18,
+          "lr": 6.5,
+          "hor": 17,
+          "ps": 9.5,
+          "eco": 3,
+          "rec": 4.5
+        },
+        "apres": {
+          "rn": 30.5,
+          "lfi": 19.5,
+          "hor": 9,
+          "ps": 11.5,
+          "eco": 2,
+          "ne": 17.5,
+          "rec": 3.5
+        },
+        "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf"
+      }
+    ]
+  }
+}

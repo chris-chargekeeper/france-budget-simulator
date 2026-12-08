@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-07",
+ "citation": "quipaie2027.fr, données au 2026-12-08",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 1.8,
   "derive": 0.7,
-  "tauxMarche": 4.57,
+  "tauxMarche": 4.49,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
   "deficit2032": 7.3,
-  "dette2032": 139.4,
+  "dette2032": 139.2,
   "trajectoire": [
    {
     "annee": 2025,
@@ -39,33 +39,33 @@
    },
    {
     "annee": 2027,
-    "deficitPct": 6.4,
+    "deficitPct": 6.3,
     "dettePct": 122.8
    },
    {
     "annee": 2028,
-    "deficitPct": 6.5,
-    "dettePct": 125.7
+    "deficitPct": 6.4,
+    "dettePct": 125.6
    },
    {
     "annee": 2029,
-    "deficitPct": 6.7,
-    "dettePct": 128.9
+    "deficitPct": 6.6,
+    "dettePct": 128.8
    },
    {
     "annee": 2030,
-    "deficitPct": 6.9,
-    "dettePct": 132.3
+    "deficitPct": 6.8,
+    "dettePct": 132.2
    },
    {
     "annee": 2031,
-    "deficitPct": 7.1,
-    "dettePct": 135.8
+    "deficitPct": 7,
+    "dettePct": 135.6
    },
    {
     "annee": 2032,
     "deficitPct": 7.3,
-    "dettePct": 139.4
+    "dettePct": 139.2
    }
   ]
  },
@@ -84,10 +84,10 @@
     "revendique": 140,
     "detaille": 82.4
    },
-   "deficit2032": 7.2,
-   "dette2032": 139,
-   "deficit2032Promesses": 5.9,
-   "dette2032Promesses": 133.9,
+   "deficit2032": 7.1,
+   "dette2032": 138.8,
+   "deficit2032Promesses": 5.8,
+   "dette2032Promesses": 133.6,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -103,33 +103,33 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.5,
+     "deficitPct": 6.4,
      "dettePct": 122.9
     },
     {
      "annee": 2028,
-     "deficitPct": 6.5,
-     "dettePct": 126
+     "deficitPct": 6.4,
+     "dettePct": 125.9
     },
     {
      "annee": 2029,
-     "deficitPct": 6.6,
-     "dettePct": 129.2
+     "deficitPct": 6.5,
+     "dettePct": 129.1
     },
     {
      "annee": 2030,
-     "deficitPct": 6.8,
-     "dettePct": 132.3
+     "deficitPct": 6.7,
+     "dettePct": 132.1
     },
     {
      "annee": 2031,
-     "deficitPct": 7,
-     "dettePct": 135.5
+     "deficitPct": 6.9,
+     "dettePct": 135.3
     },
     {
      "annee": 2032,
-     "deficitPct": 7.2,
-     "dettePct": 139
+     "deficitPct": 7.1,
+     "dettePct": 138.8
     }
    ],
    "effets2032": {
@@ -826,9 +826,9 @@
      "chine": {
       "distant": 3,
       "proche": 0,
-      "abstention": 2,
+      "abstention": 3,
       "partage": 1,
-      "total": 6,
+      "total": 7,
       "assembleeNationale": false
      }
     }
@@ -848,10 +848,10 @@
     "revendique": 106.4,
     "detaille": 106.4
    },
-   "deficit2032": 9.8,
-   "dette2032": 147.9,
+   "deficit2032": 9.7,
+   "dette2032": 147.6,
    "deficit2032Promesses": 8.1,
-   "dette2032Promesses": 141.6,
+   "dette2032Promesses": 141.3,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -873,27 +873,27 @@
     {
      "annee": 2028,
      "deficitPct": 7.3,
-     "dettePct": 125.2
+     "dettePct": 125.1
     },
     {
      "annee": 2029,
      "deficitPct": 8.1,
-     "dettePct": 130.1
+     "dettePct": 130
     },
     {
      "annee": 2030,
-     "deficitPct": 8.8,
-     "dettePct": 135.8
+     "deficitPct": 8.7,
+     "dettePct": 135.7
     },
     {
      "annee": 2031,
-     "deficitPct": 9.3,
-     "dettePct": 141.7
+     "deficitPct": 9.2,
+     "dettePct": 141.5
     },
     {
      "annee": 2032,
-     "deficitPct": 9.8,
-     "dettePct": 147.9
+     "deficitPct": 9.7,
+     "dettePct": 147.6
     }
    ],
    "effets2032": {
@@ -1906,11 +1906,11 @@
       "assembleeNationale": true
      },
      "chine": {
-      "distant": 1,
+      "distant": 2,
       "proche": 3,
       "abstention": 1,
       "partage": 0,
-      "total": 5,
+      "total": 6,
       "assembleeNationale": false
      }
     }
@@ -1931,9 +1931,9 @@
     "detaille": 133.5
    },
    "deficit2032": 6.5,
-   "dette2032": 137.3,
-   "deficit2032Promesses": 5.5,
-   "dette2032Promesses": 133.8,
+   "dette2032": 137.1,
+   "deficit2032Promesses": 5.4,
+   "dette2032Promesses": 133.5,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -1960,22 +1960,22 @@
     {
      "annee": 2029,
      "deficitPct": 6.3,
-     "dettePct": 128.9
+     "dettePct": 128.8
     },
     {
      "annee": 2030,
-     "deficitPct": 6.4,
-     "dettePct": 131.7
+     "deficitPct": 6.3,
+     "dettePct": 131.5
     },
     {
      "annee": 2031,
      "deficitPct": 6.4,
-     "dettePct": 134.5
+     "dettePct": 134.3
     },
     {
      "annee": 2032,
      "deficitPct": 6.5,
-     "dettePct": 137.3
+     "dettePct": 137.1
     }
    ],
    "effets2032": {
@@ -2566,11 +2566,11 @@
       "assembleeNationale": true
      },
      "chine": {
-      "distant": 6,
+      "distant": 7,
       "proche": 0,
       "abstention": 0,
       "partage": 0,
-      "total": 6,
+      "total": 7,
       "assembleeNationale": false
      }
     }
@@ -2582,7 +2582,7 @@
    "parti": "Renaissance",
    "sigle": "REN",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026)",
+   "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; juge une primaire « assez compliqué[e] » et espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "150 Md€ d'économies sur le quinquennat",
@@ -2590,10 +2590,10 @@
     "revendique": 150,
     "detaille": 27
    },
-   "deficit2032": 6.6,
-   "dette2032": 136.5,
-   "deficit2032Promesses": 6.3,
-   "dette2032Promesses": 135.2,
+   "deficit2032": 6.5,
+   "dette2032": 136.2,
+   "deficit2032Promesses": 6.2,
+   "dette2032Promesses": 134.9,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2609,8 +2609,8 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.2,
-     "dettePct": 123.1
+     "deficitPct": 6.1,
+     "dettePct": 123
     },
     {
      "annee": 2028,
@@ -2619,23 +2619,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.2,
-     "dettePct": 128.2
+     "deficitPct": 6.1,
+     "dettePct": 128.1
     },
     {
      "annee": 2030,
-     "deficitPct": 6.3,
-     "dettePct": 130.9
+     "deficitPct": 6.2,
+     "dettePct": 130.7
     },
     {
      "annee": 2031,
      "deficitPct": 6.4,
-     "dettePct": 133.6
+     "dettePct": 133.4
     },
     {
      "annee": 2032,
-     "deficitPct": 6.6,
-     "dettePct": 136.5
+     "deficitPct": 6.5,
+     "dettePct": 136.2
     }
    ],
    "effets2032": {
@@ -2805,6 +2805,10 @@
     {
      "t": "« Jusqu'à Noël pour décider » : Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier — LCP, 2 décembre 2026",
      "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+    },
+    {
+     "t": "Grand oral des candidats à la présidentielle sur la liberté d'informer — Public Sénat, direct du 7 décembre 2026",
+     "u": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-gabriel-attal.html",
@@ -3200,11 +3204,11 @@
       "assembleeNationale": true
      },
      "chine": {
-      "distant": 6,
+      "distant": 7,
       "proche": 0,
       "abstention": 0,
       "partage": 0,
-      "total": 6,
+      "total": 7,
       "assembleeNationale": false
      }
     }
@@ -3224,10 +3228,10 @@
     "revendique": 150,
     "detaille": null
    },
-   "deficit2032": 7.2,
-   "dette2032": 140.6,
+   "deficit2032": 7.1,
+   "dette2032": 140.3,
    "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 137.7,
+   "dette2032Promesses": 137.5,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -3253,23 +3257,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.9,
-     "dettePct": 130.9
+     "deficitPct": 6.8,
+     "dettePct": 130.8
     },
     {
      "annee": 2030,
      "deficitPct": 6.9,
-     "dettePct": 134
+     "dettePct": 133.8
     },
     {
      "annee": 2031,
      "deficitPct": 7,
-     "dettePct": 137.2
+     "dettePct": 137
     },
     {
      "annee": 2032,
-     "deficitPct": 7.2,
-     "dettePct": 140.6
+     "deficitPct": 7.1,
+     "dettePct": 140.3
     }
    ],
    "effets2032": {
@@ -3901,11 +3905,11 @@
       "assembleeNationale": true
      },
      "chine": {
-      "distant": 5,
+      "distant": 6,
       "proche": 0,
       "abstention": 0,
       "partage": 1,
-      "total": 6,
+      "total": 7,
       "assembleeNationale": false
      }
     }
@@ -3925,10 +3929,10 @@
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.4,
-   "dette2032": 139.2,
-   "deficit2032Promesses": 7.1,
-   "dette2032Promesses": 137.6,
+   "deficit2032": 7.3,
+   "dette2032": 138.9,
+   "deficit2032Promesses": 7,
+   "dette2032Promesses": 137.4,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -3950,27 +3954,27 @@
     {
      "annee": 2028,
      "deficitPct": 6.3,
-     "dettePct": 125.4
+     "dettePct": 125.3
     },
     {
      "annee": 2029,
      "deficitPct": 6.6,
-     "dettePct": 128.4
+     "dettePct": 128.3
     },
     {
      "annee": 2030,
-     "deficitPct": 6.9,
-     "dettePct": 131.8
+     "deficitPct": 6.8,
+     "dettePct": 131.7
     },
     {
      "annee": 2031,
-     "deficitPct": 7.2,
-     "dettePct": 135.4
+     "deficitPct": 7.1,
+     "dettePct": 135.2
     },
     {
      "annee": 2032,
-     "deficitPct": 7.4,
-     "dettePct": 139.2
+     "deficitPct": 7.3,
+     "dettePct": 138.9
     }
    ],
    "effets2032": {
@@ -3985,7 +3989,7 @@
      "centre": -134000,
      "fourchette": [
       -297000,
-      24000
+      23000
      ]
     },
     "chomagePts": {
@@ -4586,11 +4590,11 @@
       "assembleeNationale": true
      },
      "chine": {
-      "distant": 6,
+      "distant": 7,
       "proche": 0,
       "abstention": 0,
       "partage": 0,
-      "total": 6,
+      "total": 7,
       "assembleeNationale": false
      }
     }
@@ -4610,10 +4614,10 @@
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.6,
-   "dette2032": 139.9,
-   "deficit2032Promesses": 7.5,
-   "dette2032Promesses": 139.4,
+   "deficit2032": 7.5,
+   "dette2032": 139.6,
+   "deficit2032Promesses": 7.4,
+   "dette2032Promesses": 139.1,
    "effetNet2032": -10.5,
    "effetNet2032Promesses": -6.6,
    "trajectoire": [
@@ -4634,28 +4638,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
+     "deficitPct": 6.3,
      "dettePct": 125.2
     },
     {
      "annee": 2029,
      "deficitPct": 6.7,
-     "dettePct": 128.4
+     "dettePct": 128.3
     },
     {
      "annee": 2030,
-     "deficitPct": 7.1,
-     "dettePct": 132.1
+     "deficitPct": 7,
+     "dettePct": 131.9
     },
     {
      "annee": 2031,
      "deficitPct": 7.3,
-     "dettePct": 135.9
+     "dettePct": 135.7
     },
     {
      "annee": 2032,
-     "deficitPct": 7.6,
-     "dettePct": 139.9
+     "deficitPct": 7.5,
+     "dettePct": 139.6
     }
    ],
    "effets2032": {
@@ -5263,11 +5267,11 @@
       "assembleeNationale": true
      },
      "chine": {
-      "distant": 6,
+      "distant": 7,
       "proche": 0,
       "abstention": 0,
       "partage": 0,
-      "total": 6,
+      "total": 7,
       "assembleeNationale": false
      }
     }
@@ -5283,14 +5287,14 @@
    "statutChiffrage": "ia",
    "annonce": {
     "titre": "Un budget calculé, pas promis",
-    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 7,0 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,9 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7,
-   "dette2032": 137.7,
-   "deficit2032Promesses": 7,
-   "dette2032Promesses": 137.7,
+   "deficit2032": 6.9,
+   "dette2032": 137.5,
+   "deficit2032Promesses": 6.9,
+   "dette2032Promesses": 137.5,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -5306,7 +5310,7 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.2,
+     "deficitPct": 6.1,
      "dettePct": 122.7
     },
     {
@@ -5316,23 +5320,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.4,
-     "dettePct": 128.1
+     "deficitPct": 6.3,
+     "dettePct": 128
     },
     {
      "annee": 2030,
-     "deficitPct": 6.6,
-     "dettePct": 131.2
+     "deficitPct": 6.5,
+     "dettePct": 131
     },
     {
      "annee": 2031,
-     "deficitPct": 6.8,
-     "dettePct": 134.4
+     "deficitPct": 6.7,
+     "dettePct": 134.2
     },
     {
      "annee": 2032,
-     "deficitPct": 7,
-     "dettePct": 137.7
+     "deficitPct": 6.9,
+     "dettePct": 137.5
     }
    ],
    "effets2032": {
@@ -5608,7 +5612,7 @@
    "parti": "Nouvelle Énergie",
    "sigle": "NE",
    "horsCourse": false,
-   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; 16 % au premier tour chez Toluna Harris Interactive (2-3 décembre 2026, +5 points)",
+   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "200 Md€ d'économies d'ici 2032",
@@ -5616,10 +5620,10 @@
     "revendique": 200,
     "detaille": 2.5
    },
-   "deficit2032": 6.5,
-   "dette2032": 137,
-   "deficit2032Promesses": 6.5,
-   "dette2032Promesses": 136.9,
+   "deficit2032": 6.4,
+   "dette2032": 136.8,
+   "deficit2032Promesses": 6.4,
+   "dette2032Promesses": 136.6,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5636,32 +5640,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.4,
-     "dettePct": 123.2
+     "dettePct": 123.1
     },
     {
      "annee": 2028,
      "deficitPct": 6.3,
-     "dettePct": 126.3
+     "dettePct": 126.2
     },
     {
      "annee": 2029,
-     "deficitPct": 6.3,
-     "dettePct": 129.1
+     "deficitPct": 6.2,
+     "dettePct": 129
     },
     {
      "annee": 2030,
      "deficitPct": 6.3,
-     "dettePct": 131.6
+     "dettePct": 131.5
     },
     {
      "annee": 2031,
-     "deficitPct": 6.4,
-     "dettePct": 134.3
+     "deficitPct": 6.3,
+     "dettePct": 134.1
     },
     {
      "annee": 2032,
-     "deficitPct": 6.5,
-     "dettePct": 137
+     "deficitPct": 6.4,
+     "dettePct": 136.8
     }
    ],
    "effets2032": {
@@ -5883,6 +5887,10 @@
     {
      "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
      "u": "https://www.commission-des-sondages.fr/notices/open/2443"
+    },
+    {
+     "t": "Présidentielle 2027 : Guillaume Kasbarian, député d'Eure-et-Loir, annonce soutenir David Lisnard — France 3 Centre-Val de Loire avec l'AFP, 6 décembre 2026",
+     "u": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/presidentielle-2027-guillaume-kasbarian-depute-d-eure-et-loir-annonce-soutenir-david-lisnard-3461672.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-david-lisnard.html",
@@ -6255,9 +6263,9 @@
     "detaille": 90
    },
    "deficit2032": 6.3,
-   "dette2032": 136.3,
-   "deficit2032Promesses": 5.1,
-   "dette2032Promesses": 131.6,
+   "dette2032": 136,
+   "deficit2032Promesses": 5,
+   "dette2032Promesses": 131.4,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6274,32 +6282,32 @@
     {
      "annee": 2027,
      "deficitPct": 6.2,
-     "dettePct": 123
+     "dettePct": 122.9
     },
     {
      "annee": 2028,
      "deficitPct": 6.1,
-     "dettePct": 125.7
+     "dettePct": 125.6
     },
     {
      "annee": 2029,
      "deficitPct": 6.1,
-     "dettePct": 128.4
+     "dettePct": 128.3
     },
     {
      "annee": 2030,
-     "deficitPct": 6.2,
-     "dettePct": 131
+     "deficitPct": 6.1,
+     "dettePct": 130.9
     },
     {
      "annee": 2031,
-     "deficitPct": 6.3,
-     "dettePct": 133.6
+     "deficitPct": 6.2,
+     "dettePct": 133.4
     },
     {
      "annee": 2032,
      "deficitPct": 6.3,
-     "dettePct": 136.3
+     "dettePct": 136
     }
    ],
    "effets2032": {
@@ -6826,7 +6834,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {
@@ -7718,6 +7726,31 @@
       "lfi": "pour",
       "lr": "pour",
       "ren": "partage",
+      "hor": "pour",
+      "ps": "pour",
+      "eco": "pour",
+      "ne": "absent",
+      "rec": "absent"
+     }
+    },
+    {
+     "theme": "chine",
+     "date": "2026-11-26",
+     "assemblee": "PE",
+     "numero": "B10-0521/2026 (HowTheyVote id 201490)",
+     "intitule": "Résolution sur la condamnation du militant prodémocratie et ancien député Au Kam San à Macao",
+     "sens": "pour = dénoncer la condamnation à 12 ans et demi de prison, au titre de la loi de sécurité nationale de Macao, d'un ancien député prodémocratie",
+     "sensPour": "distance",
+     "resultat": "Adopté : 469 pour, 9 contre, 87 abstentions",
+     "source": {
+      "t": "HowTheyVote.eu (d'après le procès-verbal des votes par appel nominal du Parlement européen du 26 novembre 2026)",
+      "u": "https://howtheyvote.eu/votes/201490"
+     },
+     "positions": {
+      "rn": "abstention",
+      "lfi": "pour",
+      "lr": "pour",
+      "ren": "pour",
       "hor": "pour",
       "ps": "pour",
       "eco": "pour",
