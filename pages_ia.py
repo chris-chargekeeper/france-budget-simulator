@@ -47,6 +47,34 @@ def cle_statut(c):
     return s
 
 
+SOLIDITE_DEF = ("Solidité du budget annoncé : un repère sur ce qui, dans le budget annoncé, se vérifie (le détail, "
+                "l'écart aux chiffrages indépendants, l'ampleur), pas sur ses choix ni sur leur faisabilité juridique. "
+                "Trois critères notés de 1 à 4, mêmes seuils pour tous ; moyenne de 3 ou plus : solide, de 2 ou plus : "
+                "fragile, sinon très fragile ; sans total annoncé : très fragile.")
+
+
+def solidite_lignes(c):
+    """Les phrases du repère de solidité, comme la page les affiche."""
+    so, a = c.get("solidite"), c.get("annonce") or {}
+    if not so:
+        return []
+    out, entier = [], lambda v: md(int(v + 0.5), 0)   # arrondi au plus proche, comme la page
+    for k in so["criteres"]:
+        if k["id"] == "detail":
+            t = ("aucun total annoncé, rien à vérifier" if so["sansTotal"]
+                 else f"{k['valeur']} % du total annoncé ({entier(a['revendique'])}) est rattaché à des mesures précises")
+        elif k["id"] == "ecart":
+            t = ("aucun total annoncé, rien à confronter" if so["sansTotal"]
+                 else "le parti chiffre lui-même moins de 5 Md€ de ses mesures, rien à confronter" if k["valeur"] is None
+                 else f"sur les {entier(k['chiffre'])} de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de "
+                      f"{k['valeur']} % de celui que donnent les chiffrages indépendants")
+        else:
+            t = (f"le total annoncé représente {nf(k['valeur'])} % du PIB en 2032" if k.get("duTotal")
+                 else f"ses mesures déplacent {nf(k['valeur'])} % du PIB en 2032")
+        out.append(f"{k['lab']} : {k['note']}/4 — {t}")
+    return out
+
+
 SENS = {"dep-": "économie", "dep+": "dépense nouvelle", "rec+": "recette nouvelle", "rec-": "baisse d'impôt"}
 
 
@@ -219,6 +247,14 @@ def resume_candidat(c, R, jour):
     return s
 
 
+def solidite_html(c):
+    if not c.get("solidite"):
+        return ""
+    li = "".join(f"<li>{e(t)}</li>" for t in solidite_lignes(c))
+    return (f"\n    <h2>Solidité du budget annoncé : {e(c['solidite']['lab'].lower())}</h2>"
+            f"\n    <ul>{li}</ul>\n    <p class=\"src\">{e(SOLIDITE_DEF)}</p>")
+
+
 def page_candidat(c, R, jour):
     url = f"{SITE}/{page_de(c)}"
     if c["horsCourse"]:
@@ -240,7 +276,7 @@ def page_candidat(c, R, jour):
       <div><dt>Effet net des mesures en 2032</dt><dd>{mdsg(c['effetNet2032'])}</dd><small>par an, sur le solde public (chiffrages indépendants)</small></div>
       <div><dt>Avec les chiffres du parti</dt><dd>{nf(c['deficit2032Promesses'])} %</dd><small>de déficit en 2032 · effet net annoncé {mdsg(c['effetNet2032Promesses'])}</small></div>
     </dl>
-    <p class="src">Statut : {e(STATUT.get(cle_statut(c), c['statutChiffrage']))}.</p>
+    <p class="src">Statut : {e(STATUT.get(cle_statut(c), c['statutChiffrage']))}.</p>{solidite_html(c)}
   </section>"""]
     a = c.get("annonce") or {}
     if a.get("titre") or a.get("texte"):
@@ -321,7 +357,8 @@ def page_comparatif(R, jour):
         f"<td class=\"n\">{nf(c['deficit2032'])} %</td><td class=\"n\">{nf(c['dette2032'])} %</td>"
         f"<td class=\"n\">{mdsg(c['effetNet2032'])}</td><td class=\"n\">{nf(c['deficit2032Promesses'])} %</td>"
         f"<td class=\"n\">{sg(c['effets2032']['emplois']['centre'], 0)}</td>"
-        f"<td>{'total sans détail' if cle_statut(c) == 'total' else 'reconstitué' if c['statutChiffrage'] == 'reconstitution' else 'en partie chiffré' if c['statutChiffrage'] == 'partiel' else 'chiffré'}</td></tr>"
+        f"<td>{'total sans détail' if cle_statut(c) == 'total' else 'reconstitué' if c['statutChiffrage'] == 'reconstitution' else 'en partie chiffré' if c['statutChiffrage'] == 'partiel' else 'chiffré'}</td>"
+        f"<td>{e(c['solidite']['lab']) if c.get('solidite') else ''}</td></tr>"
         for c in sorted(course, key=lambda c: c["candidat"].split()[-1]))
     ia = next((c for c in R["candidats"] if c["horsCourse"]), None)
     ia_txt = (f"<p>Pour repère, le <a href=\"/{page_de(ia)}\">budget apolitique calculé par une IA</a> "
@@ -332,10 +369,10 @@ def page_comparatif(R, jour):
   <section class="carte">
     <p class="resume">Selon le simulateur quipaie2027.fr (données au {jour}), avec les chiffrages indépendants, le déficit public de la France en 2032 irait de {nf(ordre[0]['deficit2032'])} % du PIB ({e(ordre[0]['candidat'])}) à {nf(ordre[-1]['deficit2032'])} % ({e(ordre[-1]['candidat'])}), contre {nf(base['deficit2032'])} % si rien ne change. Aucun programme ne ramène le déficit sous 3 % du PIB en 2032, le seuil demandé par l'Union européenne, si l'on retient les chiffrages indépendants.</p>
     <div class="table"><table>
-      <thead><tr><th>Candidat</th><th class="n">Déficit 2032</th><th class="n">Dette 2032</th><th class="n">Effet net</th><th class="n">Déficit, chiffres du parti</th><th class="n">Emplois</th><th>Chiffrage</th></tr></thead>
-      <tbody><tr><td><b>Si rien ne change</b></td><td class="n">{nf(base['deficit2032'])} %</td><td class="n">{nf(base['dette2032'])} %</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td></td></tr>{lignes}</tbody>
+      <thead><tr><th>Candidat</th><th class="n">Déficit 2032</th><th class="n">Dette 2032</th><th class="n">Effet net</th><th class="n">Déficit, chiffres du parti</th><th class="n">Emplois</th><th>Chiffrage</th><th>Solidité</th></tr></thead>
+      <tbody><tr><td><b>Si rien ne change</b></td><td class="n">{nf(base['deficit2032'])} %</td><td class="n">{nf(base['dette2032'])} %</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td></td><td></td></tr>{lignes}</tbody>
     </table></div>
-    <p class="src">Déficit et dette en % du PIB. Effet net : effet des mesures sur le solde public en 2032, en Md€ par an (positif : améliore le solde). Emplois : écart avec « si rien ne change » en 2032. Candidats par ordre alphabétique.</p>
+    <p class="src">Déficit et dette en % du PIB. Effet net : effet des mesures sur le solde public en 2032, en Md€ par an (positif : améliore le solde). Emplois : écart avec « si rien ne change » en 2032. Candidats par ordre alphabétique. {e(SOLIDITE_DEF)}</p>
     {ia_txt}
   </section>
 {comparatif_europe_html(R, R['europeUkraine']) if R.get('europeUkraine') else ''}
@@ -375,6 +412,8 @@ def llms_full(R, jour):
                 f"Page : {SITE}/{page_de(c)}", "",
                 resume_candidat(c, R, jour), "",
                 f"- Statut : {STATUT.get(cle_statut(c), c['statutChiffrage'])}"]
+        if c.get("solidite"):
+            out.append(f"- Solidité du budget annoncé : {c['solidite']['lab'].lower()} ({'; '.join(solidite_lignes(c))})")
         if c["statutCandidature"]:
             out.append(f"- Candidature : {c['statutCandidature']}")
         a = c.get("annonce") or {}

@@ -162,6 +162,34 @@
      ]
     }
    },
+   "solidite": {
+    "niveau": "fragile",
+    "lab": "Fragile",
+    "moyenne": 2.3,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 3,
+      "valeur": 59
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 2,
+      "valeur": 37,
+      "chiffre": 118
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 2,
+      "valeur": 3.9,
+      "duTotal": true
+     }
+    ]
+   },
    "mesures": [
     {
      "id": "retr62",
@@ -925,6 +953,34 @@
       0.9
      ]
     }
+   },
+   "solidite": {
+    "niveau": "fragile",
+    "lab": "Fragile",
+    "moyenne": 2.3,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 4,
+      "valeur": 100
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 2,
+      "valeur": 34,
+      "chiffre": 165.2
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 1,
+      "valeur": 4.9,
+      "duTotal": false
+     }
+    ]
    },
    "mesures": [
     {
@@ -2008,6 +2064,34 @@
      ]
     }
    },
+   "solidite": {
+    "niveau": "fragile",
+    "lab": "Fragile",
+    "moyenne": 2,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 3,
+      "valeur": 68
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 2,
+      "valeur": 34,
+      "chiffre": 106.5
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 1,
+      "valeur": 5.5,
+      "duTotal": true
+     }
+    ]
+   },
    "mesures": [
     {
      "id": "effectifs400",
@@ -2672,6 +2756,34 @@
      ]
     }
    },
+   "solidite": {
+    "niveau": "fragile",
+    "lab": "Fragile",
+    "moyenne": 2.3,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 1,
+      "valeur": 18
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 2,
+      "valeur": 45,
+      "chiffre": 20
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 4,
+      "valeur": 1.1,
+      "duTotal": false
+     }
+    ]
+   },
    "mesures": [
     {
      "id": "blanche",
@@ -3309,6 +3421,34 @@
       0.09
      ]
     }
+   },
+   "solidite": {
+    "niveau": "fragile",
+    "lab": "Fragile",
+    "moyenne": 2.3,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 2,
+      "valeur": 33
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 3,
+      "valeur": 25,
+      "chiffre": 100
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 2,
+      "valeur": 4.3,
+      "duTotal": false
+     }
+    ]
    },
    "mesures": [
     {
@@ -4015,6 +4155,34 @@
      ]
     }
    },
+   "solidite": {
+    "niveau": "tresFragile",
+    "lab": "Très fragile",
+    "moyenne": 2,
+    "sansTotal": true,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 1,
+      "valeur": null
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 1,
+      "valeur": null,
+      "chiffre": 35
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 4,
+      "valeur": 1.6,
+      "duTotal": false
+     }
+    ]
+   },
    "mesures": [
     {
      "id": "niches",
@@ -4700,6 +4868,34 @@
      ]
     }
    },
+   "solidite": {
+    "niveau": "tresFragile",
+    "lab": "Très fragile",
+    "moyenne": 1.7,
+    "sansTotal": true,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 1,
+      "valeur": null
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 1,
+      "valeur": null,
+      "chiffre": 17.8
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 3,
+      "valeur": 2,
+      "duTotal": false
+     }
+    ]
+   },
    "mesures": [
     {
      "id": "ecolo",
@@ -5377,6 +5573,7 @@
      ]
     }
    },
+   "solidite": null,
    "mesures": [
     {
      "id": "csgbaisse",
@@ -5705,6 +5902,34 @@
       -0.05
      ]
     }
+   },
+   "solidite": {
+    "niveau": "tresFragile",
+    "lab": "Très fragile",
+    "moyenne": 1,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 1,
+      "valeur": 1
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 1,
+      "valeur": null,
+      "chiffre": 2.5
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 1,
+      "valeur": 5.6,
+      "duTotal": true
+     }
+    ]
    },
    "mesures": [
     {
@@ -6347,6 +6572,34 @@
       -0.01
      ]
     }
+   },
+   "solidite": {
+    "niveau": "tresFragile",
+    "lab": "Très fragile",
+    "moyenne": 1.7,
+    "sansTotal": false,
+    "criteres": [
+     {
+      "id": "detail",
+      "lab": "Détail du total annoncé",
+      "note": 2,
+      "valeur": 32
+     },
+     {
+      "id": "ecart",
+      "lab": "Écart aux chiffrages indépendants",
+      "note": 2,
+      "valeur": 48,
+      "chiffre": 90
+     },
+     {
+      "id": "ampleur",
+      "lab": "Ampleur du changement",
+      "note": 1,
+      "valeur": 7.9,
+      "duTotal": true
+     }
+    ]
    },
    "mesures": [
     {

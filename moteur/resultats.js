@@ -12,6 +12,8 @@ const D = {baseline: lire('baseline'), measures: lire('measures'), macro: lire('
 const PARTIS = lire('parties').parties.filter(p => !p.retire), CTX = lire('contexte').indicateurs;
 const {creerPage, hypotheses} = require('./page.js');
 const {creerMoteur} = require('./projection.js');
+const Solidite = require('./solidite.js');
+const ASSISES = lire('assises').assises || {};
 
 const P = hypotheses(D, CTX);
 const PAGE = creerPage(D), MOTEUR = creerMoteur(D);
@@ -56,6 +58,7 @@ function candidat(p) {
       chomagePts: {centre: r1(c.chomage), fourchette: f.chomage.map(r1)},
       tauxEtatPts: {centre: r2(c.rMkt), fourchette: f.rMkt.map(r2)},
     },
+    solidite: p.horsCourse ? null : Solidite.evaluer(p, M, ASSISES, PAGE.amountAt, PAGE.run, P),
     mesures, sources: p.sources || [],
   };
 }
