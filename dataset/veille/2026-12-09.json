@@ -1,0 +1,484 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 9 déc. 2026 : Le Pen (abattement des retraités, banques), Maréchal (4 Vérités), Knafo (succession), Retailleau (TF1) ; Sénat 8 déc. (PLF 2027, Recherche-Enseignement supérieur, Médias, Anciens combattants, articles 63-75) ; statuts Philippe et Retailleau. Interviews du 9 au matin laissées à la relève de demain.",
+    "releve": "2026-12-09",
+    "annonces": [
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du RN à la présidentielle, présidente du groupe RN à l'Assemblée",
+        "media": "Message sur X, mardi 8 décembre au soir, après le 49.3 sur le PLFSS (rapporté par LCP et TF1info)",
+        "quoi": "Annonce deux amendements au PLF 2027 : « rétablir totalement » l'abattement de 10 % des retraités que le Gouvernement plafonne à 1 000 € (contre 4 439 €), mesure qu'elle chiffre à 3,7 Md€ de hausse d'impôts et 600 000 retraités entrant dans l'impôt, et garantir qu'aucun retraité non imposable en 2026 ne le devienne en 2027. Revendique aussi l'indexation des retraites, « soit plus de 4 milliards d'euros ». Accuse LR et les soutiens de Lisnard de vouloir supprimer l'abattement (6 à 8 Md€ selon elle).",
+        "verbatim": "Cette décision représentera une hausse d’impôts de 3,7 milliards d’euros et élargira l’impôt sur le revenu à 600 000 retraités qui n’en payaient pas",
+        "mesure": null,
+        "montant": 3.7,
+        "type": "recette",
+        "source": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le montant de 3,7 Md€ est son chiffrage du plafonnement gouvernemental, donc le coût de son amendement par rapport au PLF, pas une ligne du contre-budget RN. Le matin même sur LCI, Jean-Philippe Tanguy, interrogé sur un relèvement du plafond par Marine Le Pen élue, répondait seulement « Elle décidera » (TF1info, direct du 8 déc.). Non vérifié dans le contre-budget de 70-71,5 Md€. Les 6 à 8 Md€ prêtés à LR et à Lisnard sont une attaque, pas un chiffre de ces partis."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du RN à la présidentielle",
+        "media": "Vidéo sur ses réseaux sociaux (rapportée par RTL et TF1info)",
+        "quoi": "Programme bancaire : gratuité par la loi, après six mois de concertation, d'un compte avec carte à autorisation systématique, des retraits, virements et prélèvements ; interdiction des frais abusifs sur incidents mineurs ; amendes de 100 à 200 % des frais indûment facturés ; rémunération obligatoire des comptes courants ; LEP proposé automatiquement ; petits découverts jusqu'à 200 € rétablis ; prestations et retraites versées le 1er du mois. Le RN chiffre le gain à « 100 à 200 euros par famille » et par an ; aucun coût budgétaire annoncé.",
+        "verbatim": "Chaque mois, ce sont des millions d'honnêtes gens qui doivent payer des frais exorbitants pour un simple incident bancaire sans aucun rapport avec le préjudice réel",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.rtl.fr/actu/politique/des-millions-d-honnetes-gens-doivent-payer-des-frais-exorbitants-ce-que-marine-le-pen-veut-imposer-aux-banques-si-elle-est-elue-7900705161",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure de régulation sans coût public annoncé ; le gain de 100 à 200 € par famille est un chiffre du RN rapporté par RTL (« Selon le RN »), pas une citation directe de la candidate. Le versement des prestations au 1er du mois peut avoir un effet de trésorerie non chiffré."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "qui": "Marion Maréchal",
+        "fonction": "Eurodéputée, présidente d'Identité-Libertés, soutien de Marine Le Pen",
+        "media": "France 2, « Les 4 Vérités »",
+        "quoi": "Répond à Volodymyr Zelensky, inquiet d'une victoire de Marine Le Pen (7 déc.) : la France ne peut plus « s'engager par dizaines de milliards » d'aide financière à l'Ukraine ; Marine Le Pen accepterait de poursuivre l'aide matérielle, militaire et la formation. Cite le prêt européen de 90 Md€ et un possible prêt de 45 Md€ supplémentaires. Aucune position nouvelle.",
+        "verbatim": "sur la question financière stricto sensu, en effet, il fallait mettre les choses sur la table, et qu'on ne pouvait plus s'engager par dizaines de milliards",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html",
+        "verifie": true,
+        "contredit": "non",
+        "ecart": null
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "qui": "Bruno Retailleau",
+        "fonction": "Candidat LR à la présidentielle",
+        "media": "TF1, « Bonjour ! La Matinale TF1 » (Alba Ventura)",
+        "quoi": "Juge que le budget 2027 « ne sera pas appliqué puisque les candidats ont préparé un budget rectificatif » ; dénonce « une capitulation » dans les annonces de Lecornu pour lycéens et étudiants, dont des milliers de postes à l'université, sans chiffrer. Réclame un candidat unique de la droite et du centre en janvier ou février.",
+        "verbatim": "Ce budget ne sera pas voté et ne sera pas appliqué puisque les candidats ont préparé un budget rectificatif",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-budget-2027-securite-sociale-etat-retraites-lycees-sebastien-lecornu-se-dit-pret-a-prendre-ses-responsabilites-49-3-les-dernieres-informations-mardi-8-decembre-2480522.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun contenu chiffré du « budget rectificatif » LR n'a été donné dans l'interview."
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rec",
+        "qui": "Sarah Knafo",
+        "fonction": "Eurodéputée Reconquête",
+        "media": "BFMTV, lundi 7 décembre au soir",
+        "quoi": "Veut abolir les droits de succession, par « position de principe et de morale » (droit de propriété), sans les restreindre à la ligne directe et sans montant.",
+        "verbatim": "Le jour où vous allez mourir (...), l'État va venir taper à la porte de vos enfants et dire 'maintenant, vous devez nous donner la moitié de ce que vos parents ont construit'",
+        "mesure": "succ",
+        "montant": null,
+        "type": "recette",
+        "source": "https://www.bfmtv.com/economie/patrimoine/succession/un-sujet-moral-sarah-knafo-veut-abolir-les-droits-de-succession-qui-touchent-au-droit-de-propriete_AV-202612070967.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Éric Zemmour (Europe 1, 26 nov. 2026) limitait la suppression à la ligne directe, pour 8 Md€ ; Knafo parle d'abolir les droits de succession sans restriction. Le 21 novembre, Zemmour avait lui aussi promis une suppression sans restriction."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "qui": "Aymeric Durox (premier signataire), avec Edwige Diaz, présidente du groupe UNT, et les sénateurs du groupe",
+        "fonction": "Sénateur, groupe Union nationale pour les territoires (rattaché RN)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-527 (mission Recherche et enseignement supérieur) : réduire de 1,1 Md€ la subvention aux universités, en contrepartie d'une hausse des frais de scolarité des étudiants extracommunautaires (hors conventions interétatiques), mesure que l'objet attribue au contre-budget RN 2027. Rejeté le 8 déc. (avis défavorables de la commission et du Gouvernement). Cosigné par la présidente du groupe, mais Aymeric Durox n'est pas porte-parole du RN.",
+        "verbatim": "Le Rassemblement National propose, dans son contre‑budget pour 2027, de relever les frais de scolarité des étudiants étrangers extracommunautaires […] pour une économie de 1,1 milliard d'euros.",
+        "mesure": null,
+        "montant": 1.1,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-527.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le montant de 1,1 Md€ est celui que l'amendement attribue au contre-budget RN ; parties.json n'isole pas cette mesure (rubrique immigration à 29 Md€ en année pleine), la comparaison n'est donc pas possible dans la base."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "qui": "Aymeric Durox (premier signataire), avec Edwige Diaz, présidente du groupe UNT, et les sénateurs du groupe",
+        "fonction": "Sénateur, groupe Union nationale pour les territoires (rattaché RN)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-529 : déplacer 1,8 Md€ des formations supérieures (programme 150) vers la recherche (+1 Md€ recherche pluridisciplinaire, +0,4 Md€ spatial, +0,4 Md€ énergie), soit les 1,8 Md€ d'investissement supplémentaire que l'objet attribue au contre-budget RN. Solde nul pour l'État, la recevabilité imposant de gager sur la mission. Rejeté le 8 déc.",
+        "verbatim": "Cet amendement vise à donner à la recherche publique les moyens que le contre‑budget du Rassemblement National pour 2027 lui consacre, soit 1,8 milliard d'euros d'investissement supplémentaire",
+        "mesure": null,
+        "montant": 1.8,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-529.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le montant (1,8 Md€) est celui que l'objet attribue au contre-budget RN 2027 ; non isolé dans parties.json. L'amendement lui-même est à solde nul (redéploiement)."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "qui": "Pauline Martin (première signataire), avec Mathieu Darnaud, président du groupe LR au Sénat, Jean-François Husson, etc.",
+        "fonction": "Sénatrice, groupe Les Républicains",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-1889 : baisser de 100 M€ les subventions de quatre opérateurs de recherche à forte trésorerie (CNES 35 M€, Inserm 25 M€, INRAE 25 M€, IRD 15 M€). Rejeté le 8 déc. (avis défavorable du Gouvernement). Cosigné par le président du groupe LR.",
+        "verbatim": "Le présent amendement propose une minoration de 100 millions d'euros des subventions pour charges de service public versées à plusieurs grands opérateurs de recherche",
+        "mesure": null,
+        "montant": 0.1,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1889.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Ponction ponctuelle sur la trésorerie des opérateurs, qui ne correspond à aucune ligne chiffrée du programme LR (les agences, à 7,5 Md€, couvrent des suppressions d'organismes)."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "qui": "Alexis Robin (premier signataire), avec Mme Quentin, Albéric de Montgolfier et d'autres",
+        "fonction": "Sénateur rattaché au groupe Les Républicains (sans fonction de porte-parole)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2385 : réduire de 152 M€ le programme 172, dont 150 M€ pour l'Agence nationale de la recherche, en s'appuyant sur le rapport de la Cour des comptes du 8 oct. 2026. Rejeté le 8 déc. N'engage pas le parti.",
+        "verbatim": "Le présent amendement propose de minorer de 152 millions d'euros […] les crédits du programme 172",
+        "mesure": null,
+        "montant": 0.152,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2385.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure absente du programme LR chiffré (fiches du 12 oct. 2026)."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "qui": "Alexis Robin (premier signataire), avec Mme Quentin, Albéric de Montgolfier et d'autres",
+        "fonction": "Sénateur rattaché au groupe Les Républicains (sans fonction de porte-parole)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement d'appel II-2383 (compte spécial Avances à l'audiovisuel public) : réduire de 1,248 Md€ les crédits de l'audiovisuel public (France Télévisions −1,1447 Md€, Radio France −103,3 M€), l'objet précisant que l'économie ne serait pas entièrement réalisable dès 2027. Rejeté le 8 déc. N'engage pas le parti.",
+        "verbatim": "Le présent amendement d'appel vise à réduire de 1,248 milliard d'euros les crédits consacrés à l'audiovisuel public",
+        "mesure": null,
+        "montant": 1.248,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2383.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucune ligne audiovisuel public dans le programme LR chiffré en base ; il s'agit d'un amendement d'appel."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "qui": "Jean-François Husson",
+        "fonction": "Rapporteur général de la commission des finances du Sénat, groupe Les Républicains (sous-amendement déposé à titre personnel)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Sous-amendement II-2966 à l'amendement II-2943 du Gouvernement (article 63, plafonds d'emplois de l'État) : −3 895 ETPT par rapport au Gouvernement, soit −2 064 ETPT par rapport au PLF, par une baisse de 1,5 % des plafonds hors Armées, Éducation nationale, Intérieur et Justice. Adopté le 8 déc. contre l'avis du Gouvernement. Aucun montant en euros n'est énoncé.",
+        "verbatim": "Ce sous‑amendement vise à réduire de 3 895 équivalents temps plein travaillé (ETPT) les plafonds d’emploi des ministères par rapport à l’amendement II‑2943 du Gouvernement",
+        "mesure": null,
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2966.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de montant en euros ; le programme LR (400 000 départs non remplacés, 25 Md€ en 2032) n'est pas comparable à un plafond annuel d'ETPT."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "eco",
+        "qui": "Mathilde Ollivier (première signataire) et les sénateurs du groupe Écologiste – Solidarité et Territoires",
+        "fonction": "Sénatrice, groupe GEST",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2901, présenté comme amendement du groupe : ajouter 700 M€ aux bourses sur critères sociaux, gagés sur la recherche spatiale (solde nul, contrainte de recevabilité). Rejeté le 8 déc. Ni la première signataire ni les cosignataires ne sont porte-parole de parti.",
+        "verbatim": "Le présent amendement du groupe Écologiste – Solidarité et Territoires vise à abonder de 700 millions d'euros les crédits consacrés aux bourses sur critères sociaux",
+        "mesure": null,
+        "montant": 0.7,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2901.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de chiffrage présidentiel écologiste pour les bourses dans parties.json."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "eco",
+        "qui": "Marc Péré (premier signataire) et les sénateurs du groupe GEST",
+        "fonction": "Sénateur, groupe GEST",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2716 : +110 M€ au CNES (programme 193), gagés sur le programme 172 (solde nul). Rejeté le 8 déc. N'engage pas le parti.",
+        "verbatim": "Cet amendement vise à abonder de 110 millions d'euros le programme 193 « Recherche spatiale » pour renforcer le CNES",
+        "mesure": null,
+        "montant": 0.11,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2716.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure absente du programme écologiste chiffré en base."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "eco",
+        "qui": "Yannick Jadot (premier signataire) et les sénateurs du groupe GEST",
+        "fonction": "Sénateur, groupe GEST",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-1258, présenté comme amendement du groupe : supprimer l'article 74 du PLF qui gèle en 2027 les paramètres des aides personnelles au logement. Rejeté dans la nuit du 8 au 9 déc. L'amendement ne donne pas de montant (l'amendement socialiste II-2651 évalue le gel à 101 M€).",
+        "verbatim": "Cet amendement du groupe Écologiste Solidarité et Territoires vise à supprimer le gel des aides personnelles au logement prévu à l'article 74.",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1258.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de montant dans l'amendement ; mesure absente du programme écologiste chiffré en base."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "qui": "Yan Chantrel (premier signataire), avec Patrick Kanner, président du groupe SER, et les sénateurs du groupe",
+        "fonction": "Sénateur, groupe Socialiste, Écologiste et Républicain",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2470 : financer la réforme des bourses sur critères sociaux par 340 M€ (programme 231 Vie étudiante), gagés sur le programme 172 (solde nul). Rejeté le 8 déc. Cosigné par le président du groupe.",
+        "verbatim": "Cet amendement vise à financer, par une enveloppe de 340 millions d'euros, la réforme des bourses sur critères sociaux",
+        "mesure": null,
+        "montant": 0.34,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2470.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Les bourses ne sont pas isolées dans le contre-budget PS en base (22 Md€ de dépenses nouvelles au total)."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "qui": "Yan Chantrel (premier signataire), avec Patrick Kanner, président du groupe SER, et les sénateurs du groupe",
+        "fonction": "Sénateur, groupe SER",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2472 : 200 M€ pour compenser aux universités la hausse de la cotisation employeur au CAS Pensions, gagés sur quatre programmes de recherche (solde nul). Rejeté le 8 déc.",
+        "verbatim": "Le présent amendement vise à garantir une compensation intégrale, au bénéfice des universités, du coût du relèvement du taux de contribution employeur au CAS Pensions, à hauteur de 200 M €",
+        "mesure": null,
+        "montant": 0.2,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2472.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure non isolée dans le contre-budget PS en base."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "qui": "Rémi Féraud (premier signataire), avec Patrick Kanner, président du groupe SER, et d'autres",
+        "fonction": "Sénateur, groupe SER",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2651 : supprimer le gel des APL prévu par l'article 74 du PLF, un gel dont l'objet évalue l'économie à 101 M€. Rejeté dans la nuit du 8 au 9 déc. Le montant correspond au coût de la suppression du gel.",
+        "verbatim": "générant une économie budgétaire de 101 millions d'euros. Cette économie serait supportée exclusivement par les bénéficiaires des APL",
+        "mesure": null,
+        "montant": 0.101,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2651.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le contre-budget PS en base prévoit des APL indexées et relevées (montant global, non comparable)."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "qui": "Patrick Kanner (premier signataire), avec Rachid Temal et les sénateurs du groupe",
+        "fonction": "Président du groupe Socialiste, Écologiste et Républicain au Sénat",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2913 (mission Anciens combattants) : +10,06 M€ pour revaloriser le point de pension militaire d'invalidité (PMI). Adopté le 8 déc. avec les avis favorables de la commission et du Gouvernement, en même temps que l'amendement identique II-2932 du groupe UNT et celui de la commission des affaires étrangères (II-2887).",
+        "verbatim": "Cet amendement du groupe Socialiste, Écologiste et Républicain vise à revaloriser le point de pension militaire d'invalidité (PMI)",
+        "mesure": null,
+        "montant": 0.01,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2913.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure absente du contre-budget PS en base."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "qui": "Christopher Szczurek et les membres du groupe Union nationale pour les territoires",
+        "fonction": "Sénateur, groupe UNT (rattaché RN)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-2932, déposé au nom de tout le groupe : +10,06 M€ pour revaloriser le point PMI (allocation de reconnaissance du combattant et pension militaire d'invalidité), identique à l'amendement II-2913 du groupe socialiste. Adopté le 8 déc.",
+        "verbatim": "Cet amendement affecte 10 062 767 d'euros à une revalorisation exceptionnelle du point PMI",
+        "mesure": null,
+        "montant": 0.01,
+        "type": "depense",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2932.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure non isolée dans le programme RN en base."
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "hor",
+        "qui": "Frédéric Duché et les membres du groupe Les Indépendants – République et Territoires",
+        "fonction": "Sénateur, groupe LIRT (rattachement prudent à Horizons : le groupe n'est pas un groupe du parti)",
+        "media": "Sénat, séance publique (PLF 2027, seconde partie)",
+        "quoi": "Amendement II-1367 (article 63), déposé au nom du groupe : appliquer dès 2027 le non-remplacement d'un fonctionnaire sur deux partant à la retraite, en ramenant le plafond d'emplois de l'État de 2 032 750 à 1 999 425 ETPT (−33 325), hors Armées, Intérieur, Justice et Affaires étrangères. Rejeté le 8 déc. Aucun montant en euros n'est énoncé. Le rattachement à Horizons est prudent : Les Indépendants n'engagent pas Édouard Philippe.",
+        "verbatim": "Le présent amendement vise à engager, dès 2027, une politique de maîtrise des effectifs de l'État reposant sur le principe du non‑remplacement d'un fonctionnaire sur deux partant à la retraite.",
+        "mesure": null,
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1367.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de montant ; Horizons n'a pas chiffré ses effectifs poste par poste (le scénario effectifs250 est une reconstitution du simulateur)."
+      }
+    ],
+    "partis": {
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)",
+        "source": {
+          "t": "Présidentielle 2027 : « On a perdu du temps », déplore Édouard Philippe — franceinfo, direct du 8 déc. 2026",
+          "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
+        }
+      },
+      "lr": {
+        "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), à laquelle Philippe reste opposé ; « Il faut que l'on soit un seul candidat au premier tour. Très rapidement, en janvier ou février. Sinon, c'est l'élimination » (TF1, 8 décembre 2026)",
+        "source": {
+          "t": "Budget de la Sécu, premier 49.3, motions de censure… Le résumé du mardi 8 décembre — TF1info",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-budget-2027-securite-sociale-etat-retraites-lycees-sebastien-lecornu-se-dit-pret-a-prendre-ses-responsabilites-49-3-les-dernieres-informations-mardi-8-decembre-2480522.html"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-09",
+    "applique": "2026-12-09",
+    "ajouts": [
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "quoi": "Annonce deux amendements au PLF 2027 : « rétablir totalement » l'abattement de 10 % des retraités que le Gouvernement plafonne à 1 000 € (contre 4 439 €), mesure qu'elle chiffre à 3,7 Md€ de hausse d'impôts et 600 000 retraités entrant dans l'impôt, et garantir qu'aucun retraité non imposable en 2026 ne le devienne en 2027. Revendique aussi l'indexation des retraites, « soit plus de 4 milliards d'euros ». Accuse LR et les soutiens de Lisnard de vouloir supprimer l'abattement (6 à 8 Md€ selon elle).",
+        "source": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "quoi": "Programme bancaire : gratuité par la loi, après six mois de concertation, d'un compte avec carte à autorisation systématique, des retraits, virements et prélèvements ; interdiction des frais abusifs sur incidents mineurs ; amendes de 100 à 200 % des frais indûment facturés ; rémunération obligatoire des comptes courants ; LEP proposé automatiquement ; petits découverts jusqu'à 200 € rétablis ; prestations et retraites versées le 1er du mois. Le RN chiffre le gain à « 100 à 200 euros par famille » et par an ; aucun coût budgétaire annoncé.",
+        "source": "https://www.rtl.fr/actu/politique/des-millions-d-honnetes-gens-doivent-payer-des-frais-exorbitants-ce-que-marine-le-pen-veut-imposer-aux-banques-si-elle-est-elue-7900705161"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "quoi": "Répond à Volodymyr Zelensky, inquiet d'une victoire de Marine Le Pen (7 déc.) : la France ne peut plus « s'engager par dizaines de milliards » d'aide financière à l'Ukraine ; Marine Le Pen accepterait de poursuivre l'aide matérielle, militaire et la formation. Cite le prêt européen de 90 Md€ et un possible prêt de 45 Md€ supplémentaires. Aucune position nouvelle.",
+        "source": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "quoi": "Juge que le budget 2027 « ne sera pas appliqué puisque les candidats ont préparé un budget rectificatif » ; dénonce « une capitulation » dans les annonces de Lecornu pour lycéens et étudiants, dont des milliers de postes à l'université, sans chiffrer. Réclame un candidat unique de la droite et du centre en janvier ou février.",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-budget-2027-securite-sociale-etat-retraites-lycees-sebastien-lecornu-se-dit-pret-a-prendre-ses-responsabilites-49-3-les-dernieres-informations-mardi-8-decembre-2480522.html"
+      },
+      {
+        "date": "2026-12-07",
+        "parti": "rec",
+        "quoi": "Veut abolir les droits de succession, par « position de principe et de morale » (droit de propriété), sans les restreindre à la ligne directe et sans montant.",
+        "source": "https://www.bfmtv.com/economie/patrimoine/succession/un-sujet-moral-sarah-knafo-veut-abolir-les-droits-de-succession-qui-touchent-au-droit-de-propriete_AV-202612070967.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "quoi": "Amendement II-527 (mission Recherche et enseignement supérieur) : réduire de 1,1 Md€ la subvention aux universités, en contrepartie d'une hausse des frais de scolarité des étudiants extracommunautaires (hors conventions interétatiques), mesure que l'objet attribue au contre-budget RN 2027. Rejeté le 8 déc. (avis défavorables de la commission et du Gouvernement). Cosigné par la présidente du groupe, mais Aymeric Durox n'est pas porte-parole du RN.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-527.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "quoi": "Amendement II-529 : déplacer 1,8 Md€ des formations supérieures (programme 150) vers la recherche (+1 Md€ recherche pluridisciplinaire, +0,4 Md€ spatial, +0,4 Md€ énergie), soit les 1,8 Md€ d'investissement supplémentaire que l'objet attribue au contre-budget RN. Solde nul pour l'État, la recevabilité imposant de gager sur la mission. Rejeté le 8 déc.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-529.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "quoi": "Amendement II-1889 : baisser de 100 M€ les subventions de quatre opérateurs de recherche à forte trésorerie (CNES 35 M€, Inserm 25 M€, INRAE 25 M€, IRD 15 M€). Rejeté le 8 déc. (avis défavorable du Gouvernement). Cosigné par le président du groupe LR.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1889.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "quoi": "Amendement II-2385 : réduire de 152 M€ le programme 172, dont 150 M€ pour l'Agence nationale de la recherche, en s'appuyant sur le rapport de la Cour des comptes du 8 oct. 2026. Rejeté le 8 déc. N'engage pas le parti.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2385.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "quoi": "Amendement d'appel II-2383 (compte spécial Avances à l'audiovisuel public) : réduire de 1,248 Md€ les crédits de l'audiovisuel public (France Télévisions −1,1447 Md€, Radio France −103,3 M€), l'objet précisant que l'économie ne serait pas entièrement réalisable dès 2027. Rejeté le 8 déc. N'engage pas le parti.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2383.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "lr",
+        "quoi": "Sous-amendement II-2966 à l'amendement II-2943 du Gouvernement (article 63, plafonds d'emplois de l'État) : −3 895 ETPT par rapport au Gouvernement, soit −2 064 ETPT par rapport au PLF, par une baisse de 1,5 % des plafonds hors Armées, Éducation nationale, Intérieur et Justice. Adopté le 8 déc. contre l'avis du Gouvernement. Aucun montant en euros n'est énoncé.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2966.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "eco",
+        "quoi": "Amendement II-2901, présenté comme amendement du groupe : ajouter 700 M€ aux bourses sur critères sociaux, gagés sur la recherche spatiale (solde nul, contrainte de recevabilité). Rejeté le 8 déc. Ni la première signataire ni les cosignataires ne sont porte-parole de parti.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2901.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "eco",
+        "quoi": "Amendement II-2716 : +110 M€ au CNES (programme 193), gagés sur le programme 172 (solde nul). Rejeté le 8 déc. N'engage pas le parti.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2716.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "eco",
+        "quoi": "Amendement II-1258, présenté comme amendement du groupe : supprimer l'article 74 du PLF qui gèle en 2027 les paramètres des aides personnelles au logement. Rejeté dans la nuit du 8 au 9 déc. L'amendement ne donne pas de montant (l'amendement socialiste II-2651 évalue le gel à 101 M€).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1258.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "quoi": "Amendement II-2470 : financer la réforme des bourses sur critères sociaux par 340 M€ (programme 231 Vie étudiante), gagés sur le programme 172 (solde nul). Rejeté le 8 déc. Cosigné par le président du groupe.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2470.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "quoi": "Amendement II-2472 : 200 M€ pour compenser aux universités la hausse de la cotisation employeur au CAS Pensions, gagés sur quatre programmes de recherche (solde nul). Rejeté le 8 déc.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2472.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "quoi": "Amendement II-2651 : supprimer le gel des APL prévu par l'article 74 du PLF, un gel dont l'objet évalue l'économie à 101 M€. Rejeté dans la nuit du 8 au 9 déc. Le montant correspond au coût de la suppression du gel.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2651.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "ps",
+        "quoi": "Amendement II-2913 (mission Anciens combattants) : +10,06 M€ pour revaloriser le point de pension militaire d'invalidité (PMI). Adopté le 8 déc. avec les avis favorables de la commission et du Gouvernement, en même temps que l'amendement identique II-2932 du groupe UNT et celui de la commission des affaires étrangères (II-2887).",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2913.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "rn",
+        "quoi": "Amendement II-2932, déposé au nom de tout le groupe : +10,06 M€ pour revaloriser le point PMI (allocation de reconnaissance du combattant et pension militaire d'invalidité), identique à l'amendement II-2913 du groupe socialiste. Adopté le 8 déc.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2932.html"
+      },
+      {
+        "date": "2026-12-08",
+        "parti": "hor",
+        "quoi": "Amendement II-1367 (article 63), déposé au nom du groupe : appliquer dès 2027 le non-remplacement d'un fonctionnaire sur deux partant à la retraite, en ramenant le plafond d'emplois de l'État de 2 032 750 à 1 999 425 ETPT (−33 325), hors Armées, Intérieur, Justice et Affaires étrangères. Rejeté le 8 déc. Aucun montant en euros n'est énoncé. Le rattachement à Horizons est prudent : Les Indépendants n'engagent pas Édouard Philippe.",
+        "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1367.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais accepte le débat des candidats de la droite et du centre proposé par 187 parlementaires dans La Tribune Dimanche, envisagé le 12 janvier 2027 : « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là » (6 décembre 2026) ; écarte tout retrait : « Je prendrai, comme tous les autres, mes responsabilités le moment venu »",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)",
+        "source": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
+      },
+      {
+        "quoi": "parties.lr.statutCandidature",
+        "avant": "Investi par les militants LR (19 avril 2026) ; propose par lettre à Attal, Philippe et Lisnard une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), Philippe y reste opposé",
+        "apres": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), à laquelle Philippe reste opposé ; « Il faut que l'on soit un seul candidat au premier tour. Très rapidement, en janvier ou février. Sinon, c'est l'élimination » (TF1, 8 décembre 2026)",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-budget-2027-securite-sociale-etat-retraites-lycees-sebastien-lecornu-se-dit-pret-a-prendre-ses-responsabilites-49-3-les-dernieres-informations-mardi-8-decembre-2480522.html"
+      }
+    ]
+  }
+}

@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-08",
+ "citation": "quipaie2027.fr, données au 2026-12-09",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -1922,7 +1922,7 @@
    "parti": "Les Républicains",
    "sigle": "LR",
    "horsCourse": false,
-   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; propose par lettre à Attal, Philippe et Lisnard une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), Philippe y reste opposé",
+   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), à laquelle Philippe reste opposé ; « Il faut que l'on soit un seul candidat au premier tour. Très rapidement, en janvier ou février. Sinon, c'est l'élimination » (TF1, 8 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -2199,6 +2199,10 @@
     {
      "t": "TF1 Info — Bruno Retailleau propose une primaire de la droite et du centre les 31 janvier et 7 février, 11 novembre 2026",
      "u": "https://www.tf1info.fr/politique/elections/presidentielle/le-temps-joue-contre-nous-bruno-retailleau-propose-une-primaire-de-la-droite-et-du-centre-les-31-janvier-et-7-fevrier-2475141.html"
+    },
+    {
+     "t": "Budget de la Sécu, premier 49.3, motions de censure… Le résumé du mardi 8 décembre — TF1info",
+     "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-budget-2027-securite-sociale-etat-retraites-lycees-sebastien-lecornu-se-dit-pret-a-prendre-ses-responsabilites-49-3-les-dernieres-informations-mardi-8-decembre-2480522.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-bruno-retailleau.html",
@@ -3220,7 +3224,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais accepte le débat des candidats de la droite et du centre proposé par 187 parlementaires dans La Tribune Dimanche, envisagé le 12 janvier 2027 : « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là » (6 décembre 2026) ; écarte tout retrait : « Je prendrai, comme tous les autres, mes responsabilités le moment venu »",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -3542,6 +3546,10 @@
     {
      "t": "« Débattons, on a du commun », répond Édouard Philippe à la proposition d'un débat des candidats de la droite et du centre — franceinfo, 6 décembre 2026",
      "u": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html"
+    },
+    {
+     "t": "Présidentielle 2027 : « On a perdu du temps », déplore Édouard Philippe — franceinfo, direct du 8 déc. 2026",
+     "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
