@@ -689,10 +689,10 @@ Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs ce
 
 
 def moteur_js():
-    """Le moteur de projection, inséré tel quel dans la page (moteur/projection.js fait foi)."""
-    js = (ROOT / "moteur" / "projection.js").read_text(encoding="utf-8")
+    """Le moteur de projection et la solidité des budgets, insérés tels quels dans la page (moteur/*.js font foi)."""
+    js = "\n".join((ROOT / "moteur" / f).read_text(encoding="utf-8") for f in ("projection.js", "solidite.js"))
     if "</script" in js:
-        sys.exit("moteur/projection.js contient une balise fermante </script>")
+        sys.exit("moteur/projection.js ou moteur/solidite.js contient une balise fermante </script>")
     return js
 
 

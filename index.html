@@ -1008,6 +1008,17 @@ section{margin-top:56px;scroll-margin-top:76px}
 .score-intro{padding:12px 24px 0;display:grid;gap:8px}
 .si-statut{margin:0;font-size:14px;line-height:1.45;color:var(--ink-2);max-width:75ch}
 .si-tags{display:flex;flex-wrap:wrap;gap:6px}
+.sol{margin-top:6px;display:flex;align-items:baseline;gap:6px;font-size:11.5px;color:var(--ink-2)}
+.sol b{font-weight:700}
+.sol.sol-solide b,.sol-bloc.sol-solide>summary b{color:var(--good)} .sol.sol-fragile b,.sol-bloc.sol-fragile>summary b{color:var(--warn)}
+.sol.sol-tresFragile b,.sol-bloc.sol-tresFragile>summary b{color:var(--critical)}
+.sol-bloc{font-size:13.5px;line-height:1.5;color:var(--ink-2);max-width:75ch;padding:8px 12px;border-radius:8px;
+  background:var(--surface-2);border:1px solid var(--line, color-mix(in srgb,var(--ink) 12%,transparent))}
+.sol-bloc>summary{cursor:pointer;color:var(--ink);list-style:revert}
+.sol-def{margin:6px 0}
+.sol-liste{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.sol-liste li{display:flex;gap:8px}
+.sol-pts{font-size:12px;letter-spacing:1px;white-space:nowrap;color:var(--ink)}
 .si-tag{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;color:var(--ink-2);
   background:color-mix(in srgb,var(--pc) 10%,var(--surface-2));border:1px solid color-mix(in srgb,var(--pc) 25%,transparent)}
 .si-tag-alerte{color:var(--ink);background:color-mix(in srgb,var(--warn) 18%,var(--surface-2));border-color:color-mix(in srgb,var(--warn) 55%,transparent)}
@@ -2405,6 +2416,124 @@ footer{padding-bottom:120px}
   else racine.creerMoteur = creerMoteur;
 })(typeof window !== 'undefined' ? window : globalThis);
 
+/* Solidité du budget annoncé, de quipaie2027.fr : un repère sur ce qui, dans un budget annoncé,
+ * se vérifie, et non un jugement sur ses choix. Les mêmes règles, les mêmes seuils pour tous.
+ *
+ * Trois critères, notés de 1 à 4 :
+ *   - détail : la part du total annoncé rattachée à des mesures précises ;
+ *   - écart : sur les mesures que le parti chiffre lui-même, l'écart entre son chiffre et les
+ *     chiffrages indépendants, en % des montants qu'il chiffre ; moins de 5 Md€ chiffrés, rien
+ *     ne se confronte et la note est la plus basse ;
+ *   - ampleur : ce que le budget annoncé déplace en 2032, en % du PIB (le plus grand du total
+ *     annoncé et des mesures chiffrées) ; au-delà de quelques points, aucun précédent récent
+ *     et des effets mal connus.
+ * Niveau : moyenne des trois notes (3 et plus : solide ; 2 et plus : fragile ; sinon très fragile).
+ * Un candidat qui n'a annoncé aucun total n'offre rien à vérifier : il est classé très fragile.
+ * La faisabilité juridique et politique n'entre pas dans le calcul.
+ *
+ * Inséré tel quel dans la page avec le moteur de projection ; moteur/resultats.js l'utilise aussi.
+ */
+(function (racine) {
+  'use strict';
+
+  const assiseLignes = a => (a.dediees || []).concat(a.partielles || []);
+  const assiseTotal = a => (a && a.complet) ? assiseLignes(a).reduce((s, l) => s + l.v, 0) : null;
+  const assisePlafond = a => (a && a.role === 'perimetre') ? assiseTotal(a) : null;
+
+  /** Le total annoncé confronté aux postes chiffrés, aux bornes publiées et aux crédits du budget. */
+  function auditer(p, M, ASSISES) {
+    const rev = p.annonce.revendique, postes = [];
+    for (const id in p.set) {
+      const e = p.set[id], m = M[id];
+      if (!m || (m.g !== 'dep-' && m.g !== 'rec+')) continue;   /* le total revendiqué ne porte que sur le redressement */
+      const chiffre = rev != null ? e.annonce : m[e.sim || 'mid'];
+      if (chiffre == null) continue;
+      const a = ASSISES[id] || null, pl = assisePlafond(a), tot = assiseTotal(a);
+      const plafond = pl == null ? m.hi : Math.max(m.hi, pl);
+      postes.push({id, m, a, annonce: chiffre, plafond, assise: tot,
+                   borne: pl != null && pl > m.hi ? 'budget' : 'chiffrages',
+                   delta: Math.max(0, chiffre - plafond)});
+    }
+    postes.sort((x, y) => y.delta - x.delta || y.annonce - x.annonce);
+    /* Postes que le parti a chiffrés mais que le catalogue n'a pas : ils sont détaillés,
+       donc pas « jamais détaillés », mais le simulateur ne peut pas les confronter. */
+    const hc = (p.annonce.horsCatalogue && p.annonce.horsCatalogue.v) || 0;
+    const chiffre = postes.reduce((s, x) => s + x.annonce, 0);
+    const horsPlafond = postes.reduce((s, x) => s + x.delta, 0);
+    const nonDetaille = rev == null ? 0 : Math.max(0, rev - chiffre - hc);
+    return {rev, cote: p.annonce.cote, postes, chiffre, horsPlafond, horsCatalogue: hc,
+            nonAnnuel: p.annonce.nonAnnuel || null,
+            nonDetaille,
+            excedent: rev == null ? 0 : Math.max(0, chiffre + hc - rev),
+            tenu: chiffre - horsPlafond,
+            trou: horsPlafond + nonDetaille};
+  }
+
+  const SEUILS = {
+    detail:  [75, 50, 25],      /* % du total rattaché à des mesures : 4 au-dessus du premier seuil */
+    ecart:   [10, 25, 50],      /* % d'écart sur les montants chiffrés par le parti : 4 en dessous du premier */
+    ampleur: [2, 3, 4.5],       /* % du PIB déplacés en 2032 : 4 en dessous du premier */
+  };
+  const NIVEAUX = {solide: 'Solide', fragile: 'Fragile', tresFragile: 'Très fragile'};
+  const audessus = (v, s) => v >= s[0] ? 4 : v >= s[1] ? 3 : v >= s[2] ? 2 : 1;
+  const endessous = (v, s) => v <= s[0] ? 4 : v <= s[1] ? 3 : v <= s[2] ? 2 : 1;
+
+  const MIN_CHIFFRE = 5;   /* Md€ : en dessous, le parti ne chiffre presque rien lui-même */
+
+  /**
+   * audit : auditer(p, …) ;
+   * chiffreParti : somme, en Md€, des montants que le parti donne pour ses mesures (en valeur absolue) ;
+   * ecartMd : écart en Md€, en 2032, entre l'effet de ces mesures à ses chiffres et aux chiffrages indépendants ;
+   * ampleur : % du PIB déplacés en 2032 par le budget annoncé.
+   */
+  function solidite(audit, chiffreParti, ecartMd, ampleur, ampleurDuTotal) {
+    const sansTotal = audit.rev == null;
+    const part = sansTotal ? 0 : Math.min(100, Math.max(0, (audit.rev - audit.nonDetaille) / audit.rev * 100));
+    const peu = chiffreParti < MIN_CHIFFRE;
+    const ecart = peu ? null : Math.abs(ecartMd) / chiffreParti * 100;
+    const criteres = [
+      {id: 'detail', lab: 'Détail du total annoncé', note: sansTotal ? 1 : audessus(part, SEUILS.detail),
+       valeur: sansTotal ? null : Math.round(part)},
+      {id: 'ecart', lab: 'Écart aux chiffrages indépendants', note: sansTotal || peu ? 1 : endessous(ecart, SEUILS.ecart),
+       valeur: sansTotal || peu ? null : Math.round(ecart), chiffre: Math.round(chiffreParti * 10) / 10},
+      {id: 'ampleur', lab: 'Ampleur du changement', note: endessous(ampleur, SEUILS.ampleur),
+       valeur: Math.round(ampleur * 10) / 10, duTotal: !!ampleurDuTotal},
+    ];
+    const moy = criteres.reduce((s, c) => s + c.note, 0) / criteres.length;
+    const niveau = sansTotal ? 'tresFragile' : moy >= 3 ? 'solide' : moy >= 2 ? 'fragile' : 'tresFragile';
+    return {niveau, lab: NIVEAUX[niveau], moyenne: Math.round(moy * 10) / 10, sansTotal, criteres};
+  }
+
+  /**
+   * Le calcul complet pour un parti, avec le moteur de la page : M (mesures par id), ASSISES,
+   * amountAt(m, v, annee, P, actives) et run(P, actives), aux hypothèses P.
+   */
+  function evaluer(p, M, ASSISES, amountAt, run, P) {
+    const ameliore = m => m.g === 'dep-' || m.g === 'rec+';
+    const aR = {}, aP = {};
+    let chiffre = 0;
+    for (const id in p.set) {
+      const e = p.set[id], m = M[id]; if (!m) continue;
+      aR[id] = m[e.sim || 'mid'];
+      aP[id] = e.annonce != null ? e.annonce : aR[id];
+      if (e.annonce != null) chiffre += Math.abs(e.annonce);
+    }
+    let reel = 0, promis = 0, deplace = 0;
+    for (const id in aR) {
+      const m = M[id], sg = ameliore(m) ? 1 : -1, x = amountAt(m, aP[id], 2032, P, aP);
+      reel += sg * amountAt(m, aR[id], 2032, P, aR);
+      promis += sg * x; deplace += x;
+    }
+    const pib = run(P, {}).at(-1).pib, rev = p.annonce.revendique;
+    const total = rev != null && !p.annonce.nonAnnuel ? rev : 0;   /* un total pluriannuel ne se compare pas */
+    return solidite(auditer(p, M, ASSISES), chiffre, promis - reel, Math.max(deplace, total) / pib * 100, total > deplace);
+  }
+
+  const api = {auditer, solidite, evaluer, MIN_CHIFFRE, assiseLignes, assiseTotal, assisePlafond, SEUILS, NIVEAUX};
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else racine.Solidite = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
 </script>
 <script>
 "use strict";
@@ -3091,46 +3220,15 @@ function renderGap(split){
    le trou affiché est un minimum, jamais une estimation haute. */
 const ASSISES = (DATA.assises && DATA.assises.assises) || {};
 const ASSISE_SRC = (DATA.assises && DATA.assises.sources) || {};
-const assiseLignes = a => (a.dediees || []).concat(a.partielles || []);
-/** Somme des crédits cités. null si les lignes ne couvrent pas tout le périmètre :
- *  un total partiel ne se compare à rien. */
-function assiseTotal(a){
-  return (a && a.complet) ? assiseLignes(a).reduce((s, l) => s + l.v, 0) : null;
+/* Les assises et l'audit d'un total annoncé viennent de moteur/solidite.js, partagé avec les pages pour les IA. */
+const {assiseLignes, assiseTotal, assisePlafond} = Solidite;
+const auditer = p => Solidite.auditer(p, M_BY_ID, ASSISES);
+/** Solidité du budget annoncé, aux hypothèses d'ouverture de la page : un repère fixe, que les curseurs ne font pas bouger. */
+const SOLIDITE = {};
+function soliditeDe(p){
+  return SOLIDITE[p.id] || (SOLIDITE[p.id] = Solidite.evaluer(p, M_BY_ID, ASSISES, amountAt, run, state.P));
 }
-/** Ce total plafonne-t-il l'économie ? Seulement quand la mesure supprime la dépense.
- *  Une mesure qui rabote un pourcentage d'une grande masse n'est pas bornée par elle :
- *  la masse salariale de l'État ne dit rien de ce qu'une coupe de 5 % peut rendre. */
-function assisePlafond(a){
-  return (a && a.role === 'perimetre') ? assiseTotal(a) : null;
-}
-
-function auditer(p){
-  const rev = p.annonce.revendique, postes = [];
-  for (const id in p.set){
-    const e = p.set[id], m = M_BY_ID[id];
-    if (!m || (m.g !== 'dep-' && m.g !== 'rec+')) continue;   /* le total revendiqué ne porte que sur le redressement */
-    const chiffre = rev != null ? e.annonce : m[e.sim || 'mid'];
-    if (chiffre == null) continue;
-    const a = ASSISES[id] || null, pl = assisePlafond(a), tot = assiseTotal(a);
-    const plafond = pl == null ? m.hi : Math.max(m.hi, pl);
-    postes.push({id, m, a, annonce:chiffre, plafond, assise:tot,
-                 borne: pl != null && pl > m.hi ? 'budget' : 'chiffrages',
-                 delta: Math.max(0, chiffre - plafond)});
-  }
-  postes.sort((x, y) => y.delta - x.delta || y.annonce - x.annonce);
-  /* Postes que le parti a chiffrés mais que le catalogue n'a pas : ils sont détaillés,
-     donc pas « jamais détaillés », mais le simulateur ne peut pas les confronter. */
-  const hc = (p.annonce.horsCatalogue && p.annonce.horsCatalogue.v) || 0;
-  const chiffre = postes.reduce((s, x) => s + x.annonce, 0);
-  const horsPlafond = postes.reduce((s, x) => s + x.delta, 0);
-  const nonDetaille = rev == null ? 0 : Math.max(0, rev - chiffre - hc);
-  return {rev, cote:p.annonce.cote, postes, chiffre, horsPlafond, horsCatalogue:hc,
-          nonAnnuel: p.annonce.nonAnnuel || null,
-          nonDetaille,
-          excedent:    rev == null ? 0 : Math.max(0, chiffre + hc - rev),
-          tenu: chiffre - horsPlafond,
-          trou: horsPlafond + nonDetaille};
-}
+const POINTS = n => '●'.repeat(n) + '○'.repeat(4 - n);
 
 /** La phrase qui dit, poste par poste, ce que le budget contient face à l'annonce. */
 function trouMotif(x, reconstitution){
@@ -3381,6 +3479,14 @@ function buildCards(){
     if (nA) b.appendChild(el('div','cmp-sub',
       nA + (nA > 1 ? ' annonces' : ' annonce') + (nC ? ' · ' + nC + (nC > 1 ? ' contradictions' : ' contradiction') : '')));
     if (badge) b.appendChild(el('span','badge ' + badge[0], badge[1]));
+    const pp = PARTIES.find(x => x.id === id);
+    if (pp && !pp.horsCourse){
+      const so = soliditeDe(pp), d = el('div','sol sol-' + so.niveau);
+      d.title = "Solidité du budget annoncé : ce qui s'y vérifie, pas si ses choix sont bons";
+      d.appendChild(el('span','sol-k', 'Solidité du budget'));
+      d.appendChild(el('b', null, so.lab));
+      b.appendChild(d);
+    }
     const sd = pollOf(id);
     if (sd){
       const pl = el('div','poll');
@@ -4544,6 +4650,13 @@ impossible à estimer avec précision. Le curseur rend ce désaccord manipulable
 <p><b>La répartition « qui paie » indique qui verse, pas qui supporte.</b> L'incidence économique d'un impôt diffère
 de son redevable légal : la TVA est versée par les entreprises et supportée par les consommateurs, une part des
 cotisations employeurs pèse in fine sur les salaires. Aucun consensus n'existe sur le partage exact.</p>
+<p><b>La solidité du budget annoncé est un repère, pas une note de qualité.</b> Trois critères, notés de 1 à 4 avec les
+mêmes seuils pour tous : la part du total annoncé rattachée à des mesures précises (4 à partir de 75 %, 3 à partir de 50 %,
+2 à partir de 25 %) ; sur les mesures que le parti chiffre lui-même, l'écart entre son chiffre et les chiffrages
+indépendants (4 jusqu'à 10 %, 3 jusqu'à 25 %, 2 jusqu'à 50 % ; moins de 5 Md€ chiffrés, rien ne se confronte et la note
+est 1) ; l'ampleur, en % du PIB déplacés en 2032, le plus grand du total annoncé et des mesures (4 jusqu'à 2 %, 3 jusqu'à
+3 %, 2 jusqu'à 4,5 %). Moyenne de 3 ou plus : solide ; de 2 ou plus : fragile ; sinon très fragile. Un candidat qui n'a
+annoncé aucun total n'offre rien à vérifier : il est classé très fragile. Le repère ne juge ni les choix ni le droit.</p>
 <p><b>La faisabilité juridique et politique est ignorée.</b> Le simulateur additionne des milliards ; il ne dit rien
 du Conseil constitutionnel, du droit européen — réduire unilatéralement la contribution au budget de l'Union n'est
 pas juridiquement possible —, du calendrier parlementaire ni de l'acceptabilité sociale.</p>`;
@@ -5114,6 +5227,42 @@ function ampleur(p){
   return {brut: ampleurBrute(p), mediane: v.length % 2 ? v[k] : (v[k - 1] + v[k]) / 2};
 }
 
+/** Le repère de solidité, critère par critère : replié en mode simplifié. */
+function soliditeBloc(p){
+  const so = soliditeDe(p), a = p.annonce;
+  const det = el('details','sol-bloc sol-' + so.niveau);
+  if (state.adv) det.open = true;
+  const sm = el('summary');
+  sm.appendChild(document.createTextNode('Solidité du budget annoncé : '));
+  sm.appendChild(el('b', null, so.lab));
+  det.appendChild(sm);
+  det.appendChild(el('p','sol-def', "Ce repère dit ce qui, dans le budget annoncé, se vérifie : le détail, l'écart aux "
+    + "chiffrages indépendants, l'ampleur. Il ne dit pas si ses choix sont bons, ni s'ils sont juridiquement possibles. "
+    + "Mêmes règles et mêmes seuils pour tous les candidats."));
+  const txt = {
+    detail: c => so.sansTotal ? "Aucun total annoncé : rien à vérifier, c'est la note la plus basse."
+      : `${c.valeur} % du total annoncé (${md(a.revendique)}) est rattaché à des mesures précises.`,
+    ecart: c => so.sansTotal ? "Aucun total annoncé : rien à confronter."
+      : c.valeur == null ? `Le parti chiffre lui-même moins de ${Solidite.MIN_CHIFFRE} Md€ de ses mesures : rien à confronter.`
+      : `Sur les ${md(c.chiffre)} de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de ${c.valeur} % `
+        + `de celui que donnent les chiffrages indépendants.`,
+    ampleur: c => (c.duTotal
+        ? `Le total annoncé, ${md(a.revendique)}, représente ${nf(c.valeur, 1)} % du PIB en 2032 (les seules mesures `
+          + `détaillées en déplacent moins)`
+        : `Ses mesures déplacent ${nf(c.valeur, 1)} % du PIB en 2032`)
+      + (c.note <= 2 ? " : bien au-delà des changements dont on mesure les effets." : "."),
+  };
+  const ul = el('ul','sol-liste');
+  so.criteres.forEach(c => {
+    const li = el('li');
+    li.appendChild(el('span','sol-pts', POINTS(c.note)));
+    const t = el('span'); t.appendChild(el('b', null, c.lab + ' — ')); t.appendChild(document.createTextNode(txt[c.id](c)));
+    li.appendChild(t); ul.appendChild(li);
+  });
+  det.appendChild(ul);
+  return det;
+}
+
 /** Qui est le candidat, où en est sa candidature, ce que dit son programme : avant les chiffres. */
 function presentation(p){
   const box = el('div','score-intro');
@@ -5133,6 +5282,7 @@ function presentation(p){
   tags.appendChild(el('span','si-tag' + (amp.brut >= SEUIL_AMPLEUR ? ' si-tag-alerte' : ''),
     `Ampleur : ${nf(amp.brut, 1)} % du PIB déplacés en 2032`));
   box.appendChild(tags);
+  box.appendChild(soliditeBloc(p));
   if (amp.brut >= SEUIL_AMPLEUR){
     const al = el('p','si-alerte');
     al.appendChild(el('b', null, "Programme de très grande ampleur. "));
