@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -267,7 +267,7 @@
       "candidat": "Bruno Retailleau",
       "avatar": "h",
       "couleur": "#2E6FB7",
-      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), à laquelle Philippe reste opposé ; « Il faut que l'on soit un seul candidat au premier tour. Très rapidement, en janvier ou février. Sinon, c'est l'élimination » (TF1, 8 décembre 2026)",
+      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -353,6 +353,10 @@
         {
           "t": "Budget de la Sécu, premier 49.3, motions de censure… Le résumé du mardi 8 décembre — TF1info",
           "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-budget-2027-securite-sociale-etat-retraites-lycees-sebastien-lecornu-se-dit-pret-a-prendre-ses-responsabilites-49-3-les-dernieres-informations-mardi-8-decembre-2480522.html"
+        },
+        {
+          "t": "Bruno Retailleau invité de Darius Rochebin sur LCI, « Le Grand Entretien » — TF1info, 9 décembre 2026",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-video-bruno-retailleau-invite-de-darius-rochebin-ce-soir-sur-lci-suivez-le-grand-entretien-du-candidat-lr-2480945.html"
         }
       ]
     },
@@ -363,7 +367,7 @@
       "candidat": "Gabriel Attal",
       "avatar": "h",
       "couleur": "#D9A227",
-      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; juge une primaire « assez compliqué[e] » et espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026)",
+      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026) ; assure ne pas avoir l'intention de se retirer et croit toujours à une primaire de la droite et du centre (franceinfo, 9 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "150 Md€ d'économies sur le quinquennat",
@@ -434,6 +438,10 @@
         {
           "t": "Grand oral des candidats à la présidentielle sur la liberté d'informer — Public Sénat, direct du 7 décembre 2026",
           "u": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+        },
+        {
+          "t": "Le « 8h30 franceinfo » de Gabriel Attal — franceinfo, 9 décembre 2026",
+          "u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html"
         }
       ]
     },
@@ -537,7 +545,7 @@
       "candidat": "Raphaël Glucksmann",
       "avatar": "h",
       "couleur": "#E4557A",
-      "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026)",
+      "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel",
@@ -586,6 +594,10 @@
         {
           "t": "Budget : les socialistes présentent leurs propositions — LCP",
           "u": "https://lcp.fr/actualites/budget-a-l-assemblee-les-socialistes-presentent-leurs-propositions-et-previennent-qu-ils"
+        },
+        {
+          "t": "Direct présidentielle et budget 2027 du mercredi 9 décembre — TF1info",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-securite-sociale-le-rn-ne-votera-pas-les-premieres-motions-de-censure-de-la-gauche-2480777.html"
         }
       ]
     },
@@ -818,7 +830,7 @@
       "candidat": "David Lisnard",
       "avatar": "h",
       "couleur": "#0E7C86",
-      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour",
+      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "200 Md€ d'économies d'ici 2032",
@@ -883,6 +895,10 @@
         {
           "t": "Présidentielle 2027 : Guillaume Kasbarian, député d'Eure-et-Loir, annonce soutenir David Lisnard — France 3 Centre-Val de Loire avec l'AFP, 6 décembre 2026",
           "u": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/presidentielle-2027-guillaume-kasbarian-depute-d-eure-et-loir-annonce-soutenir-david-lisnard-3461672.html"
+        },
+        {
+          "t": "Présidentielle 2027 : David Lisnard veut-il ou non privatiser la Sécurité sociale ? — LCP, 10 décembre 2026",
+          "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
         }
       ],
       "depuis": "2026-10-30"

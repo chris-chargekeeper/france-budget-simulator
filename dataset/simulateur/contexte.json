@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -145,6 +145,11 @@
       "groupe": "marches",
       "historique": [
         {
+          "valeur": 126.9,
+          "date": "2026-12-07",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
+        {
           "valeur": 132.8,
           "date": "2026-12-04",
           "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -255,9 +260,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 126.9,
-      "date": "2026-12-07",
-      "detail": "OAT 10 ans 4,49 %, Bund 3,22 % : écart de 126,9 pb le 7 décembre (132,8 pb le 4).",
+      "valeur": 129.5,
+      "date": "2026-12-09",
+      "detail": "OAT 10 ans 4,47 %, Bund 3,17 % : écart de 129,5 pb le 9 décembre (125,3 pb le 8, 126,9 pb le 7).",
       "source": {
         "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -418,6 +423,11 @@
       "groupe": "finances",
       "historique": [
         {
+          "valeur": 5.1,
+          "date": "2026-11-29",
+          "u": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_238"
+        },
+        {
           "valeur": 5.2,
           "date": "2026-11-20",
           "u": "https://www.senat.fr/cra/s20261120/s20261120_0.html#par_441"
@@ -429,11 +439,11 @@
         }
       ],
       "valeur": 5.1,
-      "date": "2026-11-29",
-      "detail": "Solde public 2027 actualisé par le Gouvernement après les votes du Sénat (amendement A-15 à l'article liminaire du PLF, adopté) : « moins 5,1 % du PIB », contre 5,2 % le 20 novembre et 5,0 % au dépôt. Le ministre dit obsolètes les hypothèses macroéconomiques de septembre et annonce de nouvelles prévisions avant la fin des débats. La Commission européenne prévoit 5,4 % à politique inchangée (17 novembre).",
+      "date": "2026-12-09",
+      "detail": "PLF 2027 adopté par le Sénat le 9 décembre (188 pour, 123 contre) à 5,1 % du PIB « avant actualisation des prévisions » (David Amiel). Le même jour, le Premier ministre confirme des hypothèses révisées (« inflation revue à 2,4 %, croissance à 0,5 % ») et annonce 3 à 4 Md€ d'effort supplémentaire pour tenir la cible de 5 %. La Commission européenne prévoit 5,4 % à politique inchangée (17 novembre).",
       "source": {
-        "t": "Sénat, compte rendu analytique du 29 novembre 2026, PLF 2027, article liminaire (David Amiel)",
-        "u": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_238"
+        "t": "Sénat, compte rendu analytique du 9 décembre 2026, vote sur l'ensemble du PLF 2027 (David Amiel)",
+        "u": "https://www.senat.fr/cra/s20261209/s20261209_mono.html#par_455"
       },
       "bornes": [
         0,

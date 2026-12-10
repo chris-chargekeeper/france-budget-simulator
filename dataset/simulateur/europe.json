@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "criteres": {
   "europe": [
    {
@@ -601,6 +601,14 @@
        "t": "Ukraine : Marine Le Pen revendique un « soutien sans faille » mais veut fermer le robinet financier — LCP, 17 nov. 2026",
        "u": "https://lcp.fr/actualites/ukraine-marine-le-pen-revendique-un-soutien-sans-faille-mais-veut-fermer-le-robinet",
        "d": "2026-11-17"
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "fait": "Dans un entretien au Grand Continent, Marine Le Pen dit vouloir tenir la France « à équidistance » des grandes puissances, « sans dépendre d'aucune », et juge qu'il faut pouvoir parler à la Russie de Vladimir Poutine comme aux États-Unis de Donald Trump et à la Chine de Xi Jinping.",
+      "source": {
+       "t": "Comment Marine Le Pen veut présider la France, entretien — Le Grand Continent, 9 décembre 2026",
+       "u": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
       }
      }
     ]
