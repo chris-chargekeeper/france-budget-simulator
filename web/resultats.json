@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-10",
+ "citation": "quipaie2027.fr, données au 2026-12-11",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -76,7 +76,7 @@
    "parti": "Rassemblement national",
    "sigle": "RN",
    "horsCourse": false,
-   "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+   "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "140 Md€ d'économies",
@@ -376,6 +376,10 @@
     {
      "t": "Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'« il n'y a aucune chance » qu'elle ne soit pas candidate — franceinfo, 2 décembre 2026",
      "u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
+    },
+    {
+     "t": "Direct présidentielle et budget du jeudi 10 décembre 2026 (communiqué de la Cour de cassation) — TF1info",
+     "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-marine-le-pen.html",
@@ -5837,7 +5841,7 @@
    "parti": "Nouvelle Énergie",
    "sigle": "NE",
    "horsCourse": false,
-   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+   "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "200 Md€ d'économies d'ici 2032",
@@ -6148,6 +6152,10 @@
     {
      "t": "Présidentielle 2027 : David Lisnard veut-il ou non privatiser la Sécurité sociale ? — LCP, 10 décembre 2026",
      "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
+    },
+    {
+     "t": "Les séquences à retenir du passage de David Lisnard dans « L'Heure de vérité » sur France 2 — franceinfo, 10 décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-david-lisnard.html",

@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -10,7 +10,7 @@
       "candidat": "Marine Le Pen",
       "avatar": "f",
       "couleur": "#1C3F63",
-      "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+      "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "140 Md€ d'économies",
@@ -89,6 +89,10 @@
         {
           "t": "Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'« il n'y a aucune chance » qu'elle ne soit pas candidate — franceinfo, 2 décembre 2026",
           "u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
+        },
+        {
+          "t": "Direct présidentielle et budget du jeudi 10 décembre 2026 (communiqué de la Cour de cassation) — TF1info",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
         }
       ]
     },
@@ -830,7 +834,7 @@
       "candidat": "David Lisnard",
       "avatar": "h",
       "couleur": "#0E7C86",
-      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+      "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "200 Md€ d'économies d'ici 2032",
@@ -899,6 +903,10 @@
         {
           "t": "Présidentielle 2027 : David Lisnard veut-il ou non privatiser la Sécurité sociale ? — LCP, 10 décembre 2026",
           "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
+        },
+        {
+          "t": "Les séquences à retenir du passage de David Lisnard dans « L'Heure de vérité » sur France 2 — franceinfo, 10 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
         }
       ],
       "depuis": "2026-10-30"
@@ -979,6 +987,54 @@
   },
   "sondages": [
     {
+      "terrain_fin": "2026-12-09",
+      "terrain_debut": "2026-12-07",
+      "scores": {
+        "rn": 31,
+        "lfi": 18,
+        "lr": 2,
+        "ren": 3,
+        "hor": 7,
+        "ps": 10,
+        "eco": 1.5,
+        "ne": 17,
+        "rec": 3
+      },
+      "commanditaire": "LCI et Sud Radio",
+      "hypothese": "Hypothèse « offre élargie », la seule à tester les neuf candidats suivis (Arthaud, Roussel, Villepin, Dupont-Aignan, Polony et Riner aussi testés)",
+      "institut": "Ifop-Fiducial",
+      "echantillon": 1884,
+      "source": {
+        "t": "Les intentions de vote à l'élection présidentielle, notice — Ifop-Fiducial pour LCI et Sud Radio, 10 décembre 2026 (Commission des sondages)",
+        "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "terrain_fin": "2026-12-09",
+      "terrain_debut": "2026-12-08",
+      "scores": {
+        "rn": 34,
+        "lfi": 18,
+        "lr": 3,
+        "ren": 2,
+        "hor": 7,
+        "ps": 12,
+        "eco": 1,
+        "ne": 16,
+        "rec": 3
+      },
+      "commanditaire": "Les Echos et Radio Classique",
+      "hypothese": "Hypothèse 1, Gabriel Attal et Édouard Philippe candidats (Arthaud, Roussel, Villepin, Riner et Dupont-Aignan aussi testés)",
+      "institut": "OpinionWay",
+      "echantillon": 945,
+      "source": {
+        "t": "PrésiTrack2027 par OpinionWay pour Les Echos et Radio Classique, mise à jour du 10 décembre 2026",
+        "u": "https://dviz.factoviz.com/presitrack2027"
+      },
+      "date": "2026-12-10"
+    },
+    {
       "scores": {
         "rn": 31,
         "lfi": 17,
@@ -1047,54 +1103,6 @@
       },
       "commanditaire": "Public Sénat, la Presse régionale et Le Nouvel Obs",
       "terrain_debut": "2026-12-02"
-    },
-    {
-      "source": {
-        "t": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, Baromètre de l'élection présidentielle, vague 8, rapport FD n° 122961, décembre 2026",
-        "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
-      },
-      "commanditaire": "LCI, Le Figaro et Sud Radio",
-      "scores": {
-        "rn": 35,
-        "lfi": 17.5,
-        "lr": 3,
-        "ren": 3.5,
-        "hor": 8,
-        "ps": 8,
-        "eco": 2,
-        "ne": 15,
-        "rec": 2
-      },
-      "hypothese": "Hypothèse avec quatre candidats de la droite et du centre (Attal, Philippe, Retailleau, Lisnard), sans Teddy Riner",
-      "date": "2026-12-01",
-      "terrain_fin": "2026-11-30",
-      "echantillon": 1694,
-      "terrain_debut": "2026-11-27",
-      "institut": "Ifop-Fiducial"
-    },
-    {
-      "commanditaire": "CNews",
-      "institut": "OpinionWay",
-      "terrain_debut": "2026-11-25",
-      "echantillon": 912,
-      "source": {
-        "t": "OpinionWay pour CNews, intentions de vote à la présidentielle 2027, vague 5, notice à la Commission des sondages du 26 novembre 2026",
-        "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424"
-      },
-      "scores": {
-        "rn": 33,
-        "lfi": 16,
-        "ps": 10,
-        "ne": 12,
-        "hor": 8,
-        "ren": 4,
-        "lr": 4,
-        "rec": 3,
-        "eco": 1
-      },
-      "date": "2026-11-26",
-      "terrain_fin": "2026-11-26",
-      "hypothese": "Hypothèse unique : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, Bouamrane, Villepin, Attal, Philippe, Riner, Retailleau, Lisnard, Dupont-Aignan, Zemmour, Le Pen"
     },
     {
       "source": {
@@ -1170,6 +1178,40 @@
     }
   ],
   "sondages_historique": [
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "terrain_fin": "2026-11-26",
+      "scores": {
+        "rn": 33,
+        "lfi": 16,
+        "ps": 10,
+        "ne": 12,
+        "hor": 8,
+        "ren": 4,
+        "lr": 4,
+        "rec": 3,
+        "eco": 1
+      },
+      "u": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424"
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Le Figaro et Sud Radio",
+      "terrain_fin": "2026-11-30",
+      "scores": {
+        "rn": 35,
+        "lfi": 17.5,
+        "lr": 3,
+        "ren": 3.5,
+        "hor": 8,
+        "ps": 8,
+        "eco": 2,
+        "ne": 15,
+        "rec": 2
+      },
+      "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
+    },
     {
       "institut": "Odoxa",
       "commanditaire": "Backbone, Public Sénat, la presse régionale et Le Nouvel Obs",

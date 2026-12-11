@@ -1,0 +1,532 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 11 décembre 2026 : journée du 10 décembre (interviews, messages X, séances de l'Assemblée et du Sénat), sondages Ifop-Fiducial (7-9 déc.) et OpinionWay PrésiTrack (8-9 déc.), écart OAT-Bund au 10 déc.",
+    "releve": "2026-12-11",
+    "annonces": [
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat Nouvelle Énergie à l'élection présidentielle, maire de Cannes",
+        "media": "« L'Heure de vérité », France 2 (cité par le direct du Figaro)",
+        "quoi": "Interrogé sur son projet de faire « basculer 450 000 fonctionnaires des bureaux vers le terrain », fait valoir la possibilité de 30 Md€ d'économies.",
+        "verbatim": "On a une multitude de procédures qui ne servent à rien",
+        "mesure": null,
+        "montant": 30,
+        "type": "economie",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le programme de Nouvelle Énergie n'est pas encore présenté (attendu en janvier 2027) : ni l'horizon ni le détail des 30 Md€ ne sont donnés, et le lien avec les 200 Md€ d'économies revendiqués d'ici 2032 n'est pas précisé. Il s'agit d'un redéploiement de postes, pas de suppressions : non rattaché à la mesure « effectifs »."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat Nouvelle Énergie à l'élection présidentielle, maire de Cannes",
+        "media": "« L'Heure de vérité », France 2 (cité par le direct de TF1info)",
+        "quoi": "Juge qu'une désindexation « partielle et provisoire » des retraites au-dessus de 2 200 euros est « la mesure moins douloureuse » pour faire des économies ; estime que le plafonnement de l'abattement fiscal des retraités « ne peut pas se faire comme ça ».",
+        "verbatim": "c'est un impôt en plus",
+        "mesure": "indexation",
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun rendement énoncé. Dans la ligne du gel des retraites au-delà de 2 200 € qu'il évoquait le 27 octobre 2026, mais le programme n'est pas publié."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat Nouvelle Énergie à l'élection présidentielle, maire de Cannes",
+        "media": "« L'Heure de vérité », France 2 (article de franceinfo)",
+        "quoi": "S'oppose à la suppression de l'abattement fiscal de 10 % des retraités ; selon franceinfo, il préconise de supprimer les droits de succession pour libérer l'épargne des retraités.",
+        "verbatim": "tout le monde doit faire un effort, et les actifs ne doivent pas être les seuls à le faire.",
+        "mesure": "succ",
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "La suppression des droits de succession est rapportée par franceinfo sans citation ni chiffre ; la mesure ne figure pas dans le scénario reconstitué de Nouvelle Énergie et le programme n'est pas publié."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat Nouvelle Énergie à l'élection présidentielle, maire de Cannes",
+        "media": "« L'Heure de vérité », France 2 (article de franceinfo)",
+        "quoi": "Immigration : déchéance de nationalité pour les binationaux récemment naturalisés auteurs de délits graves et répétés ; franceinfo rapporte aussi une limitation des titres de séjour à 100 000 par an, une restriction du regroupement familial et un référendum. Dit vouloir maîtriser les flux « en restant dans l'Union européenne ».",
+        "verbatim": "Je fais exactement comme les sociaux-démocrates au Danemark : avoir la maîtrise de ses flux migratoires en restant dans l'Union européenne",
+        "mesure": "immigration",
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun chiffrage en euros ; le plafond de 100 000 titres est une formule de franceinfo, pas une citation. Programme non publié."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat Nouvelle Énergie à l'élection présidentielle, maire de Cannes",
+        "media": "« L'Heure de vérité », France 2 (article de franceinfo)",
+        "quoi": "Opposé à la censure du Gouvernement sur les textes budgétaires ; défend un contrat de travail unique (fusion CDD-CDI) et la suppression de la carte scolaire en milieu urbain avec un « crédit éducation » par enfant. Refuse le débat du 12 janvier entre candidats de la droite et du centre s'il n'y a pas de vote à la fin.",
+        "verbatim": "Il vaut mieux un mauvais budget que pas de budget, donc pas de censure",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun coût énoncé pour le contrat unique ni pour le crédit éducation ; programme non publié."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "qui": "Charles Alloncle",
+        "fonction": "Député UDR de l'Hérault, porte-parole de Marine Le Pen",
+        "media": "« L'invité politique », Sud Radio",
+        "quoi": "Détaille les 7,5 Md€ d'économies des amendements RN-UDR au budget de l'État : près de 3 Md€ sur le fonctionnement des régions, non-remplacement d'un fonctionnaire territorial sur trois, agences et opérateurs de l'État ; confirme qu'une motion de censure est prête sur le budget de l'État.",
+        "verbatim": "C'est 7,5 milliards d'économies qu'on propose au gouvernement, qui portent aussi bien sur le budget de fonctionnement des régions — on est à près de 3 milliards —, sur la réduction du nombre de fonctionnaires — c'est le non-remplacement d'un fonctionnaire sur trois dans la territoriale —, et sur les agences et les opérateurs d'État.",
+        "mesure": null,
+        "montant": 7.5,
+        "type": "economie",
+        "source": "https://www.sudradio.fr/linvite-politique/charles-alloncle-david-lisnard-sera-comptable-des-soutiens-quil-engrangera",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Même total que Jean-Philippe Tanguy le 9 décembre (à ne pas additionner) ; la ventilation est nouvelle mais le détail des amendements n'est pas publié. À ne pas confondre avec les 70 à 71,5 Md€ du contre-budget."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "qui": "Charles Alloncle",
+        "fonction": "Député UDR de l'Hérault, porte-parole de Marine Le Pen",
+        "media": "« L'invité politique », Sud Radio",
+        "quoi": "Fait du plafonnement à 1 000 euros de l'abattement de 10 % des retraités une « ligne rouge » pour la censure du budget de l'État ; chiffre la hausse d'impôt à « près de 4 milliards d'euros », puis à un peu plus de 3,4 Md€ plus loin dans l'entretien, et à plus de 600 000 les nouveaux entrants dans le barème.",
+        "verbatim": "Oui, c'est une ligne rouge qui est forte parce que ça représente une hausse d'impôts pour les retraités de près de 4 milliards d'euros. Ça fait entrer d'ailleurs dans le barème de l'impôt sur le revenu plus de 600 000 personnes.",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.sudradio.fr/linvite-politique/charles-alloncle-david-lisnard-sera-comptable-des-soutiens-quil-engrangera",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Deux chiffres dans le même entretien (près de 4 Md€, puis un peu plus de 3,4 Md€), quand Marine Le Pen disait 3,7 Md€ le 8 décembre ; c'est le coût qu'il impute à la mesure du Gouvernement, pas une mesure du RN."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate à l'élection présidentielle, députée RN",
+        "media": "Message sur X, jeudi 10 décembre (cité par le direct du Figaro)",
+        "quoi": "Confirme que le RN ne vote pas la censure sur le budget de la Sécurité sociale, parce qu'il y a obtenu la réindexation totale des retraites ; l'abattement fiscal des retraités relève d'un autre texte, le budget de l'État.",
+        "verbatim": "Le RN ne censure pas le projet de loi de finances de la sécurité sociale car dans ce texte nous avons obtenu la réindexation totale des retraites",
+        "mesure": "indexation",
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "qui": "Edwige Diaz",
+        "fonction": "Sénatrice de la Gironde, Rassemblement national",
+        "media": "« L'invité de 8h20 », France Inter",
+        "quoi": "Le RN ne vote pas la censure sur le budget de la Sécurité sociale mais « ne s'interdit rien » sur le budget de l'État si le plafonnement de l'abattement des retraités est maintenu ; évoque un risque d'emballement des taux d'intérêt après une censure.",
+        "verbatim": "nous savons que derrière une censure, il y a un risque d'emballement des taux d'intérêts",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-jeudi-10-decembre-2026-9835960",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucune mesure chiffrée ; elle ne figure pas parmi les porte-parole de la campagne. Même ligne que Sébastien Chenu le 9 décembre."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "lr",
+        "qui": "Bruno Retailleau",
+        "fonction": "Candidat LR à l'élection présidentielle",
+        "media": "Message sur X, jeudi 10 décembre (cité par le direct de TF1info)",
+        "quoi": "Récuse à la fois la ligne du Gouvernement et celle du RN sur les retraites ; défend « une autre voie », une réforme qui pérennise le système par répartition.",
+        "verbatim": "D’un côté, il y a la démagogie de Marine Le Pen, qui refuse de réformer notre système de retraite. De l’autre, Sébastien Lecornu qui fait des retraités les boucs émissaires de nos difficultés budgétaires en leur demandant de payer toujours plus d’impôts",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Aucun âge ni chiffre. Il dénonce la hausse d'impôt des retraités alors que le groupe LR du Sénat a voté le 9 décembre le budget 2027, sur lequel il s'est lui-même abstenu."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ps",
+        "qui": "Raphaël Glucksmann",
+        "fonction": "Candidat (PS – Place publique) à l'élection présidentielle, eurodéputé",
+        "media": "Déclaration à la presse, déplacement dans le Loiret (citée par le direct du Figaro)",
+        "quoi": "Dit qu'en tant que candidat il n'aurait pas voté la censure sur le budget, tout en comprenant « tout à fait » qu'une majorité du groupe PS ait décidé de la voter.",
+        "verbatim": "qu’on ait une forme de stabilité qui garantisse la possibilité d’une élection présidentielle",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Écart entre le candidat et le groupe socialiste de l'Assemblée, qui a déposé sa propre motion de censure après le 49.3 sur le PLFSS."
+      },
+      {
+        "date": "2026-12-09",
+        "parti": "lfi",
+        "qui": "Jean-Luc Mélenchon",
+        "fonction": "Candidat LFI à l'élection présidentielle",
+        "media": "Message sur X, mercredi 9 décembre au soir (cité par Le Figaro)",
+        "quoi": "Révèle toucher plus de 4 000 euros de retraite et se dit d'accord pour payer davantage, à condition que les petites pensions soient épargnées.",
+        "verbatim": "Pas touche aux petites retraites.",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.lefigaro.fr/politique/retraites-jean-luc-melenchon-devoile-sa-pension-et-s-invite-dans-la-bataille-de-l-abattement-fiscal-20261209",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun seuil ni montant ; le programme L'Avenir en commun 2027 n'a pas été rapproché sur l'abattement de 10 % des retraités."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "qui": "Emeric Salmon",
+        "fonction": "Député RN, orateur du groupe en discussion générale",
+        "media": "Assemblée nationale, 2e séance du 10 décembre 2026, proposition de loi sur l'efficacité de l'État au niveau local",
+        "quoi": "Annonce qu'au pouvoir le RN réorganisera l'État et réduira le nombre d'agences, pour 3,4 Md€ d'économies chiffrées dans son contre-budget 2027 ; le groupe vote le texte. L'orateur UDR Olivier Fayssat reprend le même chiffre et demande la suppression de l'Ademe, de l'OFB, des ARS, de l'ANCT et de l'ANRU.",
+        "verbatim": "Les économies qu’elle permettra sont chiffrées à 3,4 milliards d’euros dans le contre-budget pour 2027 du RN",
+        "mesure": "agences",
+        "montant": 3.4,
+        "type": "economie",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-10-decembre-2026#4254979",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "lfi",
+        "qui": "Antoine Léaument",
+        "fonction": "Député LFI-NFP, orateur du groupe en discussion générale",
+        "media": "Assemblée nationale, 2e séance du 10 décembre 2026, proposition de loi constitutionnelle sur la motion de censure constructive",
+        "quoi": "Énumère le programme en cas de victoire de Jean-Luc Mélenchon : retraite à 60 ans, Smic à 1 700 euros, litre d'essence bloqué à 1,70 euro, héritage plafonné à 12 millions d'euros, baisse d'impôt sous 4 000 euros de revenu. Aucun coût énoncé.",
+        "verbatim": "Nous ferons la retraite à 60 ans, nous ferons le Smic à 1 700 euros, nous bloquerons les prix pour que le litre de l’essence passe à 1,70 euro, nous limiterons l’héritage à 12 millions d’euros, nous baisserons les impôts de ceux qui gagnent moins de 4 000 euros",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-10-decembre-2026#4254879",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "qui": "Fabien Bravi",
+        "fonction": "Sénateur, orateur du groupe Union nationale pour les territoires (où siègent les sénateurs RN)",
+        "media": "Sénat, séance du 10 décembre 2026, proposition de résolution sur l'accès à l'eau potable outre-mer",
+        "quoi": "Rappelle le projet outre-mer présenté le 27 novembre : loi-programme sur dix ans, près de 3 Md€ supplémentaires d'ici 2032 et plan d'urgence de l'État pour l'eau potable ; s'engage à l'appliquer. Résolution rejetée (scrutin n° 259, 15 pour, 204 contre).",
+        "verbatim": "une loi-programme sur dix ans, près de 3 milliards d'euros supplémentaires d'ici 2032, et un plan d'urgence étatique pour l'eau potable",
+        "mesure": null,
+        "montant": 3,
+        "type": "depense",
+        "source": "https://www.senat.fr/cra/s20261210/s20261210_mono.html#par_685",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Même montant que l'annonce de Marine Le Pen du 27 novembre (à ne pas additionner), mais la durée diffère : dix ans ici, douze ans dans le journal au 27 novembre. Dépense cumulée d'ici 2032, absente du contre-budget, qui affiche surtout des économies."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": null,
+        "qui": null,
+        "fonction": "Présidence de séance du Sénat",
+        "media": "Sénat, séance du 10 décembre 2026, ouverture",
+        "quoi": "Échec de la commission mixte paritaire sur le budget de l'État pour 2027 ; le texte repart en nouvelle lecture à l'Assemblée nationale.",
+        "verbatim": "La commission mixte paritaire (CMP) chargée d'élaborer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 n'est pas parvenue à l'adoption d'un texte commun.",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.senat.fr/cra/s20261210/s20261210_mono.html#par_11",
+        "verifie": true,
+        "contredit": "non"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": null,
+        "qui": "Sébastien Lecornu",
+        "fonction": "Premier ministre",
+        "media": "Message sur X, jeudi 10 décembre au soir (cité par le direct de TF1info)",
+        "quoi": "Annonce vouloir relever l'effort budgétaire de 2027, initialement prévu à 54 Md€, à 58 Md€, pour ramener le déficit public à 5 % du PIB.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": 58,
+        "type": "contexte",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html",
+        "verifie": true,
+        "contredit": "non"
+      }
+    ],
+    "partis": {
+      "rn": {
+        "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "source": {
+          "t": "Direct présidentielle et budget du jeudi 10 décembre 2026 (communiqué de la Cour de cassation) — TF1info",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
+        }
+      },
+      "ne": {
+        "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+        "source": {
+          "t": "Les séquences à retenir du passage de David Lisnard dans « L'Heure de vérité » sur France 2 — franceinfo, 10 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
+        }
+      }
+    },
+    "contexte": {
+      "spread": {
+        "valeur": 131.3,
+        "date": "2026-12-10",
+        "detail": "OAT 10 ans 4,48 %, Bund 3,17 % : écart de 131,3 pb le 10 décembre (129,5 pb le 9, 125,3 pb le 8).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    },
+    "sondages": [
+      {
+        "institut": "Ifop-Fiducial",
+        "commanditaire": "LCI et Sud Radio",
+        "terrain_debut": "2026-12-07",
+        "terrain_fin": "2026-12-09",
+        "date": "2026-12-10",
+        "echantillon": 1884,
+        "hypothese": "Hypothèse « offre élargie », la seule à tester les neuf candidats suivis (Arthaud, Roussel, Villepin, Dupont-Aignan, Polony et Riner aussi testés)",
+        "scores": {
+          "rn": 31,
+          "lfi": 18,
+          "lr": 2,
+          "ren": 3,
+          "hor": 7,
+          "ps": 10,
+          "eco": 1.5,
+          "ne": 17,
+          "rec": 3
+        },
+        "source": {
+          "t": "Les intentions de vote à l'élection présidentielle, notice — Ifop-Fiducial pour LCI et Sud Radio, 10 décembre 2026 (Commission des sondages)",
+          "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454"
+        }
+      },
+      {
+        "institut": "OpinionWay",
+        "commanditaire": "Les Echos et Radio Classique",
+        "terrain_debut": "2026-12-08",
+        "terrain_fin": "2026-12-09",
+        "date": "2026-12-10",
+        "echantillon": 945,
+        "hypothese": "Hypothèse 1, Gabriel Attal et Édouard Philippe candidats (Arthaud, Roussel, Villepin, Riner et Dupont-Aignan aussi testés)",
+        "scores": {
+          "rn": 34,
+          "lfi": 18,
+          "lr": 3,
+          "ren": 2,
+          "hor": 7,
+          "ps": 12,
+          "eco": 1,
+          "ne": 16,
+          "rec": 3
+        },
+        "source": {
+          "t": "PrésiTrack2027 par OpinionWay pour Les Echos et Radio Classique, mise à jour du 10 décembre 2026",
+          "u": "https://dviz.factoviz.com/presitrack2027"
+        }
+      }
+    ]
+  },
+  "trace": {
+    "releve": "2026-12-11",
+    "applique": "2026-12-11",
+    "ajouts": [
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "quoi": "Interrogé sur son projet de faire « basculer 450 000 fonctionnaires des bureaux vers le terrain », fait valoir la possibilité de 30 Md€ d'économies.",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "quoi": "Juge qu'une désindexation « partielle et provisoire » des retraites au-dessus de 2 200 euros est « la mesure moins douloureuse » pour faire des économies ; estime que le plafonnement de l'abattement fiscal des retraités « ne peut pas se faire comme ça ».",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "quoi": "S'oppose à la suppression de l'abattement fiscal de 10 % des retraités ; selon franceinfo, il préconise de supprimer les droits de succession pour libérer l'épargne des retraités.",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "quoi": "Immigration : déchéance de nationalité pour les binationaux récemment naturalisés auteurs de délits graves et répétés ; franceinfo rapporte aussi une limitation des titres de séjour à 100 000 par an, une restriction du regroupement familial et un référendum. Dit vouloir maîtriser les flux « en restant dans l'Union européenne ».",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ne",
+        "quoi": "Opposé à la censure du Gouvernement sur les textes budgétaires ; défend un contrat de travail unique (fusion CDD-CDI) et la suppression de la carte scolaire en milieu urbain avec un « crédit éducation » par enfant. Refuse le débat du 12 janvier entre candidats de la droite et du centre s'il n'y a pas de vote à la fin.",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "quoi": "Détaille les 7,5 Md€ d'économies des amendements RN-UDR au budget de l'État : près de 3 Md€ sur le fonctionnement des régions, non-remplacement d'un fonctionnaire territorial sur trois, agences et opérateurs de l'État ; confirme qu'une motion de censure est prête sur le budget de l'État.",
+        "source": "https://www.sudradio.fr/linvite-politique/charles-alloncle-david-lisnard-sera-comptable-des-soutiens-quil-engrangera"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "quoi": "Fait du plafonnement à 1 000 euros de l'abattement de 10 % des retraités une « ligne rouge » pour la censure du budget de l'État ; chiffre la hausse d'impôt à « près de 4 milliards d'euros », puis à un peu plus de 3,4 Md€ plus loin dans l'entretien, et à plus de 600 000 les nouveaux entrants dans le barème.",
+        "source": "https://www.sudradio.fr/linvite-politique/charles-alloncle-david-lisnard-sera-comptable-des-soutiens-quil-engrangera"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "quoi": "Confirme que le RN ne vote pas la censure sur le budget de la Sécurité sociale, parce qu'il y a obtenu la réindexation totale des retraites ; l'abattement fiscal des retraités relève d'un autre texte, le budget de l'État.",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "quoi": "Le RN ne vote pas la censure sur le budget de la Sécurité sociale mais « ne s'interdit rien » sur le budget de l'État si le plafonnement de l'abattement des retraités est maintenu ; évoque un risque d'emballement des taux d'intérêt après une censure.",
+        "source": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-jeudi-10-decembre-2026-9835960"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "lr",
+        "quoi": "Récuse à la fois la ligne du Gouvernement et celle du RN sur les retraites ; défend « une autre voie », une réforme qui pérennise le système par répartition.",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "ps",
+        "quoi": "Dit qu'en tant que candidat il n'aurait pas voté la censure sur le budget, tout en comprenant « tout à fait » qu'une majorité du groupe PS ait décidé de la voter.",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210"
+      },
+      {
+        "date": "2026-12-09",
+        "parti": "lfi",
+        "quoi": "Révèle toucher plus de 4 000 euros de retraite et se dit d'accord pour payer davantage, à condition que les petites pensions soient épargnées.",
+        "source": "https://www.lefigaro.fr/politique/retraites-jean-luc-melenchon-devoile-sa-pension-et-s-invite-dans-la-bataille-de-l-abattement-fiscal-20261209"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "quoi": "Annonce qu'au pouvoir le RN réorganisera l'État et réduira le nombre d'agences, pour 3,4 Md€ d'économies chiffrées dans son contre-budget 2027 ; le groupe vote le texte. L'orateur UDR Olivier Fayssat reprend le même chiffre et demande la suppression de l'Ademe, de l'OFB, des ARS, de l'ANCT et de l'ANRU.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-10-decembre-2026#4254979"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "lfi",
+        "quoi": "Énumère le programme en cas de victoire de Jean-Luc Mélenchon : retraite à 60 ans, Smic à 1 700 euros, litre d'essence bloqué à 1,70 euro, héritage plafonné à 12 millions d'euros, baisse d'impôt sous 4 000 euros de revenu. Aucun coût énoncé.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-10-decembre-2026#4254879"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "rn",
+        "quoi": "Rappelle le projet outre-mer présenté le 27 novembre : loi-programme sur dix ans, près de 3 Md€ supplémentaires d'ici 2032 et plan d'urgence de l'État pour l'eau potable ; s'engage à l'appliquer. Résolution rejetée (scrutin n° 259, 15 pour, 204 contre).",
+        "source": "https://www.senat.fr/cra/s20261210/s20261210_mono.html#par_685"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": null,
+        "quoi": "Échec de la commission mixte paritaire sur le budget de l'État pour 2027 ; le texte repart en nouvelle lecture à l'Assemblée nationale.",
+        "source": "https://www.senat.fr/cra/s20261210/s20261210_mono.html#par_11"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": null,
+        "quoi": "Annonce vouloir relever l'effort budgétaire de 2027, initialement prévu à 54 Md€, à 58 Md€, pour ramener le déficit public à 5 % du PIB.",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.rn.statutCandidature",
+        "avant": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "apres": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
+      },
+      {
+        "quoi": "parties.ne.statutCandidature",
+        "avant": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, refuse des débats qui n'y mèneraient pas, et constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 13,5 % chez Ipsos BVA (26 nov.-3 déc.) et 17,5 % chez Odoxa (2-3 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+        "apres": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+        "source": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 129.5,
+        "apres": 131.3,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "parties.sondages.Ifop-Fiducial",
+        "avant": {
+          "rn": 35,
+          "lfi": 17.5,
+          "lr": 3,
+          "ren": 3.5,
+          "hor": 8,
+          "ps": 8,
+          "eco": 2,
+          "ne": 15,
+          "rec": 2
+        },
+        "apres": {
+          "rn": 31,
+          "lfi": 18,
+          "lr": 2,
+          "ren": 3,
+          "hor": 7,
+          "ps": 10,
+          "eco": 1.5,
+          "ne": 17,
+          "rec": 3
+        },
+        "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454"
+      },
+      {
+        "quoi": "parties.sondages.OpinionWay",
+        "avant": {
+          "rn": 33,
+          "lfi": 16,
+          "ps": 10,
+          "ne": 12,
+          "hor": 8,
+          "ren": 4,
+          "lr": 4,
+          "rec": 3,
+          "eco": 1
+        },
+        "apres": {
+          "rn": 34,
+          "lfi": 18,
+          "lr": 3,
+          "ren": 2,
+          "hor": 7,
+          "ps": 12,
+          "eco": 1,
+          "ne": 16,
+          "rec": 3
+        },
+        "source": "https://dviz.factoviz.com/presitrack2027"
+      }
+    ]
+  }
+}

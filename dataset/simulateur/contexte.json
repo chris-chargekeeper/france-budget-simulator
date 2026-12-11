@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -145,6 +145,11 @@
       "groupe": "marches",
       "historique": [
         {
+          "valeur": 129.5,
+          "date": "2026-12-09",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
+        {
           "valeur": 126.9,
           "date": "2026-12-07",
           "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -260,9 +265,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 129.5,
-      "date": "2026-12-09",
-      "detail": "OAT 10 ans 4,47 %, Bund 3,17 % : écart de 129,5 pb le 9 décembre (125,3 pb le 8, 126,9 pb le 7).",
+      "valeur": 131.3,
+      "date": "2026-12-10",
+      "detail": "OAT 10 ans 4,48 %, Bund 3,17 % : écart de 131,3 pb le 10 décembre (129,5 pb le 9, 125,3 pb le 8).",
       "source": {
         "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
