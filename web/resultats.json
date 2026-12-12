@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-11",
+ "citation": "quipaie2027.fr, données au 2026-12-12",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -17,15 +17,15 @@
  },
  "hypotheses": {
   "croissance": 1,
-  "inflation": 1.8,
+  "inflation": 2.4,
   "derive": 0.7,
   "tauxMarche": 4.49,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
-  "deficit2032": 7.3,
-  "dette2032": 139.2,
+  "deficit2032": 7,
+  "dette2032": 134,
   "trajectoire": [
    {
     "annee": 2025,
@@ -35,37 +35,37 @@
    {
     "annee": 2026,
     "deficitPct": 6,
-    "dettePct": 119.5
+    "dettePct": 118.8
    },
    {
     "annee": 2027,
     "deficitPct": 6.3,
-    "dettePct": 122.8
+    "dettePct": 121.4
    },
    {
     "annee": 2028,
     "deficitPct": 6.4,
-    "dettePct": 125.6
+    "dettePct": 123.6
    },
    {
     "annee": 2029,
-    "deficitPct": 6.6,
-    "dettePct": 128.8
+    "deficitPct": 6.5,
+    "dettePct": 126
    },
    {
     "annee": 2030,
-    "deficitPct": 6.8,
-    "dettePct": 132.2
+    "deficitPct": 6.7,
+    "dettePct": 128.6
    },
    {
     "annee": 2031,
-    "deficitPct": 7,
-    "dettePct": 135.6
+    "deficitPct": 6.9,
+    "dettePct": 131.3
    },
    {
     "annee": 2032,
-    "deficitPct": 7.3,
-    "dettePct": 139.2
+    "deficitPct": 7,
+    "dettePct": 134
    }
   ]
  },
@@ -84,10 +84,10 @@
     "revendique": 140,
     "detaille": 82.4
    },
-   "deficit2032": 7.1,
-   "dette2032": 138.8,
-   "deficit2032Promesses": 5.8,
-   "dette2032Promesses": 133.6,
+   "deficit2032": 6.9,
+   "dette2032": 133.6,
+   "deficit2032Promesses": 5.7,
+   "dette2032Promesses": 128.6,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -99,51 +99,51 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.4,
-     "dettePct": 122.9
+     "dettePct": 121.5
     },
     {
      "annee": 2028,
      "deficitPct": 6.4,
-     "dettePct": 125.9
+     "dettePct": 123.8
     },
     {
      "annee": 2029,
-     "deficitPct": 6.5,
-     "dettePct": 129.1
+     "deficitPct": 6.4,
+     "dettePct": 126.3
     },
     {
      "annee": 2030,
-     "deficitPct": 6.7,
-     "dettePct": 132.1
+     "deficitPct": 6.6,
+     "dettePct": 128.5
     },
     {
      "annee": 2031,
-     "deficitPct": 6.9,
-     "dettePct": 135.3
+     "deficitPct": 6.8,
+     "dettePct": 131
     },
     {
      "annee": 2032,
-     "deficitPct": 7.1,
-     "dettePct": 138.8
+     "deficitPct": 6.9,
+     "dettePct": 133.6
     }
    ],
    "effets2032": {
     "pibPct": {
      "centre": -1.11,
      "fourchette": [
-      -1.27,
+      -1.26,
       -0.78
      ]
     },
     "emplois": {
      "centre": -297000,
      "fourchette": [
-      -527000,
+      -525000,
       -151000
      ]
     },
@@ -185,7 +185,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 2,
-      "valeur": 3.9,
+      "valeur": 3.8,
       "duTotal": true
      }
     ]
@@ -888,10 +888,10 @@
     "revendique": 106.4,
     "detaille": 106.4
    },
-   "deficit2032": 9.7,
-   "dette2032": 147.6,
-   "deficit2032Promesses": 8.1,
-   "dette2032Promesses": 141.3,
+   "deficit2032": 9.4,
+   "dette2032": 142.1,
+   "deficit2032Promesses": 7.8,
+   "dette2032Promesses": 136,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -903,66 +903,66 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
-     "deficitPct": 6.7,
-     "dettePct": 121.6
+     "deficitPct": 6.6,
+     "dettePct": 120.3
     },
     {
      "annee": 2028,
-     "deficitPct": 7.3,
-     "dettePct": 125.1
+     "deficitPct": 7.2,
+     "dettePct": 123.1
     },
     {
      "annee": 2029,
-     "deficitPct": 8.1,
-     "dettePct": 130
+     "deficitPct": 8,
+     "dettePct": 127.2
     },
     {
      "annee": 2030,
-     "deficitPct": 8.7,
-     "dettePct": 135.7
+     "deficitPct": 8.5,
+     "dettePct": 132
     },
     {
      "annee": 2031,
-     "deficitPct": 9.2,
-     "dettePct": 141.5
+     "deficitPct": 9,
+     "dettePct": 137
     },
     {
      "annee": 2032,
-     "deficitPct": 9.7,
-     "dettePct": 147.6
+     "deficitPct": 9.4,
+     "dettePct": 142.1
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": 0.02,
+     "centre": -0.08,
      "fourchette": [
-      -2.03,
-      1.45
+      -2.06,
+      1.32
      ]
     },
     "emplois": {
-     "centre": -616000,
+     "centre": -627000,
      "fourchette": [
-      -1295000,
-      149000
+      -1298000,
+      121000
      ]
     },
     "chomagePts": {
-     "centre": 0.1,
+     "centre": 0.2,
      "fourchette": [
-      -2.6,
+      -2.5,
       2.3
      ]
     },
     "tauxEtatPts": {
-     "centre": 0.25,
+     "centre": 0.24,
      "fourchette": [
       0.07,
-      0.9
+      0.88
      ]
     }
    },
@@ -989,7 +989,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 1,
-      "valeur": 4.9,
+      "valeur": 4.7,
       "duTotal": false
      }
     ]
@@ -1998,10 +1998,10 @@
     "revendique": 197,
     "detaille": 133.5
    },
-   "deficit2032": 6.5,
-   "dette2032": 137.1,
-   "deficit2032Promesses": 5.4,
-   "dette2032Promesses": 133.5,
+   "deficit2032": 6.3,
+   "dette2032": 131.9,
+   "deficit2032Promesses": 5.3,
+   "dette2032Promesses": 128.5,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2013,52 +2013,52 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
-     "deficitPct": 6.4,
-     "dettePct": 123
+     "deficitPct": 6.3,
+     "dettePct": 121.6
     },
     {
      "annee": 2028,
-     "deficitPct": 6.3,
-     "dettePct": 126
+     "deficitPct": 6.2,
+     "dettePct": 123.9
     },
     {
      "annee": 2029,
-     "deficitPct": 6.3,
-     "dettePct": 128.8
+     "deficitPct": 6.2,
+     "dettePct": 126
     },
     {
      "annee": 2030,
-     "deficitPct": 6.3,
-     "dettePct": 131.5
+     "deficitPct": 6.2,
+     "dettePct": 128
     },
     {
      "annee": 2031,
-     "deficitPct": 6.4,
-     "dettePct": 134.3
+     "deficitPct": 6.2,
+     "dettePct": 130
     },
     {
      "annee": 2032,
-     "deficitPct": 6.5,
-     "dettePct": 137.1
+     "deficitPct": 6.3,
+     "dettePct": 131.9
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": -0.35,
+     "centre": -0.32,
      "fourchette": [
-      -0.36,
-      0.11
+      -0.33,
+      0.13
      ]
     },
     "emplois": {
-     "centre": 106000,
+     "centre": 110000,
      "fourchette": [
-      -23000,
-      328000
+      -16000,
+      330000
      ]
     },
     "chomagePts": {
@@ -2099,7 +2099,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 1,
-      "valeur": 5.5,
+      "valeur": 5.3,
       "duTotal": true
      }
     ]
@@ -2694,10 +2694,10 @@
     "revendique": 150,
     "detaille": 27
    },
-   "deficit2032": 6.5,
-   "dette2032": 136.2,
-   "deficit2032Promesses": 6.2,
-   "dette2032Promesses": 134.9,
+   "deficit2032": 6.3,
+   "dette2032": 131.1,
+   "deficit2032Promesses": 6.1,
+   "dette2032Promesses": 129.9,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2709,59 +2709,59 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.1,
-     "dettePct": 123
+     "dettePct": 121.7
     },
     {
      "annee": 2028,
-     "deficitPct": 6.1,
-     "dettePct": 125.6
+     "deficitPct": 6,
+     "dettePct": 123.5
     },
     {
      "annee": 2029,
-     "deficitPct": 6.1,
-     "dettePct": 128.1
+     "deficitPct": 6,
+     "dettePct": 125.3
     },
     {
      "annee": 2030,
-     "deficitPct": 6.2,
-     "dettePct": 130.7
+     "deficitPct": 6.1,
+     "dettePct": 127.2
     },
     {
      "annee": 2031,
-     "deficitPct": 6.4,
-     "dettePct": 133.4
+     "deficitPct": 6.2,
+     "dettePct": 129.1
     },
     {
      "annee": 2032,
-     "deficitPct": 6.5,
-     "dettePct": 136.2
+     "deficitPct": 6.3,
+     "dettePct": 131.1
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": -0.56,
+     "centre": -0.54,
      "fourchette": [
-      -0.66,
-      -0.26
+      -0.63,
+      -0.25
      ]
     },
     "emplois": {
-     "centre": -2000,
+     "centre": 1000,
      "fourchette": [
-      -82000,
-      105000
+      -76000,
+      106000
      ]
     },
     "chomagePts": {
      "centre": 0,
      "fourchette": [
       -0.3,
-      0.3
+      0.2
      ]
     },
     "tauxEtatPts": {
@@ -3364,10 +3364,10 @@
     "revendique": 150,
     "detaille": null
    },
-   "deficit2032": 7.1,
-   "dette2032": 140.3,
-   "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 137.5,
+   "deficit2032": 6.9,
+   "dette2032": 135.1,
+   "deficit2032Promesses": 6.2,
+   "dette2032Promesses": 132.3,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -3379,51 +3379,51 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 7,
-     "dettePct": 123.4
+     "dettePct": 122
     },
     {
      "annee": 2028,
-     "deficitPct": 6.9,
-     "dettePct": 127.3
+     "deficitPct": 6.8,
+     "dettePct": 125.2
     },
     {
      "annee": 2029,
-     "deficitPct": 6.8,
-     "dettePct": 130.8
+     "deficitPct": 6.7,
+     "dettePct": 127.9
     },
     {
      "annee": 2030,
-     "deficitPct": 6.9,
-     "dettePct": 133.8
+     "deficitPct": 6.8,
+     "dettePct": 130.2
     },
     {
      "annee": 2031,
-     "deficitPct": 7,
-     "dettePct": 137
+     "deficitPct": 6.8,
+     "dettePct": 132.6
     },
     {
      "annee": 2032,
-     "deficitPct": 7.1,
-     "dettePct": 140.3
+     "deficitPct": 6.9,
+     "dettePct": 135.1
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": -0.04,
+     "centre": -0.02,
      "fourchette": [
-      -0.29,
+      -0.27,
       0.47
      ]
     },
     "emplois": {
-     "centre": 143000,
+     "centre": 145000,
      "fourchette": [
-      -6000,
+      0,
       361000
      ]
     },
@@ -3431,7 +3431,7 @@
      "centre": 0,
      "fourchette": [
       -0.7,
-      0.6
+      0.5
      ]
     },
     "tauxEtatPts": {
@@ -3465,7 +3465,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 2,
-      "valeur": 4.3,
+      "valeur": 4.2,
       "duTotal": false
      }
     ]
@@ -3977,6 +3977,14 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-11",
+       "fait": "Sur BFMTV, Édouard Philippe appelle à « continuer à aider » l'Ukraine à se défendre et juge que cesser l'aide reviendrait à dire à Vladimir Poutine de « continuer à pousser ».",
+       "source": {
+        "t": "Ce qu'il faut retenir de l'interview d'Édouard Philippe — BFMTV, 11 décembre 2026",
+        "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
+       }
+      },
+      {
        "date": "2026-11-18",
        "fait": "En présentant son programme, il accuse Marine Le Pen et Jean-Luc Mélenchon d'une « fascination malsaine » pour Vladimir Poutine.",
        "citation": "fascination malsaine",
@@ -4097,10 +4105,10 @@
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.3,
-   "dette2032": 138.9,
-   "deficit2032Promesses": 7,
-   "dette2032Promesses": 137.4,
+   "deficit2032": 7.1,
+   "dette2032": 133.7,
+   "deficit2032Promesses": 6.8,
+   "dette2032Promesses": 132.2,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -4112,52 +4120,52 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.2,
-     "dettePct": 122.7
+     "dettePct": 121.3
     },
     {
      "annee": 2028,
-     "deficitPct": 6.3,
-     "dettePct": 125.3
+     "deficitPct": 6.2,
+     "dettePct": 123.2
     },
     {
      "annee": 2029,
-     "deficitPct": 6.6,
-     "dettePct": 128.3
+     "deficitPct": 6.5,
+     "dettePct": 125.5
     },
     {
      "annee": 2030,
-     "deficitPct": 6.8,
-     "dettePct": 131.7
+     "deficitPct": 6.7,
+     "dettePct": 128.1
     },
     {
      "annee": 2031,
-     "deficitPct": 7.1,
-     "dettePct": 135.2
+     "deficitPct": 6.9,
+     "dettePct": 130.9
     },
     {
      "annee": 2032,
-     "deficitPct": 7.3,
-     "dettePct": 138.9
+     "deficitPct": 7.1,
+     "dettePct": 133.7
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": -0.27,
+     "centre": -0.29,
      "fourchette": [
       -0.66,
-      0.08
+      0.06
      ]
     },
     "emplois": {
-     "centre": -134000,
+     "centre": -136000,
      "fourchette": [
       -297000,
-      23000
+      19000
      ]
     },
     "chomagePts": {
@@ -4198,7 +4206,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 4,
-      "valeur": 1.6,
+      "valeur": 1.5,
       "duTotal": false
      }
     ]
@@ -4814,10 +4822,10 @@
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 7.5,
-   "dette2032": 139.6,
-   "deficit2032Promesses": 7.4,
-   "dette2032Promesses": 139.1,
+   "deficit2032": 7.3,
+   "dette2032": 134.4,
+   "deficit2032Promesses": 7.2,
+   "dette2032Promesses": 133.9,
    "effetNet2032": -10.5,
    "effetNet2032Promesses": -6.6,
    "trajectoire": [
@@ -4829,52 +4837,52 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.2,
-     "dettePct": 122.6
+     "dettePct": 121.2
     },
     {
      "annee": 2028,
      "deficitPct": 6.3,
-     "dettePct": 125.2
+     "dettePct": 123.1
     },
     {
      "annee": 2029,
-     "deficitPct": 6.7,
-     "dettePct": 128.3
+     "deficitPct": 6.6,
+     "dettePct": 125.5
     },
     {
      "annee": 2030,
-     "deficitPct": 7,
-     "dettePct": 131.9
+     "deficitPct": 6.9,
+     "dettePct": 128.4
     },
     {
      "annee": 2031,
-     "deficitPct": 7.3,
-     "dettePct": 135.7
+     "deficitPct": 7.1,
+     "dettePct": 131.4
     },
     {
      "annee": 2032,
-     "deficitPct": 7.5,
-     "dettePct": 139.6
+     "deficitPct": 7.3,
+     "dettePct": 134.4
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": 0.66,
+     "centre": 0.63,
      "fourchette": [
-      0.19,
-      1.18
+      0.18,
+      1.13
      ]
     },
     "emplois": {
-     "centre": 78000,
+     "centre": 75000,
      "fourchette": [
-      18000,
-      262000
+      17000,
+      252000
      ]
     },
     "chomagePts": {
@@ -4887,7 +4895,7 @@
     "tauxEtatPts": {
      "centre": -0.06,
      "fourchette": [
-      -0.25,
+      -0.24,
       0
      ]
     }
@@ -4895,7 +4903,7 @@
    "solidite": {
     "niveau": "tresFragile",
     "lab": "Très fragile",
-    "moyenne": 1.7,
+    "moyenne": 2,
     "sansTotal": true,
     "criteres": [
      {
@@ -4914,8 +4922,8 @@
      {
       "id": "ampleur",
       "lab": "Ampleur du changement",
-      "note": 3,
-      "valeur": 2,
+      "note": 4,
+      "valeur": 1.9,
       "duTotal": false
      }
     ]
@@ -5515,14 +5523,14 @@
    "statutChiffrage": "ia",
    "annonce": {
     "titre": "Un budget calculé, pas promis",
-    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,9 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,7 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 6.9,
-   "dette2032": 137.5,
-   "deficit2032Promesses": 6.9,
-   "dette2032Promesses": 137.5,
+   "deficit2032": 6.7,
+   "dette2032": 132.3,
+   "deficit2032Promesses": 6.7,
+   "dette2032Promesses": 132.3,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -5534,37 +5542,37 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.1,
-     "dettePct": 122.7
+     "dettePct": 121.3
     },
     {
      "annee": 2028,
-     "deficitPct": 6.1,
-     "dettePct": 125.3
+     "deficitPct": 6,
+     "dettePct": 123.2
     },
     {
      "annee": 2029,
      "deficitPct": 6.3,
-     "dettePct": 128
+     "dettePct": 125.2
     },
     {
      "annee": 2030,
-     "deficitPct": 6.5,
-     "dettePct": 131
+     "deficitPct": 6.4,
+     "dettePct": 127.5
     },
     {
      "annee": 2031,
-     "deficitPct": 6.7,
-     "dettePct": 134.2
+     "deficitPct": 6.6,
+     "dettePct": 129.9
     },
     {
      "annee": 2032,
-     "deficitPct": 6.9,
-     "dettePct": 137.5
+     "deficitPct": 6.7,
+     "dettePct": 132.3
     }
    ],
    "effets2032": {
@@ -5572,14 +5580,14 @@
      "centre": 0.01,
      "fourchette": [
       -0.05,
-      0.47
+      0.45
      ]
     },
     "emplois": {
      "centre": 1000,
      "fourchette": [
-      -11000,
-      104000
+      -10000,
+      100000
      ]
     },
     "chomagePts": {
@@ -5592,7 +5600,7 @@
     "tauxEtatPts": {
      "centre": -0.04,
      "fourchette": [
-      -0.19,
+      -0.18,
       -0.03
      ]
     }
@@ -5849,10 +5857,10 @@
     "revendique": 200,
     "detaille": 2.5
    },
-   "deficit2032": 6.4,
-   "dette2032": 136.8,
-   "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 136.6,
+   "deficit2032": 6.3,
+   "dette2032": 131.7,
+   "deficit2032Promesses": 6.2,
+   "dette2032Promesses": 131.5,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5864,52 +5872,52 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.4,
-     "dettePct": 123.1
+     "dettePct": 121.8
     },
     {
      "annee": 2028,
-     "deficitPct": 6.3,
-     "dettePct": 126.2
+     "deficitPct": 6.2,
+     "dettePct": 124.1
     },
     {
      "annee": 2029,
-     "deficitPct": 6.2,
-     "dettePct": 129
+     "deficitPct": 6.1,
+     "dettePct": 126.1
     },
     {
      "annee": 2030,
-     "deficitPct": 6.3,
-     "dettePct": 131.5
+     "deficitPct": 6.1,
+     "dettePct": 127.9
     },
     {
      "annee": 2031,
-     "deficitPct": 6.3,
-     "dettePct": 134.1
+     "deficitPct": 6.2,
+     "dettePct": 129.8
     },
     {
      "annee": 2032,
-     "deficitPct": 6.4,
-     "dettePct": 136.8
+     "deficitPct": 6.3,
+     "dettePct": 131.7
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": -0.29,
+     "centre": -0.25,
      "fourchette": [
-      -0.29,
-      0.23
+      -0.25,
+      0.24
      ]
     },
     "emplois": {
-     "centre": 146000,
+     "centre": 150000,
      "fourchette": [
-      48000,
-      403000
+      53000,
+      404000
      ]
     },
     "chomagePts": {
@@ -5922,8 +5930,8 @@
     "tauxEtatPts": {
      "centre": -0.05,
      "fourchette": [
-      -0.2,
-      -0.05
+      -0.19,
+      -0.04
      ]
     }
    },
@@ -5950,7 +5958,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 1,
-      "valeur": 5.6,
+      "valeur": 5.4,
       "duTotal": true
      }
     ]
@@ -6527,10 +6535,10 @@
     "revendique": 280,
     "detaille": 90
    },
-   "deficit2032": 6.3,
-   "dette2032": 136,
-   "deficit2032Promesses": 5,
-   "dette2032Promesses": 131.4,
+   "deficit2032": 6.1,
+   "dette2032": 130.9,
+   "deficit2032Promesses": 4.9,
+   "dette2032Promesses": 126.4,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6542,59 +6550,59 @@
     {
      "annee": 2026,
      "deficitPct": 6,
-     "dettePct": 119.5
+     "dettePct": 118.8
     },
     {
      "annee": 2027,
      "deficitPct": 6.2,
-     "dettePct": 122.9
+     "dettePct": 121.6
     },
     {
      "annee": 2028,
-     "deficitPct": 6.1,
-     "dettePct": 125.6
+     "deficitPct": 6,
+     "dettePct": 123.5
     },
     {
      "annee": 2029,
-     "deficitPct": 6.1,
-     "dettePct": 128.3
+     "deficitPct": 6,
+     "dettePct": 125.5
     },
     {
      "annee": 2030,
-     "deficitPct": 6.1,
-     "dettePct": 130.9
+     "deficitPct": 6,
+     "dettePct": 127.3
     },
     {
      "annee": 2031,
-     "deficitPct": 6.2,
-     "dettePct": 133.4
+     "deficitPct": 6.1,
+     "dettePct": 129.1
     },
     {
      "annee": 2032,
-     "deficitPct": 6.3,
-     "dettePct": 136
+     "deficitPct": 6.1,
+     "dettePct": 130.9
     }
    ],
    "effets2032": {
     "pibPct": {
-     "centre": -0.9,
+     "centre": -0.86,
      "fourchette": [
-      -0.98,
-      -0.56
+      -0.94,
+      -0.53
      ]
     },
     "emplois": {
-     "centre": -106000,
+     "centre": -102000,
      "fourchette": [
-      -217000,
-      -52000
+      -208000,
+      -50000
      ]
     },
     "chomagePts": {
      "centre": 0.3,
      "fourchette": [
       0.2,
-      0.7
+      0.6
      ]
     },
     "tauxEtatPts": {
@@ -6628,7 +6636,7 @@
       "id": "ampleur",
       "lab": "Ampleur du changement",
       "note": 1,
-      "valeur": 7.9,
+      "valeur": 7.6,
       "duTotal": true
      }
     ]
@@ -7127,7 +7135,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {

@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "criteres": {
   "europe": [
    {
@@ -2955,6 +2955,14 @@
        "t": "Immigration, retraites, Ukraine : Édouard Philippe dévoile les grandes lignes de son programme — Euronews, 18 nov. 2026",
        "u": "https://fr.euronews.com/2026/11/18/immigration-retraites-ukraine-edouard-philippe-devoile-les-grandes-lignes-de-son-programme",
        "d": "2026-11-18"
+      }
+     },
+     {
+      "date": "2026-12-11",
+      "fait": "Sur BFMTV, Édouard Philippe appelle à « continuer à aider » l'Ukraine à se défendre et juge que cesser l'aide reviendrait à dire à Vladimir Poutine de « continuer à pousser ».",
+      "source": {
+       "t": "Ce qu'il faut retenir de l'interview d'Édouard Philippe — BFMTV, 11 décembre 2026",
+       "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
       }
      }
     ]

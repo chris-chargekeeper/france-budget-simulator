@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -145,6 +145,11 @@
       "groupe": "marches",
       "historique": [
         {
+          "valeur": 131.3,
+          "date": "2026-12-10",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
+        {
           "valeur": 129.5,
           "date": "2026-12-09",
           "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -265,9 +270,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 131.3,
-      "date": "2026-12-10",
-      "detail": "OAT 10 ans 4,48 %, Bund 3,17 % : écart de 131,3 pb le 10 décembre (129,5 pb le 9, 125,3 pb le 8).",
+      "valeur": 132.5,
+      "date": "2026-12-11",
+      "detail": "OAT 10 ans 4,46 %, Bund 3,13 % : écart de 132,5 pb le 11 décembre (131,3 pb le 10, 129,5 pb le 9).",
       "source": {
         "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -378,13 +383,19 @@
       "lab": "Inflation prévue en 2027",
       "unite": "%",
       "groupe": "previsions",
-      "historique": [],
-      "valeur": 1.8,
-      "date": "2026-09-25",
-      "detail": "Prévision du gouvernement, jugée « consensuelle » par le HCFP ; 1,9 % pour l'OFCE.",
+      "historique": [
+        {
+          "valeur": 1.8,
+          "date": "2026-09-25",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf"
+        }
+      ],
+      "valeur": 2.4,
+      "date": "2026-12-11",
+      "detail": "Prévision du Gouvernement révisée de 1,8 % à 2,4 % pour 2027 (2,2 % au lieu de 2,1 % pour 2026), en même temps que la croissance (0,5 % en 2027 au lieu de 1 %), présentée par le ministre de l'économie à l'Assemblée en nouvelle lecture du PLF ; pas encore d'avis du HCFP sur ces hypothèses. 1,9 % pour l'OFCE (septembre).",
       "source": {
-        "t": "Avis du Haut Conseil des finances publiques n° 2026-5",
-        "u": "https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf"
+        "t": "Assemblée nationale, 2e séance du 11 décembre 2026, intervention de Roland Lescure (PLF 2027, nouvelle lecture)",
+        "u": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
       },
       "hypothese": "infl",
       "bornes": [
@@ -399,6 +410,11 @@
       "groupe": "previsions",
       "historique": [
         {
+          "valeur": 3.2,
+          "date": "2026-11-27",
+          "u": "https://www.insee.fr/fr/statistiques/9161375"
+        },
+        {
           "valeur": 3.7,
           "date": "2026-11-13",
           "u": "https://www.insee.fr/fr/statistiques/9131332"
@@ -409,12 +425,12 @@
           "u": "https://www.insee.fr/fr/statistiques/9107965"
         }
       ],
-      "valeur": 3.2,
-      "date": "2026-11-27",
-      "detail": "Indice harmonisé, estimation provisoire : +3,2 % sur un an en novembre (après +3,7 % en octobre), −0,7 % sur un mois, sous l'effet du repli des produits pétroliers. IPC +2,9 %. Résultat définitif attendu le 11 décembre.",
+      "valeur": 3.1,
+      "date": "2026-12-11",
+      "detail": "Indice harmonisé, résultat définitif : +3,1 % sur un an en novembre (estimation provisoire 3,2 %, après +3,7 % en octobre), −0,8 % sur un mois. IPC +2,8 %, inflation sous-jacente +1,5 %.",
       "source": {
-        "t": "En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an — Insee, Informations rapides n° 295, 27 novembre 2026",
-        "u": "https://www.insee.fr/fr/statistiques/9161375"
+        "t": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an — Insee, Informations rapides n° 297, 11 décembre 2026",
+        "u": "https://www.insee.fr/fr/statistiques/9189458"
       },
       "bornes": [
         -5,

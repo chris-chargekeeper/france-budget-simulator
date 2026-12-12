@@ -1,0 +1,412 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 12 décembre 2026 (journée du 11 déc. et nuit) : Assemblée (motions de censure PLFSS rejetées, 49.3 sur les recettes du PLF), RN renonce à censurer, Maréchal 7 Md€, Philippe (BFMTV, livre), contexte (spread, IPCH définitif, inflation 2027 révisée par le Gouvernement). Pas de nouveau sondage.",
+    "releve": "2026-12-12",
+    "annonces": [
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député RN de la Somme, président délégué du groupe RN à l'Assemblée nationale, spécialiste du budget",
+        "media": "Déclaration à la sortie de l'hémicycle (LCP)",
+        "quoi": "Après le 49.3 sur la partie recettes du PLF 2027, annonce que le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche : les amendements du Gouvernement (aucun retraité non imposable ne le devient, mesure réversible) lui suffisent, bien que le plafonnement à 1 000 € de l'abattement de 10 % des retraités soit maintenu.",
+        "verbatim": "Il n'y a plus de ligne rouge (...). Nous avons obtenu gain de cause et je ne peux que m'en féliciter",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le 10 décembre, Alloncle faisait du plafonnement de l'abattement des retraités une « ligne rouge » et Marine Le Pen voulait le rétablir entièrement ; le 11, le plafond à 1 000 € reste et le RN renonce à la censure, seule l'entrée de nouveaux retraités dans l'impôt étant évitée."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député RN de la Somme, président délégué du groupe RN à l'Assemblée nationale",
+        "media": "Matinale BFMTV-RMC",
+        "quoi": "Le matin, avant le compromis : le RN ne « sauve pas le gouvernement » en ne votant pas la censure du PLFSS, mais la censure du PLF reste « sur la table » tant que le plafonnement de l'abattement des retraités ne disparaît pas ; Marine Le Pen tranchera.",
+        "verbatim": "Nous allons faire pression jusqu'au bout pour que cette mesure disparaisse",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.bfmtv.com/politique/front-national/budget-jean-philippe-tanguy-dit-que-le-rn-ne-sauve-pas-le-gouvernement-en-ne-votant-pas-la-censure-aujourd-hui-mais-assure-qu-elle-reste-sur-la-table_AV-202612110282.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Revirement le jour même : l'après-midi, il renonce à la censure alors que le plafonnement est maintenu (déclaration à LCP)."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député RN de la Somme, président délégué du groupe RN à l'Assemblée nationale",
+        "media": "Assemblée nationale, 2e séance du 11 décembre 2026 (PLF 2027, nouvelle lecture)",
+        "quoi": "Dit le RN « totalement opposé » aux hausses d'impôt du budget et rappelle les 7,5 Md€ d'économies proposées par amendements pour les compenser ; attribue au Sénat 4 Md€ d'impôt sur le revenu en plus pour les retraités et revendique les deux amendements du Gouvernement obtenus « sous la pression de Marine Le Pen ».",
+        "verbatim": "Nous vous avons proposé 7,5 milliards d'économies pour les compenser, monsieur le premier ministre.",
+        "mesure": null,
+        "montant": 7.5,
+        "type": "economie",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Montant des amendements au PLF 2027, déjà annoncé le 9 décembre ; il ne se rattache pas au plan de 140 Md€ d'économies à l'horizon 2032, dont la ventilation n'est pas publiée."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "qui": "Sébastien Chenu",
+        "fonction": "Député RN du Nord, vice-président du RN, orateur du groupe RN sur les motions de censure",
+        "media": "Assemblée nationale, 1re séance du 11 décembre 2026 (motions de censure sur le PLFSS 2027)",
+        "quoi": "Explique que le RN ne vote pas la censure du PLFSS et affirme que le contre-budget du RN, « chiffré et publié », améliore le solde public de 71,6 Md€ dès 2027 ; énumère plus de 7 Md€ d'économies proposées par amendements (3,5 Md€ sur les agences et opérateurs, 2,4 Md€ sur les régions, un peu plus de 1 Md€ sur l'éolien, 300 M€ de non-remplacement d'un fonctionnaire territorial sur trois) et chiffre à 3,7 Md€ le plafonnement de l'abattement des retraités.",
+        "verbatim": "Chiffré et publié, celui-ci améliore le solde public de 71,6 milliards d'euros dès 2027.",
+        "mesure": null,
+        "montant": 71.6,
+        "type": "economie",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le contre-budget au PLF 2027 vise 2027 ; le plan présidentiel affiché revendique 140 Md€ d'économies à l'horizon 2032. Edwige Diaz parlait de 70 Md€ le 1er décembre, et Matthias Renault de 71,5 Md€ nets le 3 novembre ; Salmon chiffrait les agences à 3,4 Md€ le 10 décembre (ici 3,5 Md€)."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "qui": "Marion Maréchal",
+        "fonction": "Députée européenne, présidente d'Identité-Libertés, alliée de Marine Le Pen",
+        "media": "« Face à Élizabeth Martichoux », Bonjour ! La Matinale TF1",
+        "quoi": "Annonce 90 amendements du groupe RN et de ses alliés pour 7 Md€ d'économies sur le PLF 2027 ; la censure n'est « pas encore totalement décidée », Marine Le Pen sera « l'arbitre final ».",
+        "verbatim": "Il y a 90 amendements qui vont être déposés par le groupe RN et ses alliés pour proposer 7 milliards d'euros d'économie",
+        "mesure": null,
+        "montant": 7,
+        "type": "economie",
+        "source": "https://www.tf1info.fr/politique/videos/video-face-a-elizabeth-martichoux-marion-marechal-40064-2481265.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Jean-Philippe Tanguy (9 et 11 décembre) et Alloncle (10 décembre) chiffrent les mêmes amendements RN-UDR à 7,5 Md€ ; Marion Maréchal n'est ni candidate ni porte-parole de la campagne."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lr",
+        "qui": "Philippe Juvin",
+        "fonction": "Député LR des Hauts-de-Seine, rapporteur général du budget à l'Assemblée, soutien de Bruno Retailleau",
+        "media": "L'invité politique, Le Grand Matin Sud Radio",
+        "quoi": "Ne votera pas la censure ; plaide pour baisser la dépense publique, qu'il situe à 1 700 Md€, en demandant « est-ce qu'on ne peut pas faire 3 % de baisse », et aurait préféré une sous-indexation des retraites au plafonnement de l'abattement des retraités.",
+        "verbatim": "La dépense publique, pour que les gens comprennent, c'est 1 700 milliards. Donc est-ce qu'on ne peut pas faire 3 % de baisse de la dépense publique ?",
+        "mesure": null,
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.sudradio.fr/sud-radio/philippe-juvin-on-peut-battre-le-pen-et-melenchon-cest-quand-meme-extraordinaire",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme LR publié ; Philippe Juvin parle en rapporteur général, sans mandat de la campagne ; aucun montant en euros énoncé pour la baisse."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lfi",
+        "qui": "Mathilde Panot",
+        "fonction": "Présidente du groupe LFI-NFP à l'Assemblée nationale",
+        "media": "Assemblée nationale, 1re séance du 11 décembre 2026 (défense de la motion de censure sur le PLFSS)",
+        "quoi": "Dénonce les exonérations de cotisations sociales des entreprises, qu'elle chiffre à 83 Md€ par an « sans contrepartie », et promet avec Jean-Luc Mélenchon le « 100 % sécu », sans chiffrage.",
+        "verbatim": "qui coûte 83 milliards d'euros par an sans contrepartie",
+        "mesure": "alleg",
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Constat chiffré du coût actuel, pas le rendement d'une mesure du programme L'Avenir en commun 2027."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "hor",
+        "qui": "Frédéric Valletoux",
+        "fonction": "Député Horizons, orateur du groupe HOR sur les motions de censure",
+        "media": "Assemblée nationale, 1re séance du 11 décembre 2026",
+        "quoi": "Horizons soutenait l'amendement sénatorial abrogeant la suspension de la réforme des retraites, qui aurait rapporté 600 M€ dès 2027 ; juge « à courte vue » l'article réduisant de 3,7 Md€ les allègements de cotisations patronales.",
+        "verbatim": "Il aurait permis de réaliser 600 millions d'euros d'économies dès 2027.",
+        "mesure": "age",
+        "montant": 0.6,
+        "type": "economie",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Rendement de 2027 d'un amendement, pas de l'âge de 65 ans que porte Édouard Philippe ; pas de chiffrage poste par poste publié par le candidat. Député sans mandat de la campagne."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "eco",
+        "qui": "Eva Sas",
+        "fonction": "Députée Écologiste et social, oratrice du groupe sur le PLF 2027",
+        "media": "Assemblée nationale, 2e séance du 11 décembre 2026 (PLF 2027, nouvelle lecture)",
+        "quoi": "Estime qu'une politique de santé environnementale permettrait « jusqu'à 60 milliards d'euros d'économies » pour l'assurance maladie, et critique l'allègement de la surtaxe des grandes entreprises et la baisse de MaPrimeRénov' (−1,1 Md€).",
+        "verbatim": "Cela représente aussi jusqu'à 60 milliards d'euros d'économies possibles pour l'assurance maladie.",
+        "mesure": "ondam",
+        "montant": 60,
+        "type": "economie",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Potentiel global sans horizon ni mesure précise ; pas de programme présidentiel écologiste publié, et la candidature de Marine Tondelier est suspendue au vote des adhérents (jusqu'au 13 décembre)."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lr",
+        "qui": "Nicolas Ray",
+        "fonction": "Député Droite républicaine, rapporteur spécial. Ni porte-parole ni président de groupe",
+        "media": "Assemblée nationale, 2e séance du 11 décembre 2026 (PLF 2027, nouvelle lecture)",
+        "quoi": "Chiffre le plafonnement à 1 000 € de l'abattement des retraités à « plus de 5 milliards d'euros » de hausse d'impôts pour 8 millions de foyers, et réclame une allocation sociale unique plafonnée à 70 % du Smic et une AME resserrée.",
+        "verbatim": "soit une hausse d'impôts massive de plus de 5 milliards d'euros touchant 8 millions de foyers",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme LR publié ; chiffre du coût d'une mesure du Gouvernement, différent de ceux du RN (3,7 à 4 Md€). Député sans mandat de la campagne."
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "lfi",
+        "qui": "Gabriel Amard",
+        "fonction": "Sénateur LFI (non inscrit). Ni porte-parole ni responsable du programme",
+        "media": "Sénat, séance du 10 décembre 2026 (proposition de loi de nationalisation d'ArcelorMittal France, 2e lecture)",
+        "quoi": "Chiffre la nationalisation d'ArcelorMittal France à 3 à 4 Md€ ; l'article 1er est rejeté par 114 voix contre 230 (scrutin n° 254).",
+        "verbatim": "Nationaliser coûterait entre 3 milliards et 4 milliards d'euros.",
+        "mesure": null,
+        "montant": 3.5,
+        "type": "depense",
+        "source": "https://www.senat.fr/seances/s202612/s20261210/s20261210_mono.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Fourchette de 3 à 4 Md€ (milieu retenu) ; opération en capital que le programme LFI ne chiffre pas ; sénateur sans mandat de la campagne."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lfi",
+        "qui": "Éric Coquerel",
+        "fonction": "Député LFI, président de la commission des finances de l'Assemblée nationale",
+        "media": "RTL",
+        "quoi": "Annonce une motion de censure contre le 49.3 sur le PLF, accuse le RN d'être « la béquille du dernier budget macroniste » et promet de « réparer tout ça dans six mois ».",
+        "verbatim": "il va falloir qu'on répare tout ça dans six mois, ce qui ne sera pas une mince affaire, mais on le fera",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.rtl.fr/actu/politique/la-perspective-d-une-crise-financiere-est-ecartee-sebastien-lecornu-evite-la-censure-apres-un-nouveau-49-3-sur-la-partie-recettes-du-budget-7900706555",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Engagement trop général pour être comparé à L'Avenir en commun 2027."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "hor",
+        "qui": "Édouard Philippe",
+        "fonction": "Candidat Horizons à l'élection présidentielle",
+        "media": "Entretien BFMTV, enregistré en Allemagne",
+        "quoi": "Juge la France « le seul pays d'Europe à ne pas avoir réussi à remettre de l'ordre dans [ses] comptes » et estime qu'une crise politique née d'une censure n'apporterait rien.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Aucun chiffrage poste par poste publié par Édouard Philippe."
+      },
+      {
+        "date": "2026-12-09",
+        "parti": "hor",
+        "qui": "Édouard Philippe",
+        "fonction": "Candidat Horizons à l'élection présidentielle",
+        "media": "Livre « Le Pari de la vérité » (JC Lattès), rapporté par LCP le 11 décembre",
+        "quoi": "Dans son livre, réaffirme ses priorités : sortir des 35 heures, réformer les retraites (âge légal à 65 ans et 45 années de cotisations), réformer l'État et l'école ; propose des « votations annuelles » inscrites dans un article 11 bis de la Constitution.",
+        "verbatim": "Je n'ai jamais cru qu'on devait promettre tout et n'importe quoi à tout le monde pour gagner une élection",
+        "mesure": "age65",
+        "montant": null,
+        "type": "economie",
+        "source": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+        "verifie": false,
+        "contredit": "inconnu",
+        "ecart": "Contenu du livre lu dans le compte rendu de LCP, pas dans le livre lui-même ; aucun rendement énoncé. Les 45 années de cotisations n'avaient pas encore été relevées."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": null,
+        "qui": null,
+        "fonction": "Assemblée nationale, scrutins publics n° 10419 et 10420",
+        "media": "Assemblée nationale, 1re séance du 11 décembre 2026",
+        "quoi": "Rejet des deux motions de censure contre la première partie du PLFSS 2027 (majorité requise 288) : motion LFI-Écologistes-GDR 125 voix, motion PS 172 voix ; aucune voix RN, EPR, DR, HOR ni UDR. Le Premier ministre engage ensuite le 49.3 sur la deuxième partie du PLFSS, puis sur la partie recettes du PLF 2027 ; les nouvelles motions sont examinées le 14 décembre.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10420",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Résultat de vote, sans engagement programmatique."
+      }
+    ],
+    "contexte": {
+      "spread": {
+        "valeur": 132.5,
+        "date": "2026-12-11",
+        "detail": "OAT 10 ans 4,46 %, Bund 3,13 % : écart de 132,5 pb le 11 décembre (131,3 pb le 10, 129,5 pb le 9).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      },
+      "ipch": {
+        "valeur": 3.1,
+        "date": "2026-12-11",
+        "detail": "Indice harmonisé, résultat définitif : +3,1 % sur un an en novembre (estimation provisoire 3,2 %, après +3,7 % en octobre), −0,8 % sur un mois. IPC +2,8 %, inflation sous-jacente +1,5 %.",
+        "source": {
+          "t": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an — Insee, Informations rapides n° 297, 11 décembre 2026",
+          "u": "https://www.insee.fr/fr/statistiques/9189458"
+        }
+      },
+      "infl27": {
+        "valeur": 2.4,
+        "date": "2026-12-11",
+        "detail": "Prévision du Gouvernement révisée de 1,8 % à 2,4 % pour 2027 (2,2 % au lieu de 2,1 % pour 2026), en même temps que la croissance (0,5 % en 2027 au lieu de 1 %), présentée par le ministre de l'économie à l'Assemblée en nouvelle lecture du PLF ; pas encore d'avis du HCFP sur ces hypothèses. 1,9 % pour l'OFCE (septembre).",
+        "source": {
+          "t": "Assemblée nationale, 2e séance du 11 décembre 2026, intervention de Roland Lescure (PLF 2027, nouvelle lecture)",
+          "u": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+        }
+      }
+    },
+    "europe": {
+      "russie": [
+        {
+          "candidat": "hor",
+          "date": "2026-12-11",
+          "fait": "Sur BFMTV, Édouard Philippe appelle à « continuer à aider » l'Ukraine à se défendre et juge que cesser l'aide reviendrait à dire à Vladimir Poutine de « continuer à pousser ».",
+          "source": {
+            "t": "Ce qu'il faut retenir de l'interview d'Édouard Philippe — BFMTV, 11 décembre 2026",
+            "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-12",
+    "applique": "2026-12-12",
+    "ajouts": [
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "quoi": "Après le 49.3 sur la partie recettes du PLF 2027, annonce que le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche : les amendements du Gouvernement (aucun retraité non imposable ne le devient, mesure réversible) lui suffisent, bien que le plafonnement à 1 000 € de l'abattement de 10 % des retraités soit maintenu.",
+        "source": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "quoi": "Le matin, avant le compromis : le RN ne « sauve pas le gouvernement » en ne votant pas la censure du PLFSS, mais la censure du PLF reste « sur la table » tant que le plafonnement de l'abattement des retraités ne disparaît pas ; Marine Le Pen tranchera.",
+        "source": "https://www.bfmtv.com/politique/front-national/budget-jean-philippe-tanguy-dit-que-le-rn-ne-sauve-pas-le-gouvernement-en-ne-votant-pas-la-censure-aujourd-hui-mais-assure-qu-elle-reste-sur-la-table_AV-202612110282.html"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "quoi": "Dit le RN « totalement opposé » aux hausses d'impôt du budget et rappelle les 7,5 Md€ d'économies proposées par amendements pour les compenser ; attribue au Sénat 4 Md€ d'impôt sur le revenu en plus pour les retraités et revendique les deux amendements du Gouvernement obtenus « sous la pression de Marine Le Pen ».",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "quoi": "Explique que le RN ne vote pas la censure du PLFSS et affirme que le contre-budget du RN, « chiffré et publié », améliore le solde public de 71,6 Md€ dès 2027 ; énumère plus de 7 Md€ d'économies proposées par amendements (3,5 Md€ sur les agences et opérateurs, 2,4 Md€ sur les régions, un peu plus de 1 Md€ sur l'éolien, 300 M€ de non-remplacement d'un fonctionnaire territorial sur trois) et chiffre à 3,7 Md€ le plafonnement de l'abattement des retraités.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "rn",
+        "quoi": "Annonce 90 amendements du groupe RN et de ses alliés pour 7 Md€ d'économies sur le PLF 2027 ; la censure n'est « pas encore totalement décidée », Marine Le Pen sera « l'arbitre final ».",
+        "source": "https://www.tf1info.fr/politique/videos/video-face-a-elizabeth-martichoux-marion-marechal-40064-2481265.html"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lr",
+        "quoi": "Ne votera pas la censure ; plaide pour baisser la dépense publique, qu'il situe à 1 700 Md€, en demandant « est-ce qu'on ne peut pas faire 3 % de baisse », et aurait préféré une sous-indexation des retraites au plafonnement de l'abattement des retraités.",
+        "source": "https://www.sudradio.fr/sud-radio/philippe-juvin-on-peut-battre-le-pen-et-melenchon-cest-quand-meme-extraordinaire"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lfi",
+        "quoi": "Dénonce les exonérations de cotisations sociales des entreprises, qu'elle chiffre à 83 Md€ par an « sans contrepartie », et promet avec Jean-Luc Mélenchon le « 100 % sécu », sans chiffrage.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "hor",
+        "quoi": "Horizons soutenait l'amendement sénatorial abrogeant la suspension de la réforme des retraites, qui aurait rapporté 600 M€ dès 2027 ; juge « à courte vue » l'article réduisant de 3,7 Md€ les allègements de cotisations patronales.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-vendredi-11-decembre-2026"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "eco",
+        "quoi": "Estime qu'une politique de santé environnementale permettrait « jusqu'à 60 milliards d'euros d'économies » pour l'assurance maladie, et critique l'allègement de la surtaxe des grandes entreprises et la baisse de MaPrimeRénov' (−1,1 Md€).",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lr",
+        "quoi": "Chiffre le plafonnement à 1 000 € de l'abattement des retraités à « plus de 5 milliards d'euros » de hausse d'impôts pour 8 millions de foyers, et réclame une allocation sociale unique plafonnée à 70 % du Smic et une AME resserrée.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+      },
+      {
+        "date": "2026-12-10",
+        "parti": "lfi",
+        "quoi": "Chiffre la nationalisation d'ArcelorMittal France à 3 à 4 Md€ ; l'article 1er est rejeté par 114 voix contre 230 (scrutin n° 254).",
+        "source": "https://www.senat.fr/seances/s202612/s20261210/s20261210_mono.html"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "lfi",
+        "quoi": "Annonce une motion de censure contre le 49.3 sur le PLF, accuse le RN d'être « la béquille du dernier budget macroniste » et promet de « réparer tout ça dans six mois ».",
+        "source": "https://www.rtl.fr/actu/politique/la-perspective-d-une-crise-financiere-est-ecartee-sebastien-lecornu-evite-la-censure-apres-un-nouveau-49-3-sur-la-partie-recettes-du-budget-7900706555"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "hor",
+        "quoi": "Juge la France « le seul pays d'Europe à ne pas avoir réussi à remettre de l'ordre dans [ses] comptes » et estime qu'une crise politique née d'une censure n'apporterait rien.",
+        "source": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
+      },
+      {
+        "date": "2026-12-09",
+        "parti": "hor",
+        "quoi": "Dans son livre, réaffirme ses priorités : sortir des 35 heures, réformer les retraites (âge légal à 65 ans et 45 années de cotisations), réformer l'État et l'école ; propose des « votations annuelles » inscrites dans un article 11 bis de la Constitution.",
+        "source": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": null,
+        "quoi": "Rejet des deux motions de censure contre la première partie du PLFSS 2027 (majorité requise 288) : motion LFI-Écologistes-GDR 125 voix, motion PS 172 voix ; aucune voix RN, EPR, DR, HOR ni UDR. Le Premier ministre engage ensuite le 49.3 sur la deuxième partie du PLFSS, puis sur la partie recettes du PLF 2027 ; les nouvelles motions sont examinées le 14 décembre.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10420"
+      },
+      {
+        "europe": "hor.faits.russie",
+        "date": "2026-12-11",
+        "quoi": "Sur BFMTV, Édouard Philippe appelle à « continuer à aider » l'Ukraine à se défendre et juge que cesser l'aide reviendrait à dire à Vladimir Poutine de « continuer à pousser ».",
+        "source": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "contexte.spread",
+        "avant": 131.3,
+        "apres": 132.5,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "contexte.ipch",
+        "avant": 3.2,
+        "apres": 3.1,
+        "source": "https://www.insee.fr/fr/statistiques/9189458"
+      },
+      {
+        "quoi": "contexte.infl27",
+        "avant": 1.8,
+        "apres": 2.4,
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+      }
+    ]
+  }
+}
