@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -987,6 +987,30 @@
   },
   "sondages": [
     {
+      "terrain_fin": "2026-12-11",
+      "echantillon": 1506,
+      "source": {
+        "t": "Les Français et l'élection présidentielle 2027 — Elabe pour BFMTV et La Tribune Dimanche, 12 décembre 2026",
+        "u": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+      },
+      "scores": {
+        "rn": 30,
+        "lfi": 17,
+        "lr": 2.5,
+        "ren": 3,
+        "hor": 6.5,
+        "ps": 11.5,
+        "eco": 1.5,
+        "ne": 14.5,
+        "rec": 3
+      },
+      "date": "2026-12-12",
+      "institut": "Elabe",
+      "commanditaire": "BFMTV et La Tribune Dimanche",
+      "hypothese": "Configuration 1 (seule à tester les 9 candidats suivis) : Arthaud, Roussel, Mélenchon, Tondelier, Glucksmann, Polony, Riner, Villepin, Attal, Philippe, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour",
+      "terrain_debut": "2026-12-10"
+    },
+    {
       "terrain_fin": "2026-12-09",
       "terrain_debut": "2026-12-07",
       "scores": {
@@ -1151,13 +1175,13 @@
       "terrain_debut": "2026-11-12",
       "date": "2026-11-19",
       "terrain_fin": "2026-11-17"
-    },
+    }
+  ],
+  "sondages_historique": [
     {
       "institut": "Elabe",
-      "terrain_debut": "2026-11-12",
+      "commanditaire": "BFMTV et La Tribune Dimanche",
       "terrain_fin": "2026-11-13",
-      "date": "2026-11-14",
-      "hypothese": "Configuration 6 (seule à tester les 9 candidats suivis) : Tondelier pour les écologistes, Philippe et Attal pour le bloc central, Lisnard, Retailleau, Teddy Riner et Natacha Polony candidats ; sans Villepin ni Ruffin",
       "scores": {
         "rn": 31,
         "lfi": 17,
@@ -1169,15 +1193,8 @@
         "ne": 8,
         "rec": 3
       },
-      "echantillon": 1500,
-      "commanditaire": "BFMTV et La Tribune Dimanche",
-      "source": {
-        "t": "Les Français et l'élection présidentielle 2027 – sondage Elabe pour BFMTV et La Tribune Dimanche, 14 novembre 2026",
-        "u": "https://elabe.fr/fichier-pdf/13399-les-francais-et-lelection-presidentielle-2027/"
-      }
-    }
-  ],
-  "sondages_historique": [
+      "u": "https://elabe.fr/fichier-pdf/13399-les-francais-et-lelection-presidentielle-2027/"
+    },
     {
       "institut": "OpinionWay",
       "commanditaire": "CNews",
