@@ -1,4 +1,4 @@
-# quipaie2027.fr — résultats complets (données au 2026-12-13)
+# quipaie2027.fr — résultats complets (données au 2026-12-14)
 
 > Simulateur budgétaire neutre de la présidentielle 2027. Pour chaque candidat : déficit et dette publics en 2032, effets sur l'emploi et le chômage, et chaque mesure avec son chiffrage. Même moteur et mêmes hypothèses que la page ; mêmes règles pour tous les candidats.
 
@@ -6,13 +6,13 @@ Licence : Licence Ouverte / Open Licence 2.0 (Etalab) (https://www.etalab.gouv.f
 
 ## Si rien ne change
 
-Déficit public de 7,0 % du PIB et dette de 134,0 % du PIB en 2032.
+Déficit public de 7,0 % du PIB et dette de 133,9 % du PIB en 2032.
 
 ## Marine Le Pen (Rassemblement national)
 
 Page : https://quipaie2027.fr/candidat-marine-le-pen.html
 
-Le programme de Marine Le Pen (Rassemblement national) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,9 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 133,6 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 5,7 % du PIB : l'écart vient de mesures que le parti chiffre à +46,8 Md€ par an en 2032, quand les chiffrages indépendants donnent +3,4 Md€.
+Le programme de Marine Le Pen (Rassemblement national) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,9 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 133,5 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 5,6 % du PIB : l'écart vient de mesures que le parti chiffre à +46,8 Md€ par an en 2032, quand les chiffrages indépendants donnent +3,4 Md€.
 
 - Statut : Programme en partie chiffré par le parti, complété par le simulateur
 - Solidité du budget annoncé : fragile (Détail du total annoncé : 3/4 — 59 % du total annoncé (140 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 2/4 — sur les 118 Md€ de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de 37 % de celui que donnent les chiffrages indépendants; Ampleur du changement : 2/4 — le total annoncé représente 3,8 % du PIB en 2032)
@@ -92,11 +92,11 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
 
 Page : https://quipaie2027.fr/candidat-jean-luc-melenchon.html
 
-Le programme de Jean-Luc Mélenchon (La France insoumise) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 9,4 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 142,1 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 7,8 % du PIB : l'écart vient de mesures que le parti chiffre à −32,0 Md€ par an en 2032, quand les chiffrages indépendants donnent −88,8 Md€.
+Le programme de Jean-Luc Mélenchon (La France insoumise) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 9,4 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 142,0 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 7,8 % du PIB : l'écart vient de mesures que le parti chiffre à −32,0 Md€ par an en 2032, quand les chiffrages indépendants donnent −88,8 Md€.
 
 - Statut : Programme en partie chiffré par le parti, complété par le simulateur
 - Solidité du budget annoncé : fragile (Détail du total annoncé : 4/4 — 100 % du total annoncé (106 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 2/4 — sur les 165 Md€ de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de 34 % de celui que donnent les chiffrages indépendants; Ampleur du changement : 1/4 — ses mesures déplacent 4,7 % du PIB en 2032)
-- Candidature : Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre
+- Candidature : Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; soutenu par Les Écologistes, dont les adhérents ont approuvé à 67 % l'accord de coalition (13 décembre 2026), et par le FLNKS (congrès du 12 décembre 2026)
 - Annonce du parti : Programme publié le 6 novembre ; 106,4 Md€ de recettes chiffrées pour 2027
 - Effets en 2032 par rapport à « si rien ne change » : emplois −627 000 (de −1 298 000 à +121 000), chômage +0,2 point, PIB −0,08 %, taux d'emprunt de l'État +0,24 point
 
@@ -184,7 +184,7 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
 
 Page : https://quipaie2027.fr/candidat-bruno-retailleau.html
 
-Le programme de Bruno Retailleau (Les Républicains) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,3 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 131,9 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 5,3 % du PIB : l'écart vient de mesures que le parti chiffre à +68,5 Md€ par an en 2032, quand les chiffrages indépendants donnent +32,0 Md€.
+Le programme de Bruno Retailleau (Les Républicains) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,2 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 131,8 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 5,3 % du PIB : l'écart vient de mesures que le parti chiffre à +68,5 Md€ par an en 2032, quand les chiffrages indépendants donnent +32,0 Md€.
 
 - Statut : Programme en partie chiffré par le parti, complété par le simulateur
 - Solidité du budget annoncé : fragile (Détail du total annoncé : 3/4 — 68 % du total annoncé (197 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 2/4 — sur les 107 Md€ de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de 34 % de celui que donnent les chiffrages indépendants; Ampleur du changement : 1/4 — le total annoncé représente 5,3 % du PIB en 2032)
@@ -251,7 +251,7 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
 
 Page : https://quipaie2027.fr/candidat-gabriel-attal.html
 
-Le programme de Gabriel Attal (Renaissance) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,3 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 131,1 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 6,1 % du PIB : l'écart vient de mesures que le parti chiffre à +33,0 Md€ par an en 2032, quand les chiffrages indépendants donnent +24,0 Md€.
+Le programme de Gabriel Attal (Renaissance) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,3 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 131,1 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 6,0 % du PIB : l'écart vient de mesures que le parti chiffre à +33,0 Md€ par an en 2032, quand les chiffrages indépendants donnent +24,0 Md€.
 
 - Statut : Total annoncé par le parti, sans détail par mesure : le scénario est reconstitué par le site à partir de ses positions publiques
 - Solidité du budget annoncé : fragile (Détail du total annoncé : 1/4 — 18 % du total annoncé (150 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 2/4 — sur les 20 Md€ de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de 45 % de celui que donnent les chiffrages indépendants; Ampleur du changement : 4/4 — ses mesures déplacent 1,1 % du PIB en 2032)
@@ -318,7 +318,7 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
 
 Page : https://quipaie2027.fr/candidat-edouard-philippe.html
 
-Le programme de Édouard Philippe (Horizons) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,9 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 135,1 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 6,2 % du PIB : l'écart vient de mesures que le parti chiffre à +36,0 Md€ par an en 2032, quand les chiffrages indépendants donnent +11,0 Md€.
+Le programme de Édouard Philippe (Horizons) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,9 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 135,0 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 6,2 % du PIB : l'écart vient de mesures que le parti chiffre à +36,0 Md€ par an en 2032, quand les chiffrages indépendants donnent +11,0 Md€.
 
 - Statut : Total annoncé par le parti, sans détail par mesure : le scénario est reconstitué par le site à partir de ses positions publiques
 - Solidité du budget annoncé : fragile (Détail du total annoncé : 2/4 — 33 % du total annoncé (150 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 3/4 — sur les 100 Md€ de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de 25 % de celui que donnent les chiffrages indépendants; Ampleur du changement : 2/4 — ses mesures déplacent 4,2 % du PIB en 2032)
@@ -386,7 +386,7 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
 
 Page : https://quipaie2027.fr/candidat-raphael-glucksmann.html
 
-Le programme de Raphaël Glucksmann (Parti socialiste / Place publique) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 7,1 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 133,7 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 6,8 % du PIB : l'écart vient de mesures que le parti chiffre à +5,3 Md€ par an en 2032, quand les chiffrages indépendants donnent −4,6 Md€.
+Le programme de Raphaël Glucksmann (Parti socialiste / Place publique) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 7,1 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 133,6 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 6,8 % du PIB : l'écart vient de mesures que le parti chiffre à +5,3 Md€ par an en 2032, quand les chiffrages indépendants donnent −4,6 Md€.
 
 - Statut : Scénario reconstitué par le site : le parti n'a pas publié de chiffrage, les mesures sont tirées de ses positions publiques
 - Solidité du budget annoncé : très fragile (Détail du total annoncé : 1/4 — aucun total annoncé, rien à vérifier; Écart aux chiffrages indépendants : 1/4 — aucun total annoncé, rien à confronter; Ampleur du changement : 4/4 — ses mesures déplacent 1,5 % du PIB en 2032)
@@ -456,79 +456,11 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
   - 22 mars 2021 : La Chine a inscrit Raphaël Glucksmann parmi dix personnalités européennes visées par des sanctions, en réponse aux sanctions de l'Union européenne liées au Xinjiang (action du gouvernement chinois). (https://www.lalibre.be/international/europe/2021/03/23/les-europeens-protestent-contre-les-methodes-inacceptables-de-la-chine-OTY2N63CIRCXXPDLJK2WN2MOHM/)
 - Votes de son parti (Chine) : 7 votes vers « Fermeté envers Pékin », 0 vers « Ouverture à Pékin », 0 abstention, sur 7 votes où le parti avait des élus (chaque vote compté selon ce qu'il signifie, pas selon « pour » ou « contre ») (au Parlement européen seulement : aucun député).
 
-## Marine Tondelier (Les Écologistes)
-
-Page : https://quipaie2027.fr/candidat-marine-tondelier.html
-
-Le programme de Marine Tondelier (Les Écologistes) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 7,3 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 134,4 % du PIB.
-
-- Statut : Scénario reconstitué par le site : le parti n'a pas publié de chiffrage, les mesures sont tirées de ses positions publiques
-- Solidité du budget annoncé : très fragile (Détail du total annoncé : 1/4 — aucun total annoncé, rien à vérifier; Écart aux chiffrages indépendants : 1/4 — aucun total annoncé, rien à confronter; Ampleur du changement : 4/4 — ses mesures déplacent 1,9 % du PIB en 2032)
-- Candidature : Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature
-- Annonce du parti : Amendements chiffrés au budget 2027, pas de chiffrage présidentiel
-- Effets en 2032 par rapport à « si rien ne change » : emplois +75 000 (de +17 000 à +252 000), chômage −0,2 point, PIB +0,63 %, taux d'emprunt de l'État −0,06 point
-
-Mesures (effet sur le solde en 2032 ; fourchette publiée ; montant annoncé par le parti) :
-
-- Plan d'investissement écologique (rénovation, réseaux, ferroviaire) (dépense nouvelle) : −30,0 Md€ ; 5,0 à 30,0 Md€
-- Rabot des niches fiscales et des aides aux entreprises (économie) : +10,0 Md€ ; 5,0 à 25,0 Md€
-- ISF climatique (assiette élargie, barème progressif) (recette nouvelle) : +7,3 Md€ ; 5,0 à 15,0 Md€
-- Surtaxe sur les héritages au-delà de 4 M€ (+10 points, +20 au-delà de 13 M€), pacte Dutreil resserré, plus-values latentes taxées à la transmission (recette nouvelle) : +5,1 Md€ ; 5,0 à 10,0 Md€ ; annoncé 15,0 Md€
-- Montée en charge de la branche autonomie (grand âge) (dépense nouvelle) : −5,0 Md€ ; 3,0 à 9,0 Md€
-- Recrutements dans la santé, l'école et la justice (dépense nouvelle) : −4,0 Md€ ; 2,0 à 8,0 Md€
-- Contribution sur les superprofits (énergie, transport, finance) (recette nouvelle) : +3,0 Md€ ; 2,0 à 15,0 Md€ ; annoncé 2,8 Md€
-- Rabot du crédit d'impôt recherche (recette nouvelle) : +3,0 Md€ ; 2,0 à 7,0 Md€
-
-L'Europe et les grandes puissances (même grille pour tous ; une case non précisée compte zéro) :
-
-- L'Europe : 0 point sur une échelle de −7 (moins d'Europe) à +2 (plus d'Europe), 3 réponses connues sur 5
-  - Sortir de l'UE ou de l'euro : Ne le propose pas — Les Écologistes défendent l'approfondissement du fédéralisme européen et une défense européenne ; aucune proposition de sortie. (Conseil fédéral des Écologistes, contribution « Europe de la défense », 14-15 juin 2025, https://cf.eelv.fr/wp-content/uploads/sites/6/2025/06/CF-2025-06-1415-vcontrib-europe.pdf)
-  - Faire primer le droit français sur le droit européen : Non précisé
-  - Ne plus appliquer, seul, certaines règles européennes : Le propose — Le projet d'accord avec La France insoumise, que Marine Tondelier soutient et que les adhérents écologistes votent du 10 au 13 décembre 2026, prévoit des décisions « temporairement dérogatoires » aux règles européennes quand elles empêchent de tenir les engagements écologiques et sociaux, et la fin du Semestre européen. (Ce que contient l'accord entre les insoumis et les écologistes — LCP, 1er décembre 2026, https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les)
-  - Contribution de la France au budget européen : Non précisé
-  - Aller plus loin ensemble (défense commune, emprunt commun, décisions à la majorité) : Pour — Le Conseil fédéral des Écologistes juge qu'une stratégie de défense commune suppose « un saut fédéral » et vise à terme un « corps d'armée européen » ; le projet 2027 veut aussi accélérer l'accueil de nouveaux États membres. (Motion « Europe de la Défense », Conseil fédéral des Écologistes, 4-5 octobre 2025 (adoptée à 69,23 %), https://cf.eelv.fr/wp-content/uploads/sites/6/2025/10/CF-2025-10-45-MA-europe-defense.pdf)
-- La Russie et l'Ukraine : +5 points sur une échelle de −9 (désengagement) à +9 (soutien renforcé), 3 réponses connues sur 6
-  - Aide militaire (armes, matériel, formation) : La poursuivre — Le parti veut venir en aide à l'Ukraine et la soutenir, y compris militairement. (Conseil fédéral des Écologistes, contribution « Europe de la défense », 14-15 juin 2025, https://cf.eelv.fr/wp-content/uploads/sites/6/2025/06/CF-2025-06-1415-vcontrib-europe.pdf)
-  - Aide financière : L'augmenter — Le projet 2027 prévoit un soutien économique à l'Ukraine et l'affectation des 140 Md€ d'avoirs russes gelés aux réparations de guerre et au remboursement du prêt européen. (Projet 2027 des Écologistes, mesures Europe n° 3 et 6, relayé par Votons 2027, https://votons-2027.fr/candidats/tondelier/programme/europe)
-  - Sanctions contre la Russie, avoirs russes gelés : Les renforcer — Le projet 2027 demande l'arrêt immédiat des importations de gaz, d'uranium et d'engrais russes et biélorusses et l'affectation des avoirs russes gelés à l'Ukraine ; Marine Tondelier s'est dite « choquée » par ceux qui refusent de geler ces avoirs. (Augmentation du budget de la défense : « c'est la solidarité nationale qui doit jouer », affirme Marine Tondelier — Public Sénat, 14 mars 2025, https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier)
-  - Soldats français pour garantir un cessez-le-feu : Non précisé
-  - Entrée de l'Ukraine dans l'UE : Non précisé
-  - Entrée de l'Ukraine dans l'OTAN : Non précisé
-- Les États-Unis : +5 points sur une échelle de −5 (proche de Washington) à +6 (à distance de Washington), 4 réponses connues sur 5
-  - Place de la France dans l'OTAN : Quitter l'OTAN — Elle souscrit au projet d'accord avec LFI qui prévoit une sortie graduelle de l'OTAN, en commençant par le commandement intégré, à mesure que se construit une défense européenne. (« "Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord" avec LFI pour la présidentielle, affirme Marine Tondelier » — franceinfo, 2 décembre 2026, https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html)
-  - Acheter européen plutôt qu'américain pour l'armement : Pour une préférence européenne — Le projet d'accord qu'elle a négocié avec LFI prévoit d'exiger, dans tout programme européen d'achat d'armement, l'achat de matériel souverain sous licence d'un État membre de l'Union européenne. (Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr, https://melenchon2027.fr/programme/les-accords-de-coalition/)
-  - Face aux droits de douane américains : Non précisé
-  - Taxer ou encadrer les géants américains du numérique : Pour — Dans un entretien à Libération, elle juge nécessaire de menacer des plateformes comme X d'une interdiction pendant les élections. (« Ingérences dans la présidentielle : il ne faut pas avoir "la main qui tremble" face à TikTok et X, exhorte Glucksmann » — AFP (La Gazette France), 5 août 2026, https://www.lagazettefrance.fr/article/ingerences-dans-la-presidentielle-il-ne-faut-pas-avoir-la-main-qui-tremble-face-a-tiktok-et-x-exhorte-glucksmann)
-  - Ce qu'il dit de la politique de Donald Trump envers l'Europe : La critique — Elle écrit que Donald Trump menace, insulte et « vassalise » les États européens. (« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026, https://legrandcontinent.eu/fr/?p=369519)
-- La Chine : +3 points sur une échelle de −5 (ouverture à Pékin) à +5 (fermeté envers Pékin), 4 réponses connues sur 5
-  - Droits de douane sur les voitures électriques chinoises : Non précisé
-  - Filtrer les investissements et équipements chinois (5G, ports, rachats) : Pour — Elle demande que les investissements chinois soient limités, contrôlés et assortis de contreparties. (« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026, https://marinetondelier.fr/blog/sortir-fascination-chine)
-  - Restreindre TikTok et les applications chinoises : En partie — Le projet d'accord qu'elle a négocié avec LFI vise les ingérences passant par les plateformes « des Big Tech états-uniennes ou chinoises » et prévoit leur régulation, sans interdiction d'application. (Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr, https://melenchon2027.fr/programme/les-accords-de-coalition/)
-  - Réduire la dépendance aux produits chinois (terres rares, solaire, médicaments) : Par des barrières (taxes, quotas, préférence européenne) — Elle demande que l'Union européenne serve de levier de protection et de réindustrialisation face aux surcapacités chinoises. (« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026, https://marinetondelier.fr/blog/sortir-fascination-chine)
-  - Ouïghours, Hong Kong, Taïwan : critiquer Pékin : Critique Pékin — Elle cite la négation du génocide des Ouïghours, la répression à Hong Kong et les menaces militaires contre Taïwan pour refuser toute complaisance avec le régime chinois. (« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026, https://marinetondelier.fr/blog/sortir-fascination-chine)
-- Rapport à la Russie, faits relevés :
-  - 30 novembre 2026 : Le projet d'accord avec La France insoumise, que Marine Tondelier soutient, condamne l'invasion de l'Ukraine et affirme que « l'agression russe menace la paix en Europe ». (https://melenchon2027.fr/programme/les-accords-de-coalition/)
-  - 5 octobre 2025 : Le Conseil fédéral des Écologistes qualifie l'invasion de l'Ukraine de « violation flagrante du droit international » et évoque la « menace existentielle que fait peser la Russie de Poutine » sur la sécurité européenne. (https://cf.eelv.fr/wp-content/uploads/sites/6/2025/10/CF-2025-10-45-MA-europe-defense.pdf)
-  - 14 mars 2025 : Marine Tondelier qualifie de « patriotes de pacotille » ceux qui s'opposent au gel des avoirs russes et estime que le pacifisme ne doit pas signifier laisser des pays « se faire amputer d'une partie de leur territoire ». (https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier)
-  - 12 mars 2024 : Le groupe écologiste vote pour l'accord bilatéral de sécurité franco-ukrainien, tout en critiquant la « rhétorique belliciste » d'Emmanuel Macron. (https://lcp.fr/actualites/l-assemblee-nationale-soutient-largement-l-accord-avec-l-ukraine-sans-le-rn-qui-s)
-- Votes de son parti (Russie et Ukraine) : 22 votes vers « Soutien renforcé », 0 vers « Désengagement », 0 abstention, sur 22 votes où le parti avait des élus (chaque vote compté selon ce qu'il signifie, pas selon « pour » ou « contre »).
-- Rapport aux États-Unis, faits relevés :
-  - 9 novembre 2026 : Elle soutient l'aide militaire à l'Ukraine « malgré les trahisons de Trump ». (https://legrandcontinent.eu/fr/?p=369519)
-  - 4 septembre 2026 : Elle cite la méthode de Donald Trump consistant à « inonder la zone de merde » pour défendre l'interdiction du mensonge en politique. (https://marinetondelier.fr/blog/il-faut-interdire-le-mensonge-en-politique)
-  - 9 avril 2026 : Marine Tondelier écrit que le remplacement du gaz russe par du gaz de schiste américain donne « à l'Amérique de Trump un moyen de faire chanter l'Union européenne ». (https://marinetondelier.fr/blog/crise-au-moyen-orient-construire-une-economie-souveraine-post-petrole)
-- Votes de son parti (États-Unis) : 5 votes vers « À distance de Washington », 0 vers « Proche de Washington », 0 abstention, sur 5 votes où le parti avait des élus (chaque vote compté selon ce qu'il signifie, pas selon « pour » ou « contre »).
-- Rapport à la Chine, faits relevés :
-  - 1er décembre 2026 : Le projet d'accord publié avec LFI indique, sur le détroit de Taïwan, l'attachement à la liberté de circulation et à « un règlement pacifique du conflit dans le respect du droit international ». (https://melenchon2027.fr/programme/les-accords-de-coalition/)
-  - 9 novembre 2026 : Elle écrit que « la Chine achète des soutiens à coups d'investissements industriels ». (https://legrandcontinent.eu/fr/?p=369519)
-  - 21 avril 2026 : Elle publie une note intitulée « Sortir de la fascination pour la Chine », en réponse à des propos de Jean-Luc Mélenchon du 16 avril, où elle écrit qu'elle ne fera « pas de la Chine un ennemi par principe » mais la bloquera « partout où elle cherchera à faire reculer la démocratie ». (https://marinetondelier.fr/blog/sortir-fascination-chine)
-  - 9 avril 2026 : Elle écrit que l'économie chinoise « reste de bout en bout tributaire du charbon » et la désigne comme une dictature. (https://marinetondelier.fr/blog/crise-au-moyen-orient-construire-une-economie-souveraine-post-petrole)
-- Votes de son parti (Chine) : 7 votes vers « Fermeté envers Pékin », 0 vers « Ouverture à Pékin », 0 abstention, sur 7 votes où le parti avait des élus (chaque vote compté selon ce qu'il signifie, pas selon « pour » ou « contre ») (au Parlement européen seulement : aucun député).
-
 ## Budget apolitique (calculé par une IA, hors course)
 
 Page : https://quipaie2027.fr/budget-apolitique.html
 
-Le budget apolitique calculé par une intelligence artificielle conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,7 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 132,3 % du PIB.
+Le budget apolitique calculé par une intelligence artificielle conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,7 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 132,2 % du PIB.
 
 - Statut : Budget calculé par une intelligence artificielle, hors course : ce n'est le programme de personne
 - Candidature : Pas un candidat : un budget calculé par l'intelligence artificielle, à partir des chiffrages publiés
@@ -555,7 +487,7 @@ Mesures (effet sur le solde en 2032 ; fourchette publiée ; montant annoncé par
 
 Page : https://quipaie2027.fr/candidat-david-lisnard.html
 
-Le programme de David Lisnard (Nouvelle Énergie) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,3 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 131,7 % du PIB.
+Le programme de David Lisnard (Nouvelle Énergie) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,2 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 131,6 % du PIB.
 
 - Statut : Programme en partie chiffré par le parti, complété par le simulateur
 - Solidité du budget annoncé : très fragile (Détail du total annoncé : 1/4 — 1 % du total annoncé (200 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 1/4 — le parti chiffre lui-même moins de 5 Md€ de ses mesures, rien à confronter; Ampleur du changement : 1/4 — le total annoncé représente 5,4 % du PIB en 2032)
@@ -605,6 +537,7 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
   - Réduire la dépendance aux produits chinois (terres rares, solaire, médicaments) : Non précisé
   - Ouïghours, Hong Kong, Taïwan : critiquer Pékin : Critique Pékin — Dans son livre Ainsi va la France (2025), David Lisnard range la Chine, qui « accroît sa pression sur Taïwan », parmi les « empires illibéraux » et appelle les démocraties à la résistance face à ces « autocrates conquérants ». (Quelle est la position de David Lisnard sur la guerre en Ukraine ? (citations du livre Ainsi va la France, 2025) — Nouvelle Énergie, mis à jour le 27 novembre 2026, https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)
 - Rapport à la Russie, faits relevés :
+  - 13 décembre 2026 : Au meeting de Lyon, David Lisnard dit que la France a raison de soutenir l'indépendance de l'Ukraine avec ses alliés européens et que la paix « ne peut pas être une victoire de la Russie ». (https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-la-paix-en-ukraine-ne-peut-pas-etre-une-victoire-de-la-russie-affirme-david-lisnard-2481701.html)
   - 20 avril 2026 : Sur BFMTV, il estime que la France est incapable de maintenir son soutien à l'Ukraine sans le renseignement américain. (https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)
   - 5 mars 2025 : Sur TF1, il qualifie le conflit d'« invasion russe » et défend le droit du peuple ukrainien à disposer de lui-même. (https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/)
   - 18 mars 2024 : Il décrit la Russie comme un empire « de nouveau expansionniste » qui se prépare à un conflit avec l'Occident et l'OTAN, et appelle à ne pas faiblir dans le soutien à l'Ukraine. (https://franceukrainenews.org/david-lisnard-nous-ne-pouvons-pas-faiblir-dans-notre-soutien-a-lukraine/)
@@ -620,7 +553,7 @@ L'Europe et les grandes puissances (même grille pour tous ; une case non préci
 
 Page : https://quipaie2027.fr/candidat-eric-zemmour.html
 
-Le programme de Éric Zemmour (Reconquête) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-13) et avec les chiffrages indépendants, à un déficit public de 6,1 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 130,9 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 4,9 % du PIB : l'écart vient de mesures que le parti chiffre à +80,1 Md€ par an en 2032, quand les chiffrages indépendants donnent +36,8 Md€.
+Le programme de Éric Zemmour (Reconquête) conduirait, selon le simulateur quipaie2027.fr (données au 2026-12-14) et avec les chiffrages indépendants, à un déficit public de 6,1 % du PIB en 2032, contre 7,0 % si rien ne change, et à une dette publique de 130,8 % du PIB. Avec les montants annoncés par le parti, le déficit serait de 4,9 % du PIB : l'écart vient de mesures que le parti chiffre à +80,1 Md€ par an en 2032, quand les chiffrages indépendants donnent +36,8 Md€.
 
 - Statut : Total annoncé par le parti, sans détail par mesure : le scénario est reconstitué par le site à partir de ses positions publiques
 - Solidité du budget annoncé : très fragile (Détail du total annoncé : 2/4 — 32 % du total annoncé (280 Md€) est rattaché à des mesures précises; Écart aux chiffrages indépendants : 2/4 — sur les 90 Md€ de mesures qu'il chiffre lui-même, l'effet en 2032 s'écarte de 48 % de celui que donnent les chiffrages indépendants; Ampleur du changement : 1/4 — le total annoncé représente 7,6 % du PIB en 2032)

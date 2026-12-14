@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-13",
+ "citation": "quipaie2027.fr, données au 2026-12-14",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 2.4,
   "derive": 0.7,
-  "tauxMarche": 4.49,
+  "tauxMarche": 4.46,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
   "deficit2032": 7,
-  "dette2032": 134,
+  "dette2032": 133.9,
   "trajectoire": [
    {
     "annee": 2025,
@@ -45,7 +45,7 @@
    {
     "annee": 2028,
     "deficitPct": 6.4,
-    "dettePct": 123.6
+    "dettePct": 123.5
    },
    {
     "annee": 2029,
@@ -60,12 +60,12 @@
    {
     "annee": 2031,
     "deficitPct": 6.9,
-    "dettePct": 131.3
+    "dettePct": 131.2
    },
    {
     "annee": 2032,
     "deficitPct": 7,
-    "dettePct": 134
+    "dettePct": 133.9
    }
   ]
  },
@@ -85,9 +85,9 @@
     "detaille": 82.4
    },
    "deficit2032": 6.9,
-   "dette2032": 133.6,
-   "deficit2032Promesses": 5.7,
-   "dette2032Promesses": 128.6,
+   "dette2032": 133.5,
+   "deficit2032Promesses": 5.6,
+   "dette2032Promesses": 128.5,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -114,7 +114,7 @@
     {
      "annee": 2029,
      "deficitPct": 6.4,
-     "dettePct": 126.3
+     "dettePct": 126.2
     },
     {
      "annee": 2030,
@@ -123,13 +123,13 @@
     },
     {
      "annee": 2031,
-     "deficitPct": 6.8,
-     "dettePct": 131
+     "deficitPct": 6.7,
+     "dettePct": 130.9
     },
     {
      "annee": 2032,
      "deficitPct": 6.9,
-     "dettePct": 133.6
+     "dettePct": 133.5
     }
    ],
    "effets2032": {
@@ -880,7 +880,7 @@
    "parti": "La France insoumise",
    "sigle": "LFI",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre",
+   "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; soutenu par Les Écologistes, dont les adhérents ont approuvé à 67 % l'accord de coalition (13 décembre 2026), et par le FLNKS (congrès du 12 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "Programme publié le 6 novembre ; 106,4 Md€ de recettes chiffrées pour 2027",
@@ -889,9 +889,9 @@
     "detaille": 106.4
    },
    "deficit2032": 9.4,
-   "dette2032": 142.1,
+   "dette2032": 142,
    "deficit2032Promesses": 7.8,
-   "dette2032Promesses": 136,
+   "dette2032Promesses": 135.9,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -928,12 +928,12 @@
     {
      "annee": 2031,
      "deficitPct": 9,
-     "dettePct": 137
+     "dettePct": 136.9
     },
     {
      "annee": 2032,
      "deficitPct": 9.4,
-     "dettePct": 142.1
+     "dettePct": 142
     }
    ],
    "effets2032": {
@@ -1501,6 +1501,10 @@
     {
      "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
      "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+    },
+    {
+     "t": "Les Écologistes approuvent l'accord de coalition avec La France insoumise — communiqué des Écologistes, 13 décembre 2026",
+     "u": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-jean-luc-melenchon.html",
@@ -1998,10 +2002,10 @@
     "revendique": 197,
     "detaille": 133.5
    },
-   "deficit2032": 6.3,
-   "dette2032": 131.9,
+   "deficit2032": 6.2,
+   "dette2032": 131.8,
    "deficit2032Promesses": 5.3,
-   "dette2032Promesses": 128.5,
+   "dette2032Promesses": 128.4,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2033,17 +2037,17 @@
     {
      "annee": 2030,
      "deficitPct": 6.2,
-     "dettePct": 128
+     "dettePct": 127.9
     },
     {
      "annee": 2031,
      "deficitPct": 6.2,
-     "dettePct": 130
+     "dettePct": 129.9
     },
     {
      "annee": 2032,
-     "deficitPct": 6.3,
-     "dettePct": 131.9
+     "deficitPct": 6.2,
+     "dettePct": 131.8
     }
    ],
    "effets2032": {
@@ -2696,8 +2700,8 @@
    },
    "deficit2032": 6.3,
    "dette2032": 131.1,
-   "deficit2032Promesses": 6.1,
-   "dette2032Promesses": 129.9,
+   "deficit2032Promesses": 6,
+   "dette2032Promesses": 129.8,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2729,7 +2733,7 @@
     {
      "annee": 2030,
      "deficitPct": 6.1,
-     "dettePct": 127.2
+     "dettePct": 127.1
     },
     {
      "annee": 2031,
@@ -3365,9 +3369,9 @@
     "detaille": null
    },
    "deficit2032": 6.9,
-   "dette2032": 135.1,
+   "dette2032": 135,
    "deficit2032Promesses": 6.2,
-   "dette2032Promesses": 132.3,
+   "dette2032Promesses": 132.2,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -3389,7 +3393,7 @@
     {
      "annee": 2028,
      "deficitPct": 6.8,
-     "dettePct": 125.2
+     "dettePct": 125.1
     },
     {
      "annee": 2029,
@@ -3398,18 +3402,18 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.8,
+     "deficitPct": 6.7,
      "dettePct": 130.2
     },
     {
      "annee": 2031,
      "deficitPct": 6.8,
-     "dettePct": 132.6
+     "dettePct": 132.5
     },
     {
      "annee": 2032,
      "deficitPct": 6.9,
-     "dettePct": 135.1
+     "dettePct": 135
     }
    ],
    "effets2032": {
@@ -4106,9 +4110,9 @@
     "detaille": null
    },
    "deficit2032": 7.1,
-   "dette2032": 133.7,
+   "dette2032": 133.6,
    "deficit2032Promesses": 6.8,
-   "dette2032Promesses": 132.2,
+   "dette2032Promesses": 132.1,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -4145,12 +4149,12 @@
     {
      "annee": 2031,
      "deficitPct": 6.9,
-     "dettePct": 130.9
+     "dettePct": 130.8
     },
     {
      "annee": 2032,
      "deficitPct": 7.1,
-     "dettePct": 133.7
+     "dettePct": 133.6
     }
    ],
    "effets2032": {
@@ -4809,711 +4813,6 @@
    }
   },
   {
-   "id": "eco",
-   "candidat": "Marine Tondelier",
-   "parti": "Les Écologistes",
-   "sigle": "ÉCO",
-   "horsCourse": false,
-   "statutCandidature": "Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature",
-   "statutChiffrage": "reconstitution",
-   "annonce": {
-    "titre": "Amendements chiffrés au budget 2027, pas de chiffrage présidentiel",
-    "texte": "Le groupe écologiste a chiffré plusieurs amendements au budget 2027 : ISF climatique incluant un plancher de 2 % au-delà de 100 M€ (taxe Zucman, 15 à 25 Md€ selon le groupe), réforme de l'héritage (surtaxe de 10 % au-delà de 4 M€ et de 20 % au-delà de 13 M€, pacte Dutreil resserré, plus-values latentes taxées : 10 Md€ en 2027, puis 15 Md€ par an selon Marine Tondelier le 12 novembre 2026 ; 5 à 10 Md€ selon le calcul du simulateur), contribution sur les pétro-gaziers (2,8 Md€). Aucun chiffrage d'ensemble du programme présidentiel n'est publié : le scénario est reconstitué par le simulateur à partir de ces positions.",
-    "revendique": null,
-    "detaille": null
-   },
-   "deficit2032": 7.3,
-   "dette2032": 134.4,
-   "deficit2032Promesses": 7.2,
-   "dette2032Promesses": 133.9,
-   "effetNet2032": -10.5,
-   "effetNet2032Promesses": -6.6,
-   "trajectoire": [
-    {
-     "annee": 2025,
-     "deficitPct": 5.4,
-     "dettePct": 115.9
-    },
-    {
-     "annee": 2026,
-     "deficitPct": 6,
-     "dettePct": 118.8
-    },
-    {
-     "annee": 2027,
-     "deficitPct": 6.2,
-     "dettePct": 121.2
-    },
-    {
-     "annee": 2028,
-     "deficitPct": 6.3,
-     "dettePct": 123.1
-    },
-    {
-     "annee": 2029,
-     "deficitPct": 6.6,
-     "dettePct": 125.5
-    },
-    {
-     "annee": 2030,
-     "deficitPct": 6.9,
-     "dettePct": 128.4
-    },
-    {
-     "annee": 2031,
-     "deficitPct": 7.1,
-     "dettePct": 131.4
-    },
-    {
-     "annee": 2032,
-     "deficitPct": 7.3,
-     "dettePct": 134.4
-    }
-   ],
-   "effets2032": {
-    "pibPct": {
-     "centre": 0.63,
-     "fourchette": [
-      0.18,
-      1.13
-     ]
-    },
-    "emplois": {
-     "centre": 75000,
-     "fourchette": [
-      17000,
-      252000
-     ]
-    },
-    "chomagePts": {
-     "centre": -0.2,
-     "fourchette": [
-      -0.8,
-      -0.1
-     ]
-    },
-    "tauxEtatPts": {
-     "centre": -0.06,
-     "fourchette": [
-      -0.24,
-      0
-     ]
-    }
-   },
-   "solidite": {
-    "niveau": "tresFragile",
-    "lab": "Très fragile",
-    "moyenne": 2,
-    "sansTotal": true,
-    "criteres": [
-     {
-      "id": "detail",
-      "lab": "Détail du total annoncé",
-      "note": 1,
-      "valeur": null
-     },
-     {
-      "id": "ecart",
-      "lab": "Écart aux chiffrages indépendants",
-      "note": 1,
-      "valeur": null,
-      "chiffre": 17.8
-     },
-     {
-      "id": "ampleur",
-      "lab": "Ampleur du changement",
-      "note": 4,
-      "valeur": 1.9,
-      "duTotal": false
-     }
-    ]
-   },
-   "mesures": [
-    {
-     "id": "ecolo",
-     "libelle": "Plan d'investissement écologique (rénovation, réseaux, ferroviaire)",
-     "sens": "dep+",
-     "borne": "hi",
-     "retenu": 30,
-     "bas": 5,
-     "centre": 10,
-     "haut": 30,
-     "annonce": null,
-     "montee": 3,
-     "effet2032": -30,
-     "note": "Le rapport Pisani-Ferry / Mahfouz chiffre le besoin d'investissement public additionnel autour de 25 à 30 Md€ par an.",
-     "sources": []
-    },
-    {
-     "id": "niches",
-     "libelle": "Rabot des niches fiscales et des aides aux entreprises",
-     "sens": "dep-",
-     "borne": "mid",
-     "retenu": 10,
-     "bas": 5,
-     "centre": 10,
-     "haut": 25,
-     "annonce": null,
-     "montee": 3,
-     "effet2032": 10,
-     "note": "Selon le périmètre retenu, les aides publiques aux entreprises sont estimées entre 110 et 200 Md€. Le désaccord porte sur ce qui compte comme « aide » : les allègements de cotisations en représentent à eux seuls 75.",
-     "sources": []
-    },
-    {
-     "id": "isfclim",
-     "libelle": "ISF climatique (assiette élargie, barème progressif)",
-     "sens": "rec+",
-     "borne": "mid",
-     "retenu": 10,
-     "bas": 5,
-     "centre": 10,
-     "haut": 15,
-     "annonce": null,
-     "montee": 2,
-     "effet2032": 7.3,
-     "note": "Chiffré à 12 Md€ par les programmes de gauche. Combine un ISF renforcé et une modulation selon l'empreinte carbone des actifs, dont le rendement propre n'a jamais été mesuré.",
-     "sources": []
-    },
-    {
-     "id": "heritgrand",
-     "libelle": "Surtaxe sur les héritages au-delà de 4 M€ (+10 points, +20 au-delà de 13 M€), pacte Dutreil resserré, plus-values latentes taxées à la transmission",
-     "sens": "rec+",
-     "borne": "mid",
-     "retenu": 7,
-     "bas": 5,
-     "centre": 7,
-     "haut": 10,
-     "annonce": 15,
-     "montee": 3,
-     "effet2032": 5.1,
-     "note": "Calcul de ce site, faute de chiffrage indépendant du dispositif. Surtaxe : l'Institut Montaigne chiffre à 8,7 Md€ une tranche à 100 % au-delà de 12 M€, soit 55 points de plus que le taux actuel de 45 % : la part des héritages taxée au-delà de ce seuil avoisine 16 Md€ par an, et 20 points de plus y rapportent environ 3 Md€ ; la tranche de 4 à 13 M€ ajoute 1 à 2 Md€ (hypothèse du site). Pacte Dutreil ramené de 75 % à 50 % d'exonération : environ 1 Md€ sur les 4 Md€ qu'il coûte. Plus-values latentes taxées à la transmission : 1 à 4 Md€ à terme, le haut étant le chiffre du groupe écologiste, l'effet montant avec les années. Total 5 à 10 Md€ avant les départs et l'optimisation que le simulateur applique ensuite. Les 15 Md€ annoncés reprennent l'ordre de grandeur de la proposition de loi Ouizille (Sénat, décembre 2025), dont 10,5 Md€ viennent des plus-values latentes, sur des estimations de ses auteurs.",
-     "sources": [
-      {
-       "t": "AFP, repris par L'Info Durable — Les Écologistes veulent taxer davantage les héritages des plus fortunés, 27 août 2026 (contribution de 10 % au-delà de 4 M€, 10 % de plus au-delà de 13 M€, pacte Dutreil ramené de 75 % à 50 %, démembrement, « environ 15 milliards »)",
-       "u": "https://www.linfodurable.fr/politique/les-ecologistes-veulent-taxer-davantage-les-heritages-des-plus-fortunes-58714",
-       "d": "2026-11-14"
-      },
-      {
-       "t": "Sénat, proposition de loi n° 190 (2025-2026) d'Alexandre Ouizille, impôt sur les grandes successions, exposé des motifs : 4,7 Md€ par le barème et 10,5 Md€ par les plus-values latentes, estimations des auteurs",
-       "u": "https://www.senat.fr/leg/exposes-des-motifs/ppl25-190-expose.html",
-       "d": "2026-11-14"
-      },
-      {
-       "t": "Assemblée nationale, amendement n° 53 du groupe écologiste au PLF 2027 (fin de la purge des plus-values latentes au-delà de 1,3 M€, « près de 4 milliards » à terme selon le groupe)",
-       "u": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/53",
-       "d": "2026-11-14"
-      },
-      {
-       "t": "Institut Montaigne, présidentielle 2022, « Augmenter les droits de succession sur les plus hauts patrimoines et créer un héritage maximal de 12 M€ »",
-       "u": "https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/augmenter-les-droits-de-succession-sur-les-plus-hauts-patrimoines-et-creer-un-heritage-maximal-de-12-me",
-       "d": "2026-11-09"
-      },
-      {
-       "t": "Fipeco (François Ecalle), « Les droits de succession », novembre 2024, p. 1",
-       "u": "https://fipeco.fr/pdf/Droits%20successions%202024.pdf",
-       "d": "2026-11-09"
-      }
-     ]
-    },
-    {
-     "id": "age",
-     "libelle": "Montée en charge de la branche autonomie (grand âge)",
-     "sens": "dep+",
-     "borne": "mid",
-     "retenu": 5,
-     "bas": 3,
-     "centre": 5,
-     "haut": 9,
-     "annonce": null,
-     "montee": 4,
-     "effet2032": -5,
-     "note": "La branche autonomie pèse environ 40 Md€ ; le nombre de personnes de plus de 85 ans double d'ici 2040.",
-     "sources": []
-    },
-    {
-     "id": "services",
-     "libelle": "Recrutements dans la santé, l'école et la justice",
-     "sens": "dep+",
-     "borne": "mid",
-     "retenu": 4,
-     "bas": 2,
-     "centre": 4,
-     "haut": 8,
-     "annonce": null,
-     "montee": 3,
-     "effet2032": -4,
-     "note": "Un poste coûte en moyenne 45 à 55 k€ par an, charges comprises : 50 000 postes représentent environ 2,5 Md€.",
-     "sources": []
-    },
-    {
-     "id": "superp",
-     "libelle": "Contribution sur les superprofits (énergie, transport, finance)",
-     "sens": "rec+",
-     "borne": "mid",
-     "retenu": 4,
-     "bas": 2,
-     "centre": 4,
-     "haut": 15,
-     "annonce": 2.8,
-     "montee": 1,
-     "effet2032": 3,
-     "note": "Chiffrée jusqu'à 15 Md€ dans les programmes de gauche. Rendement structurellement volatil : il dépend du prix de l'énergie et des taux, donc il ne finance pas une dépense pérenne.",
-     "sources": []
-    },
-    {
-     "id": "cir",
-     "libelle": "Rabot du crédit d'impôt recherche",
-     "sens": "rec+",
-     "borne": "mid",
-     "retenu": 3,
-     "bas": 2,
-     "centre": 3,
-     "haut": 7,
-     "annonce": null,
-     "montee": 2,
-     "effet2032": 3,
-     "note": "Le CIR coûte environ 7,7 Md€ par an. Son efficacité sur la R&D privée fait l'objet d'évaluations contradictoires. En 2021, les grandes entreprises ont reçu 2,9 Md€ des 6,9 Md€ du CIR recherche (42 %), les PME 2,1 Md€ (31 %) : un rabot peut cibler les unes sans toucher les autres.",
-     "sources": [
-      {
-       "t": "Ministère de l'Enseignement supérieur et de la Recherche, « Le crédit d'impôt recherche en 2021 »",
-       "u": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-11/le-cr-dit-d-imp-t-recherche-en-2021---provisoire-30075.pdf",
-       "d": "2026-11-01"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "t": "Marine Tondelier prête à retirer sa candidature « s'il y a un chemin de victoire » pour la gauche — BFMTV avec AFP, 26 octobre 2026",
-     "u": "https://fr.news.yahoo.com/marine-tondelier-prete-a-retirer-114947363.html"
-    },
-    {
-     "t": "TF1 Info — Marine Tondelier invitée du 20H, 9 novembre 2026",
-     "u": "https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-marine-tondelier-invitee-du-20h-de-tf1-ce-lundi-9-novembre-colere-sociale-crise-lyceenne-pouvoir-d-achat-2474836.html"
-    },
-    {
-     "t": "BFMTV — Smic, coalition à gauche, immigration, nucléaire : ce qu'il faut retenir de l'entretien de Marine Tondelier (12 novembre 2026)",
-     "u": "https://www.bfmtv.com/politique/elections/presidentielle/smic-coalition-a-gauche-immigration-nuclaire-ce-qu-il-faut-retenir-de-l-entretien-de-marine-tondelier-sur-bfmtv_AV-202611120997.html"
-    },
-    {
-     "t": "franceinfo — Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (12 novembre 2026)",
-     "u": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html"
-    },
-    {
-     "t": "« Ça devrait pouvoir se faire » : Jean-Luc Mélenchon salue la main tendue de Marine Tondelier — RTL, 19 novembre 2026",
-     "u": "https://www.rtl.fr/actu/politique/ca-devrait-pouvoir-se-faire-jean-luc-melenchon-salue-la-main-tendue-par-marine-tondelier-pour-la-presidentielle-plutot-une-bonne-nouvelle-7900698435"
-    },
-    {
-     "t": "Que contient l'accord entre La France insoumise et Les Écologistes ? — franceinfo, 1er décembre 2026",
-     "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
-    }
-   ],
-   "page": "https://quipaie2027.fr/candidat-marine-tondelier.html",
-   "europeUkraine": {
-    "europe": {
-     "points": 0,
-     "min": -7,
-     "max": 2,
-     "connues": 3,
-     "questions": 5,
-     "provisoire": false,
-     "reponses": [
-      {
-       "question": "Sortir de l'UE ou de l'euro",
-       "reponse": "Ne le propose pas",
-       "points": 0,
-       "texte": "Les Écologistes défendent l'approfondissement du fédéralisme européen et une défense européenne ; aucune proposition de sortie.",
-       "source": {
-        "t": "Conseil fédéral des Écologistes, contribution « Europe de la défense », 14-15 juin 2025",
-        "u": "https://cf.eelv.fr/wp-content/uploads/sites/6/2025/06/CF-2025-06-1415-vcontrib-europe.pdf",
-        "d": "2025-06-15"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Faire primer le droit français sur le droit européen",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      },
-      {
-       "question": "Ne plus appliquer, seul, certaines règles européennes",
-       "reponse": "Le propose",
-       "points": -1,
-       "texte": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient et que les adhérents écologistes votent du 10 au 13 décembre 2026, prévoit des décisions « temporairement dérogatoires » aux règles européennes quand elles empêchent de tenir les engagements écologiques et sociaux, et la fin du Semestre européen.",
-       "source": {
-        "t": "Ce que contient l'accord entre les insoumis et les écologistes — LCP, 1er décembre 2026",
-        "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
-        "d": "2026-12-01"
-       },
-       "auparavant": "Case inconnue jusque-là : aucune proposition de ce type n'avait été trouvée dans le projet 2027 des Écologistes (septembre 2026)."
-      },
-      {
-       "question": "Contribution de la France au budget européen",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      },
-      {
-       "question": "Aller plus loin ensemble (défense commune, emprunt commun, décisions à la majorité)",
-       "reponse": "Pour",
-       "points": 1,
-       "texte": "Le Conseil fédéral des Écologistes juge qu'une stratégie de défense commune suppose « un saut fédéral » et vise à terme un « corps d'armée européen » ; le projet 2027 veut aussi accélérer l'accueil de nouveaux États membres.",
-       "source": {
-        "t": "Motion « Europe de la Défense », Conseil fédéral des Écologistes, 4-5 octobre 2025 (adoptée à 69,23 %)",
-        "u": "https://cf.eelv.fr/wp-content/uploads/sites/6/2025/10/CF-2025-10-45-MA-europe-defense.pdf",
-        "d": "2025-10-05"
-       },
-       "auparavant": null
-      }
-     ]
-    },
-    "ukraine": {
-     "points": 5,
-     "min": -9,
-     "max": 9,
-     "connues": 3,
-     "questions": 6,
-     "provisoire": false,
-     "reponses": [
-      {
-       "question": "Aide militaire (armes, matériel, formation)",
-       "reponse": "La poursuivre",
-       "points": 1,
-       "texte": "Le parti veut venir en aide à l'Ukraine et la soutenir, y compris militairement.",
-       "source": {
-        "t": "Conseil fédéral des Écologistes, contribution « Europe de la défense », 14-15 juin 2025",
-        "u": "https://cf.eelv.fr/wp-content/uploads/sites/6/2025/06/CF-2025-06-1415-vcontrib-europe.pdf",
-        "d": "2025-06-15"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Aide financière",
-       "reponse": "L'augmenter",
-       "points": 2,
-       "texte": "Le projet 2027 prévoit un soutien économique à l'Ukraine et l'affectation des 140 Md€ d'avoirs russes gelés aux réparations de guerre et au remboursement du prêt européen.",
-       "source": {
-        "t": "Projet 2027 des Écologistes, mesures Europe n° 3 et 6, relayé par Votons 2027",
-        "u": "https://votons-2027.fr/candidats/tondelier/programme/europe",
-        "d": "2026-09-21"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Sanctions contre la Russie, avoirs russes gelés",
-       "reponse": "Les renforcer",
-       "points": 2,
-       "texte": "Le projet 2027 demande l'arrêt immédiat des importations de gaz, d'uranium et d'engrais russes et biélorusses et l'affectation des avoirs russes gelés à l'Ukraine ; Marine Tondelier s'est dite « choquée » par ceux qui refusent de geler ces avoirs.",
-       "source": {
-        "t": "Augmentation du budget de la défense : « c'est la solidarité nationale qui doit jouer », affirme Marine Tondelier — Public Sénat, 14 mars 2025",
-        "u": "https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier",
-        "d": "2025-03-14"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Soldats français pour garantir un cessez-le-feu",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      },
-      {
-       "question": "Entrée de l'Ukraine dans l'UE",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      },
-      {
-       "question": "Entrée de l'Ukraine dans l'OTAN",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      }
-     ]
-    },
-    "usa": {
-     "points": 5,
-     "min": -5,
-     "max": 6,
-     "connues": 4,
-     "questions": 5,
-     "provisoire": false,
-     "reponses": [
-      {
-       "question": "Place de la France dans l'OTAN",
-       "reponse": "Quitter l'OTAN",
-       "points": 2,
-       "texte": "Elle souscrit au projet d'accord avec LFI qui prévoit une sortie graduelle de l'OTAN, en commençant par le commandement intégré, à mesure que se construit une défense européenne.",
-       "source": {
-        "t": "« \"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier » — franceinfo, 2 décembre 2026",
-        "u": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html",
-        "d": "2026-12-02"
-       },
-       "auparavant": "Le 9 novembre 2026, dans Le Grand Continent, elle proposait de « développer le pilier européen de l'OTAN afin d'être capables d'opérer sans le concours des États-Unis »."
-      },
-      {
-       "question": "Acheter européen plutôt qu'américain pour l'armement",
-       "reponse": "Pour une préférence européenne",
-       "points": 1,
-       "texte": "Le projet d'accord qu'elle a négocié avec LFI prévoit d'exiger, dans tout programme européen d'achat d'armement, l'achat de matériel souverain sous licence d'un État membre de l'Union européenne.",
-       "source": {
-        "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
-        "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
-        "d": "2026-12-01"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Face aux droits de douane américains",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      },
-      {
-       "question": "Taxer ou encadrer les géants américains du numérique",
-       "reponse": "Pour",
-       "points": 1,
-       "texte": "Dans un entretien à Libération, elle juge nécessaire de menacer des plateformes comme X d'une interdiction pendant les élections.",
-       "source": {
-        "t": "« Ingérences dans la présidentielle : il ne faut pas avoir \"la main qui tremble\" face à TikTok et X, exhorte Glucksmann » — AFP (La Gazette France), 5 août 2026",
-        "u": "https://www.lagazettefrance.fr/article/ingerences-dans-la-presidentielle-il-ne-faut-pas-avoir-la-main-qui-tremble-face-a-tiktok-et-x-exhorte-glucksmann",
-        "d": "2026-08-05"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Ce qu'il dit de la politique de Donald Trump envers l'Europe",
-       "reponse": "La critique",
-       "points": 1,
-       "texte": "Elle écrit que Donald Trump menace, insulte et « vassalise » les États européens.",
-       "source": {
-        "t": "« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026",
-        "u": "https://legrandcontinent.eu/fr/?p=369519",
-        "d": "2026-11-09"
-       },
-       "auparavant": null
-      }
-     ]
-    },
-    "chine": {
-     "points": 3,
-     "min": -5,
-     "max": 5,
-     "connues": 4,
-     "questions": 5,
-     "provisoire": false,
-     "reponses": [
-      {
-       "question": "Droits de douane sur les voitures électriques chinoises",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
-       "auparavant": null
-      },
-      {
-       "question": "Filtrer les investissements et équipements chinois (5G, ports, rachats)",
-       "reponse": "Pour",
-       "points": 1,
-       "texte": "Elle demande que les investissements chinois soient limités, contrôlés et assortis de contreparties.",
-       "source": {
-        "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
-        "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
-        "d": "2026-04-21"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Restreindre TikTok et les applications chinoises",
-       "reponse": "En partie",
-       "points": 0,
-       "texte": "Le projet d'accord qu'elle a négocié avec LFI vise les ingérences passant par les plateformes « des Big Tech états-uniennes ou chinoises » et prévoit leur régulation, sans interdiction d'application.",
-       "source": {
-        "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
-        "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
-        "d": "2026-12-01"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Réduire la dépendance aux produits chinois (terres rares, solaire, médicaments)",
-       "reponse": "Par des barrières (taxes, quotas, préférence européenne)",
-       "points": 1,
-       "texte": "Elle demande que l'Union européenne serve de levier de protection et de réindustrialisation face aux surcapacités chinoises.",
-       "source": {
-        "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
-        "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
-        "d": "2026-04-21"
-       },
-       "auparavant": null
-      },
-      {
-       "question": "Ouïghours, Hong Kong, Taïwan : critiquer Pékin",
-       "reponse": "Critique Pékin",
-       "points": 1,
-       "texte": "Elle cite la négation du génocide des Ouïghours, la répression à Hong Kong et les menaces militaires contre Taïwan pour refuser toute complaisance avec le régime chinois.",
-       "source": {
-        "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
-        "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
-        "d": "2026-04-21"
-       },
-       "auparavant": null
-      }
-     ]
-    },
-    "faits": {
-     "russie": [
-      {
-       "date": "2026-11-30",
-       "fait": "Le projet d'accord avec La France insoumise, que Marine Tondelier soutient, condamne l'invasion de l'Ukraine et affirme que « l'agression russe menace la paix en Europe ».",
-       "source": {
-        "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
-        "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
-       }
-      },
-      {
-       "date": "2025-10-05",
-       "fait": "Le Conseil fédéral des Écologistes qualifie l'invasion de l'Ukraine de « violation flagrante du droit international » et évoque la « menace existentielle que fait peser la Russie de Poutine » sur la sécurité européenne.",
-       "source": {
-        "t": "Motion « Europe de la Défense » — Conseil fédéral des Écologistes, 4-5 octobre 2025",
-        "u": "https://cf.eelv.fr/wp-content/uploads/sites/6/2025/10/CF-2025-10-45-MA-europe-defense.pdf",
-        "d": "2025-10-05"
-       }
-      },
-      {
-       "date": "2025-03-14",
-       "fait": "Marine Tondelier qualifie de « patriotes de pacotille » ceux qui s'opposent au gel des avoirs russes et estime que le pacifisme ne doit pas signifier laisser des pays « se faire amputer d'une partie de leur territoire ».",
-       "source": {
-        "t": "« C'est la solidarité nationale qui doit jouer », affirme Marine Tondelier — Public Sénat, 14 mars 2025",
-        "u": "https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier",
-        "d": "2025-03-14"
-       }
-      },
-      {
-       "date": "2024-03-12",
-       "fait": "Le groupe écologiste vote pour l'accord bilatéral de sécurité franco-ukrainien, tout en critiquant la « rhétorique belliciste » d'Emmanuel Macron.",
-       "source": {
-        "t": "L'Assemblée nationale soutient largement l'accord avec l'Ukraine — LCP, 12 mars 2024",
-        "u": "https://lcp.fr/actualites/l-assemblee-nationale-soutient-largement-l-accord-avec-l-ukraine-sans-le-rn-qui-s",
-        "d": "2024-03-12"
-       }
-      }
-     ],
-     "usa": [
-      {
-       "date": "2026-11-09",
-       "fait": "Elle soutient l'aide militaire à l'Ukraine « malgré les trahisons de Trump ».",
-       "source": {
-        "t": "« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026",
-        "u": "https://legrandcontinent.eu/fr/?p=369519",
-        "d": "2026-11-09"
-       }
-      },
-      {
-       "date": "2026-09-04",
-       "fait": "Elle cite la méthode de Donald Trump consistant à « inonder la zone de merde » pour défendre l'interdiction du mensonge en politique.",
-       "source": {
-        "t": "« Il faut interdire le mensonge en politique » — blog de Marine Tondelier, 4 septembre 2026",
-        "u": "https://marinetondelier.fr/blog/il-faut-interdire-le-mensonge-en-politique",
-        "d": "2026-09-04"
-       }
-      },
-      {
-       "date": "2026-04-09",
-       "fait": "Marine Tondelier écrit que le remplacement du gaz russe par du gaz de schiste américain donne « à l'Amérique de Trump un moyen de faire chanter l'Union européenne ».",
-       "source": {
-        "t": "« Crise au Moyen-Orient : construire une économie souveraine post-pétrole » — blog de Marine Tondelier, 9 avril 2026",
-        "u": "https://marinetondelier.fr/blog/crise-au-moyen-orient-construire-une-economie-souveraine-post-petrole",
-        "d": "2026-04-09"
-       }
-      }
-     ],
-     "chine": [
-      {
-       "date": "2026-12-01",
-       "fait": "Le projet d'accord publié avec LFI indique, sur le détroit de Taïwan, l'attachement à la liberté de circulation et à « un règlement pacifique du conflit dans le respect du droit international ».",
-       "source": {
-        "t": "Projet de protocole d'accord entre La France insoumise et Les Écologistes (présidentielle et législatives 2027) — melenchon2027.fr",
-        "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
-        "d": "2026-12-01"
-       }
-      },
-      {
-       "date": "2026-11-09",
-       "fait": "Elle écrit que « la Chine achète des soutiens à coups d'investissements industriels ».",
-       "source": {
-        "t": "« L'Europe qu'il nous faut », par Marine Tondelier — Le Grand Continent, 9 novembre 2026",
-        "u": "https://legrandcontinent.eu/fr/?p=369519",
-        "d": "2026-11-09"
-       }
-      },
-      {
-       "date": "2026-04-21",
-       "fait": "Elle publie une note intitulée « Sortir de la fascination pour la Chine », en réponse à des propos de Jean-Luc Mélenchon du 16 avril, où elle écrit qu'elle ne fera « pas de la Chine un ennemi par principe » mais la bloquera « partout où elle cherchera à faire reculer la démocratie ».",
-       "source": {
-        "t": "« Sortir de la fascination pour la Chine » — blog de Marine Tondelier, 21 avril 2026",
-        "u": "https://marinetondelier.fr/blog/sortir-fascination-chine",
-        "d": "2026-04-21"
-       }
-      },
-      {
-       "date": "2026-04-09",
-       "fait": "Elle écrit que l'économie chinoise « reste de bout en bout tributaire du charbon » et la désigne comme une dictature.",
-       "source": {
-        "t": "« Crise au Moyen-Orient : construire une économie souveraine post-pétrole » — blog de Marine Tondelier, 9 avril 2026",
-        "u": "https://marinetondelier.fr/blog/crise-au-moyen-orient-construire-une-economie-souveraine-post-petrole",
-        "d": "2026-04-09"
-       }
-      }
-     ]
-    },
-    "venant": {
-     "russie": [],
-     "usa": [],
-     "chine": []
-    },
-    "votes": {
-     "russie": {
-      "distant": 22,
-      "proche": 0,
-      "abstention": 0,
-      "partage": 0,
-      "total": 22,
-      "assembleeNationale": true
-     },
-     "usa": {
-      "distant": 5,
-      "proche": 0,
-      "abstention": 0,
-      "partage": 0,
-      "total": 5,
-      "assembleeNationale": true
-     },
-     "chine": {
-      "distant": 7,
-      "proche": 0,
-      "abstention": 0,
-      "partage": 0,
-      "total": 7,
-      "assembleeNationale": false
-     }
-    }
-   }
-  },
-  {
    "id": "ia",
    "candidat": "Le budget apolitique",
    "parti": "Calculé par une intelligence artificielle",
@@ -5528,9 +4827,9 @@
     "detaille": null
    },
    "deficit2032": 6.7,
-   "dette2032": 132.3,
+   "dette2032": 132.2,
    "deficit2032Promesses": 6.7,
-   "dette2032Promesses": 132.3,
+   "dette2032Promesses": 132.2,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -5556,7 +4855,7 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.3,
+     "deficitPct": 6.2,
      "dettePct": 125.2
     },
     {
@@ -5566,13 +4865,13 @@
     },
     {
      "annee": 2031,
-     "deficitPct": 6.6,
-     "dettePct": 129.9
+     "deficitPct": 6.5,
+     "dettePct": 129.8
     },
     {
      "annee": 2032,
      "deficitPct": 6.7,
-     "dettePct": 132.3
+     "dettePct": 132.2
     }
    ],
    "effets2032": {
@@ -5857,10 +5156,10 @@
     "revendique": 200,
     "detaille": 2.5
    },
-   "deficit2032": 6.3,
-   "dette2032": 131.7,
+   "deficit2032": 6.2,
+   "dette2032": 131.6,
    "deficit2032Promesses": 6.2,
-   "dette2032Promesses": 131.5,
+   "dette2032Promesses": 131.4,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5877,7 +5176,7 @@
     {
      "annee": 2027,
      "deficitPct": 6.4,
-     "dettePct": 121.8
+     "dettePct": 121.7
     },
     {
      "annee": 2028,
@@ -5897,12 +5196,12 @@
     {
      "annee": 2031,
      "deficitPct": 6.2,
-     "dettePct": 129.8
+     "dettePct": 129.7
     },
     {
      "annee": 2032,
-     "deficitPct": 6.3,
-     "dettePct": 131.7
+     "deficitPct": 6.2,
+     "dettePct": 131.6
     }
    ],
    "effets2032": {
@@ -6407,6 +5706,14 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-13",
+       "fait": "Au meeting de Lyon, David Lisnard dit que la France a raison de soutenir l'indépendance de l'Ukraine avec ses alliés européens et que la paix « ne peut pas être une victoire de la Russie ».",
+       "source": {
+        "t": "« La paix en Ukraine ne peut pas être une victoire de la Russie », affirme David Lisnard — TF1 Info, 13 décembre 2026",
+        "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-la-paix-en-ukraine-ne-peut-pas-etre-une-victoire-de-la-russie-affirme-david-lisnard-2481701.html"
+       }
+      },
+      {
        "date": "2026-04-20",
        "fait": "Sur BFMTV, il estime que la France est incapable de maintenir son soutien à l'Ukraine sans le renseignement américain.",
        "citation": "incapable aujourd'hui de tenir position en Ukraine de soutien",
@@ -6536,9 +5843,9 @@
     "detaille": 90
    },
    "deficit2032": 6.1,
-   "dette2032": 130.9,
+   "dette2032": 130.8,
    "deficit2032Promesses": 4.9,
-   "dette2032Promesses": 126.4,
+   "dette2032Promesses": 126.3,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6554,7 +5861,7 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.2,
+     "deficitPct": 6.1,
      "dettePct": 121.6
     },
     {
@@ -6574,13 +5881,13 @@
     },
     {
      "annee": 2031,
-     "deficitPct": 6.1,
+     "deficitPct": 6,
      "dettePct": 129.1
     },
     {
      "annee": 2032,
      "deficitPct": 6.1,
-     "dettePct": 130.9
+     "dettePct": 130.8
     }
    ],
    "effets2032": {
@@ -7135,7 +6442,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {
@@ -7229,7 +6536,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7254,7 +6560,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7279,7 +6584,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7304,7 +6608,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7329,7 +6632,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7354,7 +6656,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "contre"
      }
@@ -7379,7 +6680,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7404,7 +6704,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "contre"
      }
@@ -7429,7 +6728,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7454,7 +6752,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7479,7 +6776,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "contre"
      }
@@ -7504,7 +6800,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7529,7 +6824,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7554,7 +6848,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7579,7 +6872,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7604,7 +6896,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7629,7 +6920,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7654,7 +6944,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7679,7 +6968,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7704,7 +6992,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7729,7 +7016,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7754,7 +7040,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7779,7 +7064,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7804,7 +7088,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7829,7 +7112,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7854,7 +7136,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7879,7 +7160,6 @@
       "ren": "pour",
       "hor": "partage",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7904,7 +7184,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "pour"
      }
@@ -7929,7 +7208,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -7954,7 +7232,6 @@
       "ren": "contre",
       "hor": "contre",
       "ps": "contre",
-      "eco": "contre",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -7979,7 +7256,6 @@
       "ren": "contre",
       "hor": "contre",
       "ps": "contre",
-      "eco": "contre",
       "ne": "absent",
       "rec": "abstention"
      }
@@ -8004,7 +7280,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -8029,7 +7304,6 @@
       "ren": "partage",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }
@@ -8054,7 +7328,6 @@
       "ren": "pour",
       "hor": "pour",
       "ps": "pour",
-      "eco": "pour",
       "ne": "absent",
       "rec": "absent"
      }

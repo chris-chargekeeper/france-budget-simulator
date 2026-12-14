@@ -2,7 +2,7 @@
 
 > Simulateur budgétaire neutre et gratuit pour l'élection présidentielle française de 2027. On choisit un candidat et on voit ce que son programme changerait au budget de la France d'ici 2032 : déficit public, dette publique, qui paie et qui reçoit, effets sur l'emploi, le chômage, la richesse par habitant et les taux d'intérêt, et l'écart entre ce que le candidat annonce et ce que donnent des chiffrages indépendants.
 
-Données au 2026-12-13, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
+Données au 2026-12-14, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
 
 ## Ce que fait le site
 
@@ -16,12 +16,11 @@ Données au 2026-12-13, mises à jour chaque matin (veille des déclarations chi
 ## Candidats suivis
 
 - Marine Le Pen (Rassemblement national) : Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)
-- Jean-Luc Mélenchon (La France insoumise) : Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre
+- Jean-Luc Mélenchon (La France insoumise) : Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; soutenu par Les Écologistes, dont les adhérents ont approuvé à 67 % l'accord de coalition (13 décembre 2026), et par le FLNKS (congrès du 12 décembre 2026)
 - Bruno Retailleau (Les Républicains) : Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026)
 - Gabriel Attal (Renaissance) : Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026) ; assure ne pas avoir l'intention de se retirer et croit toujours à une primaire de la droite et du centre (franceinfo, 9 décembre 2026)
 - Édouard Philippe (Horizons) : Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)
 - Raphaël Glucksmann (Parti socialiste / Place publique) : Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026)
-- Marine Tondelier (Les Écologistes) : Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature
 - David Lisnard (Nouvelle Énergie) : Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)
 - Éric Zemmour (Reconquête) : Candidat déclaré (17 septembre 2026), candidature officialisée au 20H de TF1 (10 novembre 2026) ; dit avoir 300 à 350 promesses de parrainage sur les 500 requises et annonce « ma dernière campagne » (26 novembre 2026)
 
@@ -33,27 +32,25 @@ Données au 2026-12-13, mises à jour chaque matin (veille des déclarations chi
 - Gabriel Attal : 150 Md€ d'économies sur le quinquennat
 - Édouard Philippe : Près de 150 Md€ d'économies annoncés, sans détail poste par poste
 - Raphaël Glucksmann : Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel
-- Marine Tondelier : Amendements chiffrés au budget 2027, pas de chiffrage présidentiel
 - David Lisnard : 200 Md€ d'économies d'ici 2032
 - Éric Zemmour : 280 Md€ d'économies par an en 2032
 
-## Résultats au 2026-12-13
+## Résultats au 2026-12-14
 
 Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs centrales), comme les affiche le simulateur :
 
 | Candidat | Déficit 2032 (% PIB) | Dette 2032 (% PIB) | Déficit avec les chiffres du parti | Page |
 |---|---|---|---|---|
-| Si rien ne change | 7,0 | 134,0 | — | — |
-| Marine Le Pen (RN) | 6,9 | 133,6 | 5,7 | https://quipaie2027.fr/candidat-marine-le-pen.html |
-| Jean-Luc Mélenchon (LFI) | 9,4 | 142,1 | 7,8 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
-| Bruno Retailleau (LR) | 6,3 | 131,9 | 5,3 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
-| Gabriel Attal (REN) | 6,3 | 131,1 | 6,1 | https://quipaie2027.fr/candidat-gabriel-attal.html |
-| Édouard Philippe (HOR) | 6,9 | 135,1 | 6,2 | https://quipaie2027.fr/candidat-edouard-philippe.html |
-| Raphaël Glucksmann (PS) | 7,1 | 133,7 | 6,8 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
-| Marine Tondelier (ÉCO) | 7,3 | 134,4 | 7,2 | https://quipaie2027.fr/candidat-marine-tondelier.html |
-| Budget apolitique (IA, hors course) | 6,7 | 132,3 | 6,7 | https://quipaie2027.fr/budget-apolitique.html |
-| David Lisnard (NE) | 6,3 | 131,7 | 6,2 | https://quipaie2027.fr/candidat-david-lisnard.html |
-| Éric Zemmour (REC) | 6,1 | 130,9 | 4,9 | https://quipaie2027.fr/candidat-eric-zemmour.html |
+| Si rien ne change | 7,0 | 133,9 | — | — |
+| Marine Le Pen (RN) | 6,9 | 133,5 | 5,6 | https://quipaie2027.fr/candidat-marine-le-pen.html |
+| Jean-Luc Mélenchon (LFI) | 9,4 | 142,0 | 7,8 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
+| Bruno Retailleau (LR) | 6,2 | 131,8 | 5,3 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
+| Gabriel Attal (REN) | 6,3 | 131,1 | 6,0 | https://quipaie2027.fr/candidat-gabriel-attal.html |
+| Édouard Philippe (HOR) | 6,9 | 135,0 | 6,2 | https://quipaie2027.fr/candidat-edouard-philippe.html |
+| Raphaël Glucksmann (PS) | 7,1 | 133,6 | 6,8 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
+| Budget apolitique (IA, hors course) | 6,7 | 132,2 | 6,7 | https://quipaie2027.fr/budget-apolitique.html |
+| David Lisnard (NE) | 6,2 | 131,6 | 6,2 | https://quipaie2027.fr/candidat-david-lisnard.html |
+| Éric Zemmour (REC) | 6,1 | 130,8 | 4,9 | https://quipaie2027.fr/candidat-eric-zemmour.html |
 
 ## Limites
 
@@ -64,7 +61,7 @@ Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs ce
 
 - [Le simulateur](https://quipaie2027.fr/) : toutes les données, la méthode et les sources sont dans la page (section « Méthode, sources et limites »). Les résultats y sont calculés en JavaScript ; les pages ci-dessous les donnent en HTML simple.
 - [Comparatif des candidats](https://quipaie2027.fr/comparatif.html) : déficit, dette, effet net des mesures et emplois en 2032, pour tous les candidats.
-- Une page par candidat, avec chaque mesure, son chiffrage et ses sources : [Marine Le Pen](https://quipaie2027.fr/candidat-marine-le-pen.html), [Jean-Luc Mélenchon](https://quipaie2027.fr/candidat-jean-luc-melenchon.html), [Bruno Retailleau](https://quipaie2027.fr/candidat-bruno-retailleau.html), [Gabriel Attal](https://quipaie2027.fr/candidat-gabriel-attal.html), [Édouard Philippe](https://quipaie2027.fr/candidat-edouard-philippe.html), [Raphaël Glucksmann](https://quipaie2027.fr/candidat-raphael-glucksmann.html), [Marine Tondelier](https://quipaie2027.fr/candidat-marine-tondelier.html), [David Lisnard](https://quipaie2027.fr/candidat-david-lisnard.html), [Éric Zemmour](https://quipaie2027.fr/candidat-eric-zemmour.html).
+- Une page par candidat, avec chaque mesure, son chiffrage et ses sources : [Marine Le Pen](https://quipaie2027.fr/candidat-marine-le-pen.html), [Jean-Luc Mélenchon](https://quipaie2027.fr/candidat-jean-luc-melenchon.html), [Bruno Retailleau](https://quipaie2027.fr/candidat-bruno-retailleau.html), [Gabriel Attal](https://quipaie2027.fr/candidat-gabriel-attal.html), [Édouard Philippe](https://quipaie2027.fr/candidat-edouard-philippe.html), [Raphaël Glucksmann](https://quipaie2027.fr/candidat-raphael-glucksmann.html), [David Lisnard](https://quipaie2027.fr/candidat-david-lisnard.html), [Éric Zemmour](https://quipaie2027.fr/candidat-eric-zemmour.html).
 - [Résultats complets en texte](https://quipaie2027.fr/llms-full.txt) et [en JSON](https://quipaie2027.fr/resultats.json) (Licence Ouverte / Open Licence 2.0 (Etalab), en citant « quipaie2027.fr »).
 - [L'Assemblée à la loupe](https://quipaie2027.fr/assemblee.html) : 45 ans de débats de l'Assemblée nationale (1981-2026) mesurés avec la même règle pour tous les groupes — qui fait le bruit, comment le langage et la politesse ont évolué, et quelles explications tiennent face aux chiffres.
 - [Mentions légales](https://quipaie2027.fr/mentions-legales.html)

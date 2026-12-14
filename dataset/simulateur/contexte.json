@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.49,
+          "date": "2026-12-07",
+          "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-07"
+        },
         {
           "valeur": 4.57,
           "date": "2026-12-04",
@@ -125,12 +130,12 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.49,
-      "date": "2026-12-07",
-      "detail": "TEC 10 de la Banque de France à 4,489 % le 7 décembre (4,568 % le 4).",
+      "valeur": 4.46,
+      "date": "2026-12-11",
+      "detail": "TEC 10 de la Banque de France à 4,455 % le 11 décembre (4,483 % le 10, 4,465 % le 9, 4,463 % le 8, 4,489 % le 7).",
       "source": {
-        "t": "Banque de France — indices obligataires TEC du 7 décembre 2026",
-        "u": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-07"
+        "t": "Banque de France / Webstat — Taux de l'échéance constante 10 ans (FM.D.FR.EUR.FR2.BB.FRMOYTEC10.HSTA), export du 14 décembre 2026",
+        "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
       },
       "hypothese": "rmkt",
       "bornes": [

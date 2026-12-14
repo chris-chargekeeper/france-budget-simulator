@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "criteres": {
   "europe": [
    {
@@ -3269,6 +3269,14 @@
        "t": "Quelle est la position de David Lisnard sur la guerre en Ukraine ? — unenouvelleenergie.fr",
        "u": "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
        "d": "2026-04-20"
+      }
+     },
+     {
+      "date": "2026-12-13",
+      "fait": "Au meeting de Lyon, David Lisnard dit que la France a raison de soutenir l'indépendance de l'Ukraine avec ses alliés européens et que la paix « ne peut pas être une victoire de la Russie ».",
+      "source": {
+       "t": "« La paix en Ukraine ne peut pas être une victoire de la Russie », affirme David Lisnard — TF1 Info, 13 décembre 2026",
+       "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-la-paix-en-ukraine-ne-peut-pas-etre-une-victoire-de-la-russie-affirme-david-lisnard-2481701.html"
       }
      }
     ]

@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -103,7 +103,7 @@
       "candidat": "Jean-Luc Mélenchon",
       "avatar": "h",
       "couleur": "#C1272D",
-      "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; projet d'accord de coalition avec Les Écologistes autour de sa candidature (30 novembre 2026), soumis au vote de leurs adhérents du 10 au 13 décembre",
+      "statutCandidature": "Candidat déclaré (3 mai 2026) ; programme officiel L'Avenir en commun 2027 publié le 6 novembre 2026 (1 069 mesures) ; chiffrage d'ensemble annoncé pour le début de 2027 ; soutenu par Les Écologistes, dont les adhérents ont approuvé à 67 % l'accord de coalition (13 décembre 2026), et par le FLNKS (congrès du 12 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "Programme publié le 6 novembre ; 106,4 Md€ de recettes chiffrées pour 2027",
@@ -249,6 +249,10 @@
         {
           "t": "Projet d'accord de coalition LFI–Écologistes — melenchon2027.fr, 30 novembre 2026",
           "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+        },
+        {
+          "t": "Les Écologistes approuvent l'accord de coalition avec La France insoumise — communiqué des Écologistes, 13 décembre 2026",
+          "u": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise"
         }
       ],
       "programme": {
@@ -612,7 +616,7 @@
       "candidat": "Marine Tondelier",
       "avatar": "f",
       "couleur": "#4C9A54",
-      "statutCandidature": "Candidate jusqu'au vote des adhérents (10 au 13 décembre 2026) sur le projet d'accord de coalition avec La France insoumise annoncé le 30 novembre, auquel elle est favorable : s'il est adopté, les Écologistes soutiendront Jean-Luc Mélenchon et elle retirera sa candidature",
+      "statutCandidature": "Retirée le 13 décembre 2026 : les adhérents des Écologistes ont approuvé à 67 % des suffrages exprimés (participation 75 %) l'accord de coalition avec La France insoumise, qui porte la candidature de Jean-Luc Mélenchon",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Amendements chiffrés au budget 2027, pas de chiffrage présidentiel",
@@ -673,8 +677,17 @@
         {
           "t": "Que contient l'accord entre La France insoumise et Les Écologistes ? — franceinfo, 1er décembre 2026",
           "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html"
+        },
+        {
+          "t": "Les Écologistes approuvent l'accord de coalition avec La France insoumise — communiqué des Écologistes, 13 décembre 2026",
+          "u": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise"
         }
-      ]
+      ],
+      "retire": {
+        "date": "2026-12-13",
+        "motif": "Retrait au profit de Jean-Luc Mélenchon après le vote des adhérents écologistes (accord LFI–Écologistes)",
+        "u": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise"
+      }
     },
     {
       "id": "ia",
@@ -755,7 +768,7 @@
         "rachats": "Retenue à sa borne basse (0,50 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 2,0 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,01 point de PIB ; effet sur la production : −0,00 % en 2032, −0,00 % à long terme, d'après les effets publiés.",
         "exit": "Retenue à sa borne basse (0,20 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 1,0 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,00 point de PIB ; effet sur la production : −0,00 % en 2032, +0,00 % à long terme, d'après les effets publiés.",
         "institutions": "Retenue à sa borne basse (0,05 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 0,30 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,00 point de PIB ; effet sur la production : −0,00 % en 2032, −0,00 % à long terme, d'après les effets publiés.",
-        "csgbaisse": "Retenue à son chiffrage central (8,0 Md€ par an). Dans ce budget, elle dégrade le solde public 2032 de 0,26 point de PIB ; effet sur la production : +0,17 % en 2032, +0,24 % à long terme, d'après les effets publiés.",
+        "csgbaisse": "Retenue à son chiffrage central (8,0 Md€ par an). Dans ce budget, elle dégrade le solde public 2032 de 0,25 point de PIB ; effet sur la production : +0,17 % en 2032, +0,24 % à long terme, d'après les effets publiés.",
         "pfu": "Retenue à son chiffrage central (4,0 Md€ par an). Dans ce budget, elle améliore le solde public 2032 de 0,08 point de PIB ; effet sur la production : −0,04 % en 2032, +0,00 % à long terme, d'après les effets publiés.",
         "superp": "Retenue à sa borne basse (2,0 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 15,0 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,05 point de PIB ; effet sur la production : −0,02 % en 2032, +0,00 % à long terme, d'après les effets publiés."
       },
@@ -817,9 +830,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-12",
-        "deficit2032": 6.72,
-        "dette2032": 132.3,
+        "date": "2026-12-14",
+        "deficit2032": 6.69,
+        "dette2032": 132.2,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,
