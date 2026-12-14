@@ -624,6 +624,10 @@ body.adv .simple-only{display:none!important}
 .compo-row .n{display:flex;gap:8px;align-items:flex-start}
 .compo-row .n .ic{margin-top:1px;color:var(--ink-3)}
 .compo-row .n .txt{min-width:0}
+.compo-row.compo-dont{cursor:pointer;margin-top:4px;border-top:1px dashed var(--rule);padding-top:12px}
+.compo-row.compo-dont .nm{font-style:italic}
+.compo-row.compo-dont:hover .nm,.compo-row.compo-dont:focus-visible .nm{text-decoration:underline}
+#compoDep .compo-dont .compo-bar{background:var(--rec)}
 
 /* où va l'argent, qui le paie : couleur de la vidéo pédagogique, rouge dépense, bleu recette */
 #compoDep .compo-bar,#compoDep .compo-bar.fort{background:linear-gradient(90deg,color-mix(in srgb,var(--dep) 80%,#fff),var(--dep))}
@@ -814,6 +818,7 @@ body.adv .simple-only{display:none!important}
 .el-leg .c-loc{background:var(--coin)} .el-leg .c-nat{background:var(--ink-2)} .el-leg .c-smic{width:0;border-left:2px dashed var(--dep);border-radius:0}
 .el-rnote{grid-column:2 / -1;font-size:11.5px;color:var(--ink-3);line-height:1.4}
 .el-plus{margin-top:16px}
+.lien-btn{font:inherit;color:var(--accent,var(--rec));background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 .el-plus>summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--ink)}
 .el-eu{display:grid;gap:6px;margin:8px 0}
 .el-eu-r{display:grid;grid-template-columns:110px 1fr 60px;gap:8px;align-items:center;font-size:13px;color:var(--ink-2)}
@@ -2030,10 +2035,14 @@ footer{padding-bottom:120px}
       <div class="el-mille" id="elMille"></div>
       <h4 class="el-h">Qui coûte quoi, chaque année</h4>
       <div class="el-rows" id="elRows"></div>
-      <h4 class="el-h">Ce que touche chacun, par mois</h4>
-      <p class="el-sous" id="elRemSous"></p>
-      <div class="el-rem" id="elRem"></div>
-      <details class="el-plus" id="elPlus"></details>
+      <div class="adv-only">
+        <h4 class="el-h">Ce que touche chacun, par mois</h4>
+        <p class="el-sous" id="elRemSous"></p>
+        <div class="el-rem" id="elRem"></div>
+        <details class="el-plus" id="elPlus"></details>
+      </div>
+      <p class="el-sous simple-only" style="margin-top:12px">Ce que touche chacun par mois, du maire au Président, les retraites
+        et avantages, et la comparaison avec nos voisins : <button type="button" class="lien-btn" data-go-adv="#elus">en mode détaillé →</button></p>
       <p class="repart-src" id="elSrc"></p>
     </div>
 
@@ -4146,7 +4155,8 @@ function renderElus(){
   const loc = C.filter(c => c.id === 'communes' || c.id === 'depreg').reduce((s, c) => s + c.v, 0);
   const mdTxt = v => v >= 1000 ? nf(v / 1000, 1) + ' Md€' : nf(v, v < 10 ? 1 : 0) + ' M€';
   $('#elIntro').innerHTML = `Président, gouvernement, députés, sénateurs, élus locaux, préfets, partis : `
-    + `<b>environ ${mdTxt(tot)} par an</b> au total, soit <b>${nf(mille, 1)} € sur 1 000 €</b> de dépense publique `
+    + `<b>environ ${mdTxt(tot)} par an</b> au total, soit <b>${nf(mille / 10, 1)} % de la dépense publique</b> `
+    + `(${nf(mille, 1)} € sur 1 000 €) `
     + `et <b>environ ${nf(Math.round(hab))} € par habitant et par an</b>. Sur cette somme, environ ${mdTxt(eux)} sont versés `
     + `aux élus et aux préfets eux-mêmes ; le reste paie leurs collaborateurs, les services, les bâtiments et les campagnes. `
     + `Les élus locaux en représentent à eux seuls ${nf(loc / tot * 100, 0)} %. Les agents publics ordinaires ne sont pas comptés.`;
@@ -4156,8 +4166,8 @@ function renderElus(){
   const barre = el('div', 'el-mille-barre');
   const part = el('i'); part.style.width = Math.max(0.6, mille / 10) + '%'; barre.appendChild(part);
   m.appendChild(barre);
-  m.insertAdjacentHTML('beforeend', `<div class="el-mille-leg"><span><b>${nf(mille, 1)} €</b> les élus et représentants de l'État</span>`
-    + `<span><b>${nf(1000 - mille, 0)} €</b> tout le reste : retraites, santé, écoles, défense, dette…</span></div>`);
+  m.insertAdjacentHTML('beforeend', `<div class="el-mille-leg"><span><b>${nf(mille, 1)} € sur 1 000 €, soit ${nf(mille / 10, 1)} %</b> : les élus et représentants de l'État</span>`
+    + `<span><b>${nf(1000 - mille, 0)} €, soit ${nf(100 - mille / 10, 1)} %</b> : tout le reste (retraites, santé, écoles, défense, dette…)</span></div>`);
 
   /* les catégories */
   const max = C[0].vHi || C[0].v;
@@ -4175,7 +4185,7 @@ function renderElus(){
     row.appendChild(tr);
     row.appendChild(el('div', 'el-n', (c.partiel ? 'au moins ' : c.estime ? '≈ ' : '') + mdTxt(c.v)));
     const dit = el('div', 'el-dit adv-only');
-    dit.innerHTML = `${c.detail} <span class="el-meta">${nf(c.v / dep * 1000, c.v / dep * 1000 < 0.1 ? 3 : 2)} € sur 1 000 € · `
+    dit.innerHTML = `${c.detail} <span class="el-meta">${partTxt(c.v / dep * 100)} de la dépense publique · `
       + `${c.annee}${c.estime ? ' · estimation' : ''}${c.partiel ? ' · seul le publié est compté' : ''} · `
       + c.sources.map(lien).join(' ; ') + `</span>`;
     row.appendChild(dit);
@@ -4224,7 +4234,6 @@ function renderElus(){
         + `<i style="width:${(p.h / hmax * 100).toFixed(0)}%"></i><b>${nf(p.h, 1)} €</b></div>`).join('')
     + `</div><p>Par habitant et par an. ${lien(E.europe.source)}</p>`
     + `<h4>Ce qui n'est pas publié</h4><p>${E.nonPublie}</p></div></div>`;
-  if (state.adv) $('#elPlus').open = true;
   $('#elSrc').innerHTML = `Montants annuels des derniers documents officiels (lois de finances, comptes des assemblées, `
     + `Cour des comptes, DGCL), chacun avec son année ; rapportés aux ${nf(BL.apu.depenses)} Md€ de dépense publique `
     + `et aux ${nf(pop, 1)} millions d'habitants du simulateur. Revu le ${E.revu.split('-').reverse().join('/')}.`;
@@ -4332,6 +4341,18 @@ function buildCompo(){
   barRows($('#compoDep'), dep.map(d => ({
     nom:d.nom, v:d.v, sub:d.note, icone:d.icone, per:nf(d.v / totDep * 1000) + ' €', pct:d.v / totDep * 100
   })), dep[0].v, r => r.nom === "Charge de la dette", ['Md€', 'sur 1 000 €']);
+  /* les élus, déjà compris dans les postes ci-dessus : une ligne « dont » qui renvoie à leur carte */
+  if (DATA.elus){
+    const vE = DATA.elus.categories.reduce((s, c) => s + c.v, 0) / 1000, tmp = el('div');
+    barRows(tmp, [{nom: "Dont les élus et les représentants de l'État", v: vE, icone: 'mairie',
+      sub: "Déjà compris dans les postes ci-dessus. Président, gouvernement, Parlement, élus locaux, préfets, partis : voir leur carte.",
+      txt: nf(vE, 1), per: nf(vE / totDep * 1000, 1) + ' €', pct: vE / totDep * 100}], dep[0].v, null, ['', '']);
+    const row = tmp.querySelector('.compo-row:not(.hdr)');
+    row.classList.add('compo-dont'); row.tabIndex = 0; row.setAttribute('role', 'link');
+    const go = () => allerA('#elus');
+    row.addEventListener('click', go); row.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+    $('#compoDep').appendChild(row);
+  }
 
   const agg = {};
   BL.recettes.forEach(r => { (agg[r.payeur] = agg[r.payeur] || []).push(r); });

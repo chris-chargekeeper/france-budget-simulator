@@ -468,6 +468,7 @@ def elus():
         "revu": E["revu"],
         "totalMEuros": round(tot, 1), "verseAuxElusMEuros": round(eux, 1),
         "surMilleEurosDeDepensePublique": round(tot / dep * 1000, 2),
+        "pourcentageDeLaDepensePublique": round(tot / dep * 100, 2),
         "parHabitantEtParAn": round(tot / apu["population"]),
         "partElusLocaux": round(loc / tot * 100),
         "depensePubliqueMdEuros": apu["depenses"], "populationMillions": apu["population"],
@@ -490,8 +491,8 @@ def mtxt(v):
 
 def elus_resume(L):
     return (f"Président, gouvernement, députés, sénateurs, élus locaux, préfets et partis coûtent environ "
-            f"{mtxt(L['totalMEuros'])} par an aux finances publiques, soit {nf(L['surMilleEurosDeDepensePublique'], 1)} € "
-            f"sur 1 000 € de dépense publique et environ {L['parHabitantEtParAn']} € par habitant et par an. "
+            f"{mtxt(L['totalMEuros'])} par an aux finances publiques, soit {nf(L['surMilleEurosDeDepensePublique'] / 10, 1)} % "
+            f"de la dépense publique ({nf(L['surMilleEurosDeDepensePublique'], 1)} € sur 1 000 €) et environ {L['parHabitantEtParAn']} € par habitant et par an. "
             f"Environ {mtxt(L['verseAuxElusMEuros'])} sont versés aux élus et aux préfets eux-mêmes ; le reste paie "
             f"collaborateurs, services, bâtiments et campagnes. Les élus locaux en représentent {L['partElusLocaux']} %.")
 
