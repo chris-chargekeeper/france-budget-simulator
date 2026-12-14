@@ -773,6 +773,52 @@ body.adv .simple-only{display:none!important}
 .repart-levers{display:flex;flex-wrap:wrap;gap:6px}
 .repart-levers span{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;color:var(--ink);
   background:color-mix(in srgb,var(--coin) 18%,var(--surface));border:1px solid color-mix(in srgb,var(--coin) 45%,transparent)}
+.el{background:linear-gradient(160deg,color-mix(in srgb,var(--rec) 6%,var(--surface)),var(--surface) 60%)}
+.el-h{margin:18px 0 8px;font-size:15px;color:var(--ink)}
+.el-sous{margin:0 0 10px;font-size:13px;line-height:1.45;color:var(--ink-2);max-width:80ch}
+.el-sous a,.el-dit a,.el-rnote a{color:inherit}
+.el-mille{margin:6px 0 4px}
+.el-mille-barre{height:26px;border-radius:7px;background:color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden;display:flex}
+.el-mille-barre i{display:block;height:100%;background:var(--dep)}
+.el-mille-leg{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:6px;font-size:12.5px;color:var(--ink-2)}
+.el-mille-leg span:first-child b{color:var(--dep)} .el-mille-leg b{font-family:"IBM Plex Mono",monospace;color:var(--ink)}
+.el-rows{display:grid;gap:8px}
+.el-row{display:grid;grid-template-columns:minmax(150px,240px) 1fr 92px;gap:4px 14px;align-items:center;padding:8px 10px;border-radius:12px}
+.el-who{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:var(--ink);line-height:1.25}
+.el-who .ic{flex:none;width:18px;height:18px;margin-top:1px}
+.el-who small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.el-track{position:relative;height:22px;border-radius:6px;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.el-bar{position:absolute;top:0;bottom:0;left:0;border-radius:6px;background:color-mix(in srgb,var(--rec) 45%,var(--surface));overflow:hidden}
+.el-bar .el-eux{position:absolute;top:0;bottom:0;left:0;background:var(--rec)}
+.el-bar.partiel,.el-bar.estime{outline:2px dashed var(--ink-3);outline-offset:-2px}
+.el-n{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--ink);white-space:nowrap;text-align:right}
+.el-dit{grid-column:2 / -1;font-size:12.5px;line-height:1.45;color:var(--ink-2)}
+.el-meta{display:block;color:var(--ink-3);font-size:11.5px;margin-top:2px}
+.el-leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px;font-size:12px;color:var(--ink-2)}
+.el-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.el-leg .c-eux{background:var(--rec)} .el-leg .c-fonct{background:color-mix(in srgb,var(--rec) 45%,var(--surface))}
+.el-leg .c-part{outline:2px dashed var(--ink-3);outline-offset:-2px}
+.el-rem{display:grid;gap:6px}
+.el-rrow{display:grid;grid-template-columns:minmax(150px,240px) 1fr 190px;gap:2px 14px;align-items:center}
+.el-rlab{font-size:13px;color:var(--ink);line-height:1.25}
+.el-rbar{position:absolute;top:0;bottom:0;left:0;border-radius:6px;background:var(--ink-2)}
+.el-rrow.local .el-rbar{background:var(--coin)}
+.el-rbar.hi{border-radius:0 6px 6px 0;opacity:.45}
+.el-rbar.estime{outline:2px dashed var(--ink-3);outline-offset:-2px}
+.el-smic{position:absolute;top:-3px;bottom:-3px;width:0;border-left:2px dashed var(--dep)}
+.el-smic span{position:absolute;top:-15px;left:3px;font-size:10.5px;color:var(--dep);white-space:nowrap}
+.el-rem{padding-top:10px}
+.el-leg .c-loc{background:var(--coin)} .el-leg .c-nat{background:var(--ink-2)} .el-leg .c-smic{width:0;border-left:2px dashed var(--dep);border-radius:0}
+.el-rnote{grid-column:2 / -1;font-size:11.5px;color:var(--ink-3);line-height:1.4}
+.el-plus{margin-top:16px}
+.el-plus>summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--ink)}
+.el-eu{display:grid;gap:6px;margin:8px 0}
+.el-eu-r{display:grid;grid-template-columns:110px 1fr 60px;gap:8px;align-items:center;font-size:13px;color:var(--ink-2)}
+.el-eu-r i{display:block;height:10px;border-radius:5px;background:var(--ink-3)}
+.el-eu-r.fr i{background:var(--rec)} .el-eu-r.fr span{color:var(--ink);font-weight:600}
+.el-eu-r b{font-family:"IBM Plex Mono",monospace;text-align:right;color:var(--ink)}
+@media (max-width:640px){.el-row,.el-rrow{grid-template-columns:1fr}.el-who,.el-rlab,.el-dit,.el-rnote,.el-n{grid-column:1}
+  .el-n{text-align:left}.el-smic span{display:none}.el-rem{padding-top:0}}
 .fp{background:linear-gradient(160deg,color-mix(in srgb,var(--coin) 8%,var(--surface)),var(--surface) 60%)}
 .fp-ref{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .fp-ref span{font-size:12.5px;color:var(--ink-2);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:4px 11px}
@@ -1970,6 +2016,20 @@ footer{padding-bottom:120px}
       <p class="fp-sans" id="fpSans"></p>
       <div class="repart-plus adv-only" id="fpPlus"></div>
       <p class="repart-src" id="fpSrc"></p>
+    </div>
+
+    <div class="panel repart el" id="elus">
+      <div class="eyebrow">Pour comparer</div>
+      <h3 class="repart-t">Ce que coûtent les élus et les représentants de l'État</h3>
+      <p class="repart-intro" id="elIntro"></p>
+      <div class="el-mille" id="elMille"></div>
+      <h4 class="el-h">Qui coûte quoi, chaque année</h4>
+      <div class="el-rows" id="elRows"></div>
+      <h4 class="el-h">Ce que touche chacun, par mois</h4>
+      <p class="el-sous" id="elRemSous"></p>
+      <div class="el-rem" id="elRem"></div>
+      <details class="el-plus" id="elPlus"></details>
+      <p class="repart-src" id="elSrc"></p>
     </div>
 
     <div class="more-cta simple-only" style="margin-top:22px">
@@ -3653,6 +3713,101 @@ function renderPostesPublics(){
     + '. Annonces des candidats : déclarations datées, reprises dans la veille ; dans les scénarios, le non-remplacement est compté à 40 000 € par poste, au rythme des départs à la retraite que chaque candidat peut ne pas remplacer : les 800 000 postes de Zemmour ne sont qu’aux deux tiers atteints en 2032.';
 }
 
+/** Ce que coûtent les élus et les représentants de l'État : un repère fixe, le même pour tous les candidats. */
+function renderElus(){
+  const E = DATA.elus, host = $('#elRows'); if (!E || !host) return;
+  const lien = s => `<a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>`;
+  const C = [...E.categories].sort((a, b) => b.v - a.v);
+  const tot = C.reduce((s, c) => s + c.v, 0), eux = C.reduce((s, c) => s + (c.pourEux || 0), 0);
+  const dep = BL.apu.depenses * 1000, pop = BL.apu.population;   /* M€, millions d'habitants */
+  const mille = tot / dep * 1000, hab = tot / pop;
+  const loc = C.filter(c => c.id === 'communes' || c.id === 'depreg').reduce((s, c) => s + c.v, 0);
+  const mdTxt = v => v >= 1000 ? nf(v / 1000, 1) + ' Md€' : nf(v, v < 10 ? 1 : 0) + ' M€';
+  $('#elIntro').innerHTML = `Président, gouvernement, députés, sénateurs, élus locaux, préfets, partis : `
+    + `<b>environ ${mdTxt(tot)} par an</b> au total, soit <b>${nf(mille, 1)} € sur 1 000 €</b> de dépense publique `
+    + `et <b>environ ${nf(Math.round(hab))} € par habitant et par an</b>. Sur cette somme, environ ${mdTxt(eux)} sont versés `
+    + `aux élus et aux préfets eux-mêmes ; le reste paie leurs collaborateurs, les services, les bâtiments et les campagnes. `
+    + `Les élus locaux en représentent à eux seuls ${nf(loc / tot * 100, 0)} %. Les agents publics ordinaires ne sont pas comptés.`;
+
+  /* 1 000 € de dépense publique, et la part qui va ici */
+  const m = $('#elMille'); m.textContent = '';
+  const barre = el('div', 'el-mille-barre');
+  const part = el('i'); part.style.width = Math.max(0.6, mille / 10) + '%'; barre.appendChild(part);
+  m.appendChild(barre);
+  m.insertAdjacentHTML('beforeend', `<div class="el-mille-leg"><span><b>${nf(mille, 1)} €</b> les élus et représentants de l'État</span>`
+    + `<span><b>${nf(1000 - mille, 0)} €</b> tout le reste : retraites, santé, écoles, défense, dette…</span></div>`);
+
+  /* les catégories */
+  const max = C[0].vHi || C[0].v;
+  host.textContent = '';
+  C.forEach(c => {
+    const row = el('div', 'el-row');
+    const who = el('div', 'el-who'); who.appendChild(icon(c.icone || 'mairie'));
+    const tx = el('div'); tx.appendChild(el('b', null, c.lab)); tx.appendChild(el('small', null, c.qui));
+    who.appendChild(tx); row.appendChild(who);
+    const tr = el('div', 'el-track');
+    const bar = el('div', 'el-bar' + (c.partiel ? ' partiel' : '') + (c.estime ? ' estime' : ''));
+    bar.style.width = Math.max(0.5, c.v / max * 100) + '%';
+    if (c.pourEux){ const eu = el('i', 'el-eux'); eu.style.width = Math.min(100, c.pourEux / c.v * 100) + '%'; bar.appendChild(eu); }
+    tr.appendChild(bar);
+    row.appendChild(tr);
+    row.appendChild(el('div', 'el-n', (c.partiel ? 'au moins ' : c.estime ? '≈ ' : '') + mdTxt(c.v)));
+    const dit = el('div', 'el-dit adv-only');
+    dit.innerHTML = `${c.detail} <span class="el-meta">${nf(c.v / dep * 1000, c.v / dep * 1000 < 0.1 ? 3 : 2)} € sur 1 000 € · `
+      + `${c.annee}${c.estime ? ' · estimation' : ''}${c.partiel ? ' · seul le publié est compté' : ''} · `
+      + c.sources.map(lien).join(' ; ') + `</span>`;
+    row.appendChild(dit);
+    host.appendChild(row);
+  });
+  host.insertAdjacentHTML('beforeend', `<div class="el-leg"><span><i class="c-eux"></i>versé aux élus ou aux préfets eux-mêmes</span>`
+    + `<span><i class="c-fonct"></i>collaborateurs, services, fonctionnement</span><span><i class="c-part"></i>estimation ou total incomplet</span></div>`);
+
+  /* l'échelle des rémunérations */
+  const S = E.smic.brut, R = E.remunerations, rmax = Math.max(...R.map(r => r.brutHi || r.brut));
+  $('#elRemSous').innerHTML = `Indemnité ou traitement brut mensuel, plafond légal pour les élus locaux. `
+    + `Repère : le Smic, ${nf(S, 0)} € brut (${lien(E.smic.source)}). ${E.plafondCumul.texte}`;
+  const rh = $('#elRem'); rh.textContent = '';
+  R.forEach(r => {
+    const row = el('div', 'el-rrow' + (r.local ? ' local' : ''));
+    row.appendChild(el('div', 'el-rlab', r.lab));
+    const tr = el('div', 'el-track');
+    const bar = el('div', 'el-rbar' + (r.estime ? ' estime' : '')); bar.style.width = (r.brut / rmax * 100) + '%';
+    tr.appendChild(bar);
+    if (r.brutHi){ const hi = el('div', 'el-rbar hi'); hi.style.left = (r.brut / rmax * 100) + '%';
+      hi.style.width = ((r.brutHi - r.brut) / rmax * 100) + '%'; tr.appendChild(hi); }
+    const sm = el('div', 'el-smic'); sm.style.left = (S / rmax * 100) + '%';
+    if (r === R[0]) sm.appendChild(el('span', null, 'Smic'));
+    tr.appendChild(sm);
+    const montant = (r.estime ? '≈ ' : '') + nf(r.brut, 0) + (r.brutHi ? ' à ' + nf(r.brutHi, 0) : '') + ' €';
+    const fois = (r.brutHi ? (r.brut + r.brutHi) / 2 : r.brut) / S;
+    row.appendChild(tr);
+    row.appendChild(el('div', 'el-n', `${montant} · ${nf(fois, 1)} Smic`));
+    const src = E.sourcesRem[r.src];
+    if (r.note || src) row.appendChild(el('div', 'el-rnote adv-only')).innerHTML = (r.note ? r.note + '. ' : '') + (src ? lien(src) : '');
+    rh.appendChild(row);
+  });
+  rh.insertAdjacentHTML('beforeend', `<div class="el-leg"><span><i class="c-loc"></i>élus locaux</span>`
+    + `<span><i class="c-nat"></i>élus et représentants nationaux</span><span><i class="c-part"></i>estimation du site</span>`
+    + `<span><i class="c-smic"></i>Smic</span></div>`);
+
+  /* avantages, comparaison européenne, ce qui n'est pas publié */
+  const eu = E.europe.pays.map(p => ({...p, h: p.v / p.pop})).sort((a, b) => b.h - a.h);
+  const hmax = eu[0].h;
+  $('#elPlus').innerHTML = `<summary>Retraites, fins de mandat, avantages, et la comparaison avec nos voisins</summary>`
+    + `<div class="repart-plus">`
+    + `<div class="repart-box"><h4>Retraites, fins de mandat et avantages</h4><ul>`
+    + E.avantages.map(a => `<li><b>${a.lab}</b> : ${a.texte} (${lien(a.source)})</li>`).join('') + `</ul></div>`
+    + `<div class="repart-box"><h4>Le Parlement chez nos voisins</h4><p>${E.europe.texte}</p><div class="el-eu">`
+    + eu.map(p => `<div class="el-eu-r${p.lab === 'France' ? ' fr' : ''}"><span>${p.lab} <small>${p.annee}</small></span>`
+        + `<i style="width:${(p.h / hmax * 100).toFixed(0)}%"></i><b>${nf(p.h, 1)} €</b></div>`).join('')
+    + `</div><p>Par habitant et par an. ${lien(E.europe.source)}</p>`
+    + `<h4>Ce qui n'est pas publié</h4><p>${E.nonPublie}</p></div></div>`;
+  if (state.adv) $('#elPlus').open = true;
+  $('#elSrc').innerHTML = `Montants annuels des derniers documents officiels (lois de finances, comptes des assemblées, `
+    + `Cour des comptes, DGCL), chacun avec son année ; rapportés aux ${nf(BL.apu.depenses)} Md€ de dépense publique `
+    + `et aux ${nf(pop, 1)} millions d'habitants du simulateur. Revu le ${E.revu.split('-').reverse().join('/')}.`;
+}
+
 /** Qui paie les retraites : actifs par retraité, poids dans le PIB, et qui finance 100 € de pension. */
 function renderRepartition(){
   const host = $('#repartCols'); if (!host) return;
@@ -3781,6 +3936,7 @@ function buildCompo(){
   renderMasses();
   renderRepartition();
   renderHistoire();
+  renderElus();
 }
 
 /* ---------- d'où vient la dette ? ---------- */
