@@ -431,6 +431,8 @@ def llms_full(R, jour):
         if eu:
             out += ["", "L'Europe et les grandes puissances (même grille pour tous ; une case non précisée compte zéro) :", ""] + eu
         out.append("")
+    if R.get("elus"):
+        out += elus_llms(R["elus"])
     out += ["## Méthode et limites", "",
             "Chaque mesure est chiffrée par une borne basse, une valeur centrale et une borne haute tirées de travaux "
             "publics (Cour des comptes, HCFP, OFCE, IPP, CAE, Fipeco, Banque de France, rapports parlementaires). "
@@ -439,6 +441,136 @@ def llms_full(R, jour):
     if R.get("europeUkraine"):
         out += ["L'Europe et les grandes puissances : " + R["europeUkraine"]["regle"] + " " + R["europeUkraine"]["votes"]["regle"], ""]
     return "\n".join(out)
+
+
+# ── Ce que coûtent les élus et les représentants de l'État ─────────────────────────────────
+def elus():
+    """La carte des élus, avec les mêmes totaux et ratios que la page (renderElus)."""
+    f = ROOT / "dataset" / "simulateur" / "elus.json"
+    if not f.is_file():
+        return None
+    E = json.loads(f.read_text(encoding="utf-8"))
+    apu = json.loads((ROOT / "dataset" / "simulateur" / "baseline.json").read_text(encoding="utf-8"))["apu"]
+    C = sorted(E["categories"], key=lambda c: -c["v"])
+    tot = sum(c["v"] for c in C)
+    eux = sum(c.get("pourEux") or 0 for c in C)
+    dep = apu["depenses"] * 1000
+    loc = sum(c["v"] for c in C if c["id"] in ("communes", "depreg"))
+    smic = E["smic"]["brut"]
+    rem = []
+    for r in E["remunerations"]:
+        moy = (r["brut"] + r["brutHi"]) / 2 if r.get("brutHi") else r["brut"]
+        rem.append({"fonction": r["lab"], "brutMensuel": r["brut"], "brutMensuelHaut": r.get("brutHi"),
+                    "estimation": bool(r.get("estime")), "enSmic": round(moy / smic, 1), "note": r.get("note"),
+                    "source": E["sourcesRem"].get(r.get("src"))})
+    return {
+        "unites": "M€ par an ; rémunérations en € brut par mois",
+        "revu": E["revu"],
+        "totalMEuros": round(tot, 1), "verseAuxElusMEuros": round(eux, 1),
+        "surMilleEurosDeDepensePublique": round(tot / dep * 1000, 2),
+        "parHabitantEtParAn": round(tot / apu["population"]),
+        "partElusLocaux": round(loc / tot * 100),
+        "depensePubliqueMdEuros": apu["depenses"], "populationMillions": apu["population"],
+        "categories": [{"categorie": c["lab"], "coutMEuros": c["v"], "fourchette": [c["vLo"], c["vHi"]] if c.get("vLo") else None,
+                        "estimation": bool(c.get("estime")), "totalIncomplet": bool(c.get("partiel")),
+                        "verseAuxElusMEuros": c.get("pourEux"), "annee": c["annee"], "qui": c["qui"],
+                        "detail": c["detail"], "sources": c["sources"]} for c in C],
+        "smic": E["smic"], "remunerations": rem, "plafondCumul": E["plafondCumul"],
+        "avantages": E["avantages"],
+        "europe": {"texte": E["europe"]["texte"], "source": E["europe"]["source"],
+                   "pays": [{"pays": x["lab"], "annee": x["annee"], "dotationMEuros": x["v"],
+                             "parHabitant": round(x["v"] / x["pop"], 1)} for x in E["europe"]["pays"]]},
+        "nonPublie": E["nonPublie"],
+    }
+
+
+def mtxt(v):
+    return f"{nf(v / 1000, 1)} Md€" if v >= 1000 else f"{nf(v, 1 if v < 10 else 0)} M€"
+
+
+def elus_resume(L):
+    return (f"Président, gouvernement, députés, sénateurs, élus locaux, préfets et partis coûtent environ "
+            f"{mtxt(L['totalMEuros'])} par an aux finances publiques, soit {nf(L['surMilleEurosDeDepensePublique'], 1)} € "
+            f"sur 1 000 € de dépense publique et environ {L['parHabitantEtParAn']} € par habitant et par an. "
+            f"Environ {mtxt(L['verseAuxElusMEuros'])} sont versés aux élus et aux préfets eux-mêmes ; le reste paie "
+            f"collaborateurs, services, bâtiments et campagnes. Les élus locaux en représentent {L['partElusLocaux']} %.")
+
+
+def montant_rem(r):
+    m = f"{nf(r['brutMensuel'], 0)} €" + (f" à {nf(r['brutMensuelHaut'], 0)} €" if r["brutMensuelHaut"] else "")
+    return ("≈ " if r["estimation"] else "") + m
+
+
+def page_elus(L, jour):
+    titre = "Combien coûtent les élus en France ? Président, ministres, députés, sénateurs, maires, préfets"
+    url = "cout-des-elus.html"
+    lignes = "".join(
+        f"<tr><td>{e(c['categorie'])}<br><span class=\"src\">{e(c['qui'])}</span></td>"
+        f"<td class=\"n\">{'au moins ' if c['totalIncomplet'] else '≈ ' if c['estimation'] else ''}{mtxt(c['coutMEuros'])}</td>"
+        f"<td class=\"n\">{mtxt(c['verseAuxElusMEuros']) if c['verseAuxElusMEuros'] else '—'}</td>"
+        f"<td>{e(c['annee'])}</td><td>{e(c['detail'])} <span class=\"src\">"
+        + " ; ".join(lien_source(s) for s in c["sources"]) + "</span></td></tr>"
+        for c in L["categories"])
+    rem = "".join(
+        f"<tr><td>{e(r['fonction'])}</td><td class=\"n\">{montant_rem(r)}</td><td class=\"n\">{nf(r['enSmic'])}</td>"
+        f"<td>{e(r['note'] or '')}{' ' if r['note'] else ''}{lien_source(r['source']) if r['source'] else ''}</td></tr>"
+        for r in L["remunerations"])
+    av = "".join(f"<li><b>{e(a['lab'])}</b> : {e(a['texte'])} ({lien_source(a['source'])})</li>" for a in L["avantages"])
+    eu = "".join(f"<tr><td>{e(x['pays'])}</td><td>{e(x['annee'])}</td><td class=\"n\">{nf(x['dotationMEuros'], 0)} M€</td>"
+                 f"<td class=\"n\">{nf(x['parHabitant'])} €</td></tr>"
+                 for x in sorted(L["europe"]["pays"], key=lambda x: -x["parHabitant"]))
+    resume = elus_resume(L)
+    corps = f"""  <h1>Ce que coûtent les élus et les représentants de l'État</h1>
+  <p class="sous">Coût annuel pour les finances publiques · revu le {e(L['revu'])} · données au {jour}</p>
+  <section class="carte">
+    <p class="resume">{e(resume)}</p>
+    <h2>Qui coûte quoi, chaque année</h2>
+    <div class="table"><table>
+      <thead><tr><th>Catégorie</th><th class="n">Coût annuel</th><th class="n">Versé aux élus eux-mêmes</th><th>Année</th><th>Détail et sources</th></tr></thead>
+      <tbody>{lignes}</tbody>
+    </table></div>
+    <p class="src">« ≈ » : estimation du site ; « au moins » : seul ce qui est publié est compté. Rapporté aux {nf(L['depensePubliqueMdEuros'], 0)} Md€ de dépense publique et aux {nf(L['populationMillions'])} millions d'habitants du simulateur. Les agents publics ordinaires ne sont pas comptés.</p>
+  </section>
+  <section class="carte">
+    <h2>Ce que touche chacun, par mois</h2>
+    <p>Indemnité ou traitement brut mensuel ; plafond légal pour les élus locaux. Repère : le Smic, {nf(L['smic']['brut'], 2)} € brut ({lien_source(L['smic']['source'])}). {e(L['plafondCumul']['texte'])}</p>
+    <div class="table"><table>
+      <thead><tr><th>Fonction</th><th class="n">Brut mensuel</th><th class="n">En Smic</th><th>Précisions et source</th></tr></thead>
+      <tbody>{rem}</tbody>
+    </table></div>
+  </section>
+  <section class="carte">
+    <h2>Retraites, fins de mandat et avantages</h2>
+    <ul>{av}</ul>
+    <h2>Le Parlement chez nos voisins</h2>
+    <p>{e(L['europe']['texte'])} {lien_source(L['europe']['source'])}</p>
+    <div class="table"><table>
+      <thead><tr><th>Pays</th><th>Année</th><th class="n">Dotation de la chambre basse</th><th class="n">Par habitant et par an</th></tr></thead>
+      <tbody>{eu}</tbody>
+    </table></div>
+    <h2>Ce qui n'est pas publié</h2>
+    <p>{e(L['nonPublie'])}</p>
+  </section>
+{citer_html(titre, f"{SITE}/{url}", jour)}"""
+    jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": titre, "name": titre,
+              "description": resume, "inLanguage": "fr-FR", "dateModified": jour,
+              "isPartOf": {"@id": f"{SITE}/#site"}, "isBasedOn": f"{SITE}/resultats.json", "license": LICENCE[1],
+              "about": ["Coût des élus en France", "Indemnités des élus", "Budget de la France"]}
+    return gabarit(titre, resume[:300], url, corps, jsonld, jour)
+
+
+def elus_llms(L):
+    out = ["## Ce que coûtent les élus et les représentants de l'État", "", elus_resume(L), "",
+           f"Page : {SITE}/cout-des-elus.html", ""]
+    for c in L["categories"]:
+        pre = "au moins " if c["totalIncomplet"] else "≈ " if c["estimation"] else ""
+        out.append(f"- {c['categorie']} : {pre}{mtxt(c['coutMEuros'])} ({c['annee']}) — {c['qui']}. {c['detail']} "
+                   f"Source : {c['sources'][0]['t']} ({c['sources'][0]['u']})")
+    out += ["", f"Rémunérations brutes mensuelles (Smic : {nf(L['smic']['brut'], 2)} € brut) :"]
+    out += [f"- {r['fonction']} : {montant_rem(r)} ({nf(r['enSmic'])} Smic)" for r in L["remunerations"]]
+    out += ["", "Avantages :"] + [f"- {a['lab']} : {a['texte']}" for a in L["avantages"]]
+    out += ["", f"Non publié : {L['nonPublie']}", ""]
+    return out
 
 
 # ── L'Europe et les grandes puissances ──────────────────────────────────────────────────────
@@ -694,9 +826,14 @@ def fichiers(jour):
         for c in R["candidats"]:
             if c["id"] in par:
                 c["europeUkraine"] = par[c["id"]]
+    L = elus()
+    if L:
+        R["elus"] = L
     out = {"resultats.json": json.dumps(R, ensure_ascii=False, indent=1) + "\n",
            "comparatif.html": page_comparatif(R, jour),
            "llms-full.txt": llms_full(R, jour)}
     for c in R["candidats"]:
         out[page_de(c)] = page_candidat(c, R, jour)[1]
+    if L:
+        out["cout-des-elus.html"] = page_elus(L, jour)
     return out, R

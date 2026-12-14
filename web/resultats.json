@@ -7334,5 +7334,449 @@
     }
    ]
   }
+ },
+ "elus": {
+  "unites": "M€ par an ; rémunérations en € brut par mois",
+  "revu": "2026-12-14",
+  "totalMEuros": 3407.9,
+  "verseAuxElusMEuros": 2297.6,
+  "surMilleEurosDeDepensePublique": 2.02,
+  "parHabitantEtParAn": 50,
+  "partElusLocaux": 64,
+  "depensePubliqueMdEuros": 1690,
+  "populationMillions": 68.5,
+  "categories": [
+   {
+    "categorie": "Maires, adjoints et conseillers municipaux et intercommunaux",
+    "coutMEuros": 2000,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 2000,
+    "annee": "2022",
+    "qui": "575 967 mandats (34 875 maires), dont environ 190 000 indemnisés : les deux tiers des élus locaux sont bénévoles",
+    "detail": "Indemnités de fonction du bloc communal, dont 1,50 Md€ pour les communes. L'État verse 123,5 M€ aux petites communes pour les aider à les payer (dotation « élu local »).",
+    "sources": [
+     {
+      "t": "Sénat, rapport d'information n° 121 (2023-2024), « Indemnités des élus locaux », chiffres de la DGCL",
+      "u": "https://www.senat.fr/rap/r23-121/r23-121_mono.html"
+     },
+     {
+      "t": "DGCL, Les collectivités locales en chiffres 2026, chapitre 7 « Élus locaux »",
+      "u": "https://www.collectivites-locales.gouv.fr/les-collectivites-locales-en-chiffres-2026"
+     }
+    ]
+   },
+   {
+    "categorie": "Assemblée nationale",
+    "coutMEuros": 607.6,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 53.8,
+    "annee": "2026",
+    "qui": "577 députés, leurs collaborateurs et les services de l'Assemblée",
+    "detail": "Dotation de l'État. Les indemnités des députés font 53,8 M€ ; leurs collaborateurs, environ 129 M€ ; les retraites des anciens députés, 59,2 M€ de subvention d'équilibre (2025) ; le reste paie les services, les bâtiments et le fonctionnement.",
+    "sources": [
+     {
+      "t": "Sénat, note de présentation de la mission « Pouvoirs publics », PLF 2027",
+      "u": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Pouvoirs_publics_PLF_27.pdf"
+     },
+     {
+      "t": "Assemblée nationale, budget 2026",
+      "u": "https://www.assemblee-nationale.fr/dyn/17/divers/budget/Budget-AN-2026.pdf"
+     },
+     {
+      "t": "Assemblée nationale, rapport sur les comptes 2025",
+      "u": "https://www2.assemblee-nationale.fr/static/comptes/Rapport_comptes_2025.pdf"
+     }
+    ]
+   },
+   {
+    "categorie": "Sénat",
+    "coutMEuros": 353.5,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 33.4,
+    "annee": "2026",
+    "qui": "348 sénateurs, leurs collaborateurs et les services du Sénat",
+    "detail": "Dotation de l'État. Les indemnités des sénateurs font 33,4 M€ ; leurs collaborateurs, 68,3 M€ (2025). La caisse de retraite des sénateurs est autonome : le Sénat indique qu'elle ne reçoit pas de subvention de l'État.",
+    "sources": [
+     {
+      "t": "Sénat, note de présentation de la mission « Pouvoirs publics », PLF 2027",
+      "u": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Pouvoirs_publics_PLF_27.pdf"
+     },
+     {
+      "t": "Sénat, rapport n° 628 (2024-2025) sur les comptes du Sénat",
+      "u": "https://www.senat.fr/rap/r25-628/r25-628_mono.html"
+     }
+    ]
+   },
+   {
+    "categorie": "Conseillers départementaux et régionaux",
+    "coutMEuros": 175,
+    "fourchette": [
+     123,
+     230
+    ],
+    "estimation": true,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 175,
+    "annee": "2026",
+    "qui": "5 951 élus (114 présidents)",
+    "detail": "Aucun total n'est publié. Estimation du site à partir des barèmes légaux : de 1 644 à 2 877 € brut par mois par conseiller selon la population, 5 960 € par président, plus les majorations des vice-présidents.",
+    "sources": [
+     {
+      "t": "DGCL, montants plafonds des indemnités des élus locaux (indice brut 1027 : 4 110,52 €)",
+      "u": "https://www.collectivites-locales.gouv.fr/files/files/1.%20Connaitre%20les%20acteurs%20et%20les%20institutions/3.%20Elus%20locaux/Montants%20plafonds%20indemnit%C3%A9s%20%C3%A9lus%20locaux%20Autom%200723-1-2.pdf"
+     },
+     {
+      "t": "DGCL, Les collectivités locales en chiffres 2026, chapitre 7 « Élus locaux »",
+      "u": "https://www.collectivites-locales.gouv.fr/les-collectivites-locales-en-chiffres-2026"
+     }
+    ]
+   },
+   {
+    "categorie": "Présidence de la République",
+    "coutMEuros": 122.6,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 0.19,
+    "annee": "2026",
+    "qui": "Le Président et 804 agents (dont 49 au cabinet)",
+    "detail": "Dotation de l'Élysée, inchangée depuis 2024 : 78 M€ de personnel, 20 M€ de déplacements, 4 M€ de réceptions, 24 M€ de fonctionnement et d'investissement. Le traitement du Président fait 0,19 M€ par an.",
+    "sources": [
+     {
+      "t": "Sénat, note de présentation de la mission « Pouvoirs publics », PLF 2027",
+      "u": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Pouvoirs_publics_PLF_27.pdf"
+     }
+    ]
+   },
+   {
+    "categorie": "Partis politiques et campagnes présidentielles",
+    "coutMEuros": 82.1,
+    "fourchette": null,
+    "estimation": true,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 0,
+    "annee": "2026",
+    "qui": "Partis qui remplissent les conditions légales ; candidats à la présidentielle",
+    "detail": "Aide publique aux partis : 68,7 M€ par an. Remboursement des frais de campagne des candidats à la présidentielle : 66,9 M€ prévus pour 2027, soit 13,4 M€ par an rapportés aux cinq ans du mandat (calcul du site). L'organisation des élections elles-mêmes n'est pas comptée.",
+    "sources": [
+     {
+      "t": "Sénat, note de présentation de la mission « Administration générale et territoriale de l'État », PLF 2027",
+      "u": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_2027_AGTE.pdf"
+     }
+    ]
+   },
+   {
+    "categorie": "Préfets",
+    "coutMEuros": 35.0,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": false,
+    "verseAuxElusMEuros": 35.0,
+    "annee": "2024",
+    "qui": "140 préfets",
+    "detail": "Rémunérations, avantages en nature et cotisations, retraites comprises. Les 456 sous-préfets ne sont pas comptés : leur coût n'est pas publié à part.",
+    "sources": [
+     {
+      "t": "Cour des comptes, « La gestion des préfets », 28 juillet 2026",
+      "u": "https://www.ccomptes.fr/sites/default/files/2026-07/20260728-S2026-0413-La-gestion-des-prefets.pdf"
+     }
+    ]
+   },
+   {
+    "categorie": "Gouvernement et cabinets ministériels",
+    "coutMEuros": 27.4,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": true,
+    "verseAuxElusMEuros": null,
+    "annee": "2025",
+    "qui": "Les ministres et 2 741 personnes en cabinet (521 conseillers, 2 220 chauffeurs, agents de sécurité et de secrétariat)",
+    "detail": "Seules les primes de cabinet ont un total publié : 27,4 M€. Ni les traitements des ministres ni ceux des membres de cabinet ne sont publiés en total : le coût réel est nettement plus élevé.",
+    "sources": [
+     {
+      "t": "Annexe au PLF 2026 (« jaune ») sur le personnel affecté dans les cabinets ministériels",
+      "u": "https://www.assemblee-nationale.fr/dyn/dyn/contenu/visualisation/1090016/file/20-Jaune2026_Cabinets.pdf"
+     }
+    ]
+   },
+   {
+    "categorie": "Anciens présidents et Premiers ministres",
+    "coutMEuros": 4.7,
+    "fourchette": null,
+    "estimation": false,
+    "totalIncomplet": true,
+    "verseAuxElusMEuros": 0.17,
+    "annee": "2022-2025",
+    "qui": "2 anciens présidents qui touchent la dotation ; les anciens Premiers ministres",
+    "detail": "Anciens présidents : dotation à vie (0,17 M€ pour les deux), bureaux (0,42 M€) et sécurité (2,5 M€), chiffres de 2022 ; leurs collaborateurs n'ont pas de coût publié. Anciens Premiers ministres : 1,6 M€ de personnel en 2025.",
+    "sources": [
+     {
+      "t": "Réponse du Gouvernement à la question écrite n° 9580 (16e législature)",
+      "u": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE9580.pdf"
+     },
+     {
+      "t": "Réponse du Gouvernement à la question écrite n° 10858 (17e législature)",
+      "u": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10858.pdf"
+     },
+     {
+      "t": "Sénat, note de présentation de la mission « Direction de l'action du Gouvernement », PLF 2027",
+      "u": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/Note_de_presentation_DAG_-_BAPOIA.pdf"
+     }
+    ]
+   }
+  ],
+  "smic": {
+   "brut": 1897.35,
+   "source": {
+    "t": "Service-public.fr, fiche F2300 « Smic », vérifiée le 1er décembre 2026",
+    "u": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
+   }
+  },
+  "remunerations": [
+   {
+    "fonction": "Maire d'une commune de moins de 500 habitants",
+    "brutMensuel": 1155.06,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 0.6,
+    "note": null,
+    "source": {
+     "t": "Préfecture d'Indre-et-Loire, indemnités de fonction des maires après la loi n° 2025-1249 du 22 décembre 2025 (février 2026)",
+     "u": "https://www.indre-et-loire.gouv.fr/sites/default/files/contenu/telechargement/49392/371831/file/7%20-%20Sch%C3%A9ma%20Indemnit%C3%A9s%20de%20fonction%20des%20maires%20adjoints%20et%20conseillers%20municipaux.pdf"
+    }
+   },
+   {
+    "fonction": "Conseiller départemental ou régional",
+    "brutMensuel": 1644.21,
+    "brutMensuelHaut": 2877.37,
+    "estimation": false,
+    "enSmic": 1.2,
+    "note": null,
+    "source": {
+     "t": "DGCL, montants plafonds des indemnités des élus locaux",
+     "u": "https://www.collectivites-locales.gouv.fr/files/files/1.%20Connaitre%20les%20acteurs%20et%20les%20institutions/3.%20Elus%20locaux/Montants%20plafonds%20indemnit%C3%A9s%20%C3%A9lus%20locaux%20Autom%200723-1-2.pdf"
+    }
+   },
+   {
+    "fonction": "Maire d'une commune de 1 000 à 3 499 habitants",
+    "brutMensuel": 2289.56,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 1.2,
+    "note": null,
+    "source": {
+     "t": "Préfecture d'Indre-et-Loire, indemnités de fonction des maires après la loi n° 2025-1249 du 22 décembre 2025 (février 2026)",
+     "u": "https://www.indre-et-loire.gouv.fr/sites/default/files/contenu/telechargement/49392/371831/file/7%20-%20Sch%C3%A9ma%20Indemnit%C3%A9s%20de%20fonction%20des%20maires%20adjoints%20et%20conseillers%20municipaux.pdf"
+    }
+   },
+   {
+    "fonction": "Maire d'une commune de 10 000 à 19 999 habitants",
+    "brutMensuel": 2778.71,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 1.5,
+    "note": null,
+    "source": {
+     "t": "Préfecture d'Indre-et-Loire, indemnités de fonction des maires après la loi n° 2025-1249 du 22 décembre 2025 (février 2026)",
+     "u": "https://www.indre-et-loire.gouv.fr/sites/default/files/contenu/telechargement/49392/371831/file/7%20-%20Sch%C3%A9ma%20Indemnit%C3%A9s%20de%20fonction%20des%20maires%20adjoints%20et%20conseillers%20municipaux.pdf"
+    }
+   },
+   {
+    "fonction": "Maire d'une ville de 100 000 habitants et plus, président de département ou de région",
+    "brutMensuel": 5960.26,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 3.1,
+    "note": null,
+    "source": {
+     "t": "DGCL, montants plafonds des indemnités des élus locaux",
+     "u": "https://www.collectivites-locales.gouv.fr/files/files/1.%20Connaitre%20les%20acteurs%20et%20les%20institutions/3.%20Elus%20locaux/Montants%20plafonds%20indemnit%C3%A9s%20%C3%A9lus%20locaux%20Autom%200723-1-2.pdf"
+    }
+   },
+   {
+    "fonction": "Député ou sénateur",
+    "brutMensuel": 7637.39,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 4.0,
+    "note": "plus une avance pour frais de mandat (7 238 € par mois pour un député, à justifier) et un crédit pour payer ses collaborateurs (11 463 €)",
+    "source": {
+     "t": "Assemblée nationale, fiche 7 « La situation matérielle du député » (janvier 2026)",
+     "u": "https://www.assemblee-nationale.fr/dyn/contenu/telechargement/631144/file/Fiche%207%20corrig%C3%A9e%20-%20Situation%20mat%C3%A9rielle%20du%20d%C3%A9put%C3%A9_actualis%C3%A9e%20080126.pdf"
+    }
+   },
+   {
+    "fonction": "Maire de Paris",
+    "brutMensuel": 7912.76,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 4.2,
+    "note": null,
+    "source": {
+     "t": "DGCL, montants plafonds des indemnités des élus locaux",
+     "u": "https://www.collectivites-locales.gouv.fr/files/files/1.%20Connaitre%20les%20acteurs%20et%20les%20institutions/3.%20Elus%20locaux/Montants%20plafonds%20indemnit%C3%A9s%20%C3%A9lus%20locaux%20Autom%200723-1-2.pdf"
+    }
+   },
+   {
+    "fonction": "Ministre",
+    "brutMensuel": 10692,
+    "brutMensuelHaut": null,
+    "estimation": true,
+    "enSmic": 5.6,
+    "note": "calcul du site d'après le barème légal",
+    "source": {
+     "t": "Décret n° 2012-983 du 23 août 2012 relatif au traitement des membres du Gouvernement",
+     "u": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026310466"
+    }
+   },
+   {
+    "fonction": "Député européen (payé par l'Union européenne)",
+    "brutMensuel": 11255.26,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 5.9,
+    "note": null,
+    "source": {
+     "t": "Parlement européen, « Salaire et autres indemnités des députés »",
+     "u": "https://www.europarl.europa.eu/meps/fr/about/meps"
+    }
+   },
+   {
+    "fonction": "Préfet",
+    "brutMensuel": 12900,
+    "brutMensuelHaut": 15300,
+    "estimation": true,
+    "enSmic": 7.4,
+    "note": "traitement, indemnité de fonctions et complément annuel moyen, plus un logement de fonction",
+    "source": {
+     "t": "Cour des comptes, « La gestion des préfets », 28 juillet 2026",
+     "u": "https://www.ccomptes.fr/sites/default/files/2026-07/20260728-S2026-0413-La-gestion-des-prefets.pdf"
+    }
+   },
+   {
+    "fonction": "Président de la République ou Premier ministre",
+    "brutMensuel": 16039,
+    "brutMensuelHaut": null,
+    "estimation": false,
+    "enSmic": 8.5,
+    "note": null,
+    "source": {
+     "t": "Assemblée nationale, rapport spécial sur la mission « Pouvoirs publics », PLF 2026",
+     "u": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B1996-tIII-a34.raw"
+    }
+   }
+  ],
+  "plafondCumul": {
+   "net": 8897.93,
+   "texte": "Un élu qui cumule plusieurs mandats ne peut pas toucher plus de 8 897,93 € net par mois d'indemnités (une fois et demie l'indemnité de base d'un parlementaire) : le surplus est écrêté.",
+   "source": {
+    "t": "collectivites-locales.gouv.fr, « Indemnité de fonction »",
+    "u": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/conditions-dexercice-des-mandats-locaux/indemnite-de-fonction"
+   }
+  },
+  "avantages": [
+   {
+    "lab": "Retraite des anciens députés",
+    "texte": "76,8 M€ versés en 2025 à 1 926 anciens députés. Les députés cotisent 5,95 M€ ; l'Assemblée paie le reste, environ 92 % du total, dont 59,2 M€ de subvention d'équilibre. Pensions gelées en 2026.",
+    "source": {
+     "t": "Assemblée nationale, rapport sur les comptes 2025",
+     "u": "https://www2.assemblee-nationale.fr/static/comptes/Rapport_comptes_2025.pdf"
+    }
+   },
+   {
+    "lab": "Retraite des anciens sénateurs",
+    "texte": "42 M€ versés en 2025 à 746 anciens sénateurs, par une caisse autonome : 13,3 M€ de cotisations, le déficit étant couvert par les revenus financiers de la caisse. Le Sénat indique ne recevoir aucune subvention de l'État pour elle.",
+    "source": {
+     "t": "Sénat, rapport n° 628 (2024-2025) sur les comptes du Sénat",
+     "u": "https://www.senat.fr/rap/r25-628/r25-628_mono.html"
+    }
+   },
+   {
+    "lab": "Allocation chômage des anciens députés",
+    "texte": "57 % de l'indemnité (4 353 € par mois) pendant 18 à 36 mois, financée en partie par une cotisation des députés : 3,1 M€ de charges en 2025.",
+    "source": {
+     "t": "Assemblée nationale, rapport sur les comptes 2025",
+     "u": "https://www2.assemblee-nationale.fr/static/comptes/Rapport_comptes_2025.pdf"
+    }
+   },
+   {
+    "lab": "Anciens présidents de la République",
+    "texte": "une dotation à vie d'environ 86 400 € brut par an, un bureau et des frais (environ 0,2 M€ par an chacun en 2022), une protection policière (1,2 à 1,3 M€ par an chacun en 2022) et 7 collaborateurs pendant cinq ans, puis 3.",
+    "source": {
+     "t": "Réponse du Gouvernement à la question écrite n° 9580 (16e législature)",
+     "u": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE9580.pdf"
+    }
+   },
+   {
+    "lab": "Ministres qui quittent le Gouvernement",
+    "texte": "trois mois de traitement, seulement s'ils ne reprennent pas d'activité rémunérée et après leurs déclarations à la Haute Autorité pour la transparence de la vie publique.",
+    "source": {
+     "t": "Réponse du Gouvernement à la question écrite n° 10238 (17e législature)",
+     "u": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10238.pdf"
+    }
+   },
+   {
+    "lab": "Anciens Premiers ministres",
+    "texte": "un secrétariat et, depuis septembre 2025, un chauffeur limité aux dix ans qui suivent le départ : 1,6 M€ de personnel en 2025, environ 0,9 M€ prévus en 2027.",
+    "source": {
+     "t": "Sénat, note de présentation de la mission « Direction de l'action du Gouvernement », PLF 2027",
+     "u": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/Note_de_presentation_DAG_-_BAPOIA.pdf"
+    }
+   },
+   {
+    "lab": "Préfets",
+    "texte": "un logement de fonction et des avantages en nature valorisés de 12 620 à 15 800 € par an ; une indemnité de mutation de 42 250 à 171 780 € au total selon les cas.",
+    "source": {
+     "t": "Cour des comptes, « La gestion des préfets », 28 juillet 2026",
+     "u": "https://www.ccomptes.fr/sites/default/files/2026-07/20260728-S2026-0413-La-gestion-des-prefets.pdf"
+    }
+   }
+  ],
+  "europe": {
+   "texte": "Dotation de la chambre basse, rapportée à la population (calcul du site, années différentes selon les pays).",
+   "source": {
+    "t": "Assemblée nationale, rapport spécial sur la mission « Pouvoirs publics », PLF 2026, d'après le Sénat",
+    "u": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B1996-tIII-a34.raw"
+   },
+   "pays": [
+    {
+     "pays": "Italie",
+     "annee": "2022",
+     "dotationMEuros": 992,
+     "parHabitant": 16.8
+    },
+    {
+     "pays": "Belgique",
+     "annee": "2023",
+     "dotationMEuros": 169,
+     "parHabitant": 14.3
+    },
+    {
+     "pays": "Allemagne",
+     "annee": "2023",
+     "dotationMEuros": 1141,
+     "parHabitant": 13.7
+    },
+    {
+     "pays": "France",
+     "annee": "2024",
+     "dotationMEuros": 608,
+     "parHabitant": 8.9
+    },
+    {
+     "pays": "Royaume-Uni",
+     "annee": "2023",
+     "dotationMEuros": 513,
+     "parHabitant": 7.5
+    }
+   ]
+  },
+  "nonPublie": "Pas de coût total publié pour : les traitements des ministres et des membres de cabinet, les sous-préfets, les collaborateurs des anciens présidents, la sécurité du Président en exercice, les logements et véhicules de fonction des ministres, les indemnités des départements et des régions (estimées ici à partir des barèmes)."
  }
 }

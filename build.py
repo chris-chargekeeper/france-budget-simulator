@@ -609,7 +609,7 @@ def fichiers_web(payload):
     jour = fraicheur(payload)
     ia, R = pages_ia.fichiers(jour)
     pages_quot = ["comparatif.html"] + sorted(f for f in ia if f.startswith("candidat-")) \
-        + sorted(f for f in ia if f == "budget-apolitique.html")
+        + sorted(f for f in ia if f in ("budget-apolitique.html", "cout-des-elus.html"))
     robots = ["# quipaie2027.fr — tout le site peut être lu et cité, par les moteurs comme par les IA.",
               "User-agent: *", "Allow: /", ""]
     for ua in ROBOTS_IA:
@@ -679,6 +679,7 @@ Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs ce
 - [Le simulateur]({SITE}/) : toutes les données, la méthode et les sources sont dans la page (section « Méthode, sources et limites »). Les résultats y sont calculés en JavaScript ; les pages ci-dessous les donnent en HTML simple.
 - [Comparatif des candidats]({SITE}/comparatif.html) : déficit, dette, effet net des mesures et emplois en 2032, pour tous les candidats.
 - Une page par candidat, avec chaque mesure, son chiffrage et ses sources : {", ".join(f"[{c['candidat']}]({c['page']})" for c in R["candidats"] if not c["horsCourse"])}.
+- [Ce que coûtent les élus]({SITE}/cout-des-elus.html) : président, gouvernement, députés, sénateurs, élus locaux, préfets et partis, coût annuel par catégorie, rémunérations mensuelles et avantages, chaque chiffre avec sa source officielle.
 - [Résultats complets en texte]({SITE}/llms-full.txt) et [en JSON]({SITE}/resultats.json) ({pages_ia.LICENCE[0]}, en citant « quipaie2027.fr »).
 - [L'Assemblée à la loupe]({SITE}/assemblee.html) : 45 ans de débats de l'Assemblée nationale (1981-2026) mesurés avec la même règle pour tous les groupes — qui fait le bruit, comment le langage et la politesse ont évolué, et quelles explications tiennent face aux chiffres.
 - [Mentions légales]({SITE}/mentions-legales.html)
