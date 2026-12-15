@@ -1,0 +1,195 @@
+{
+  "patch": {
+    "_comment": "Relève de rattrapage du 15 décembre 2026 : lundi 14 décembre (Le Pen à La Réunion, Attal dans Le Figaro, Nouvelle Énergie sur franceinfo, nouvelles lectures du PLF et du PLFSS à l'Assemblée), OAT et écart avec le Bund au 14 décembre. Aucun nouveau sondage de premier tour.",
+    "releve": "2026-12-15",
+    "annonces": [
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député, responsable du contre-budget du RN, orateur du groupe RN sur les motions de censure du PLF",
+        "media": "Assemblée nationale, compte rendu de la 1re séance du 14 décembre 2026",
+        "quoi": "Promet qu'avec Marine Le Pen le budget permettra de baisser de 20 Md€ les impôts de production, de ramener la TVA sur carburant, gaz, fioul et électricité à 5,5 % avant l'été et de supprimer plus de 120 taxes.",
+        "verbatim": "baisser de 20 milliards d'euros les impôts de production, supprimer plus de 120 taxes inutiles",
+        "mesure": "prod",
+        "montant": 20,
+        "type": "recette",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-14-decembre-2026#4258080",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Gérault Verny chiffrait le 4 novembre 2026 la suppression de la CVAE, de la CFE et de la C3S à 17 Md€ au nom du programme Le Pen-Bardella ; la baisse des impôts de production ne figure pas dans le scénario RN du simulateur."
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du Rassemblement national à la présidentielle",
+        "media": "Journal d'Antenne Réunion, entretien en direct (linfo.re)",
+        "quoi": "Annonce une loi de programmation sur dix ans pour les infrastructures des outre-mer, financée selon elle par « 9 milliards cumulés » qui s'ajoutent aux crédits actuels, en comptant la suppression de l'octroi de mer sur les produits qui ne concurrencent pas la production locale (1,8 Md€ par an rendus aux habitants, déjà relevés) ; montant cumulé sur plusieurs années, non annuel, donc pas reporté en Md€ par an.",
+        "verbatim": "On a trouvé les sous pour le financement. Ce sont 9 milliards cumulés, entre la suppression de l'octroi de mer et les mesures que nous avons fléchées, en plus de ce qui est déjà versé par le gouvernement.",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.linfo.re/la-reunion/societe/marine-le-pen-a-la-reunion-on-supprime-l-octroi-de-mer-sur-les-produits-ne-concurrencant-pas-la-production-locale",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme complet publié. Dans le même entretien, elle parle aussi de « rendre 9 milliards sur 5 ans » aux consommateurs : la durée et le contenu exact des 9 Md€ ne sont pas établis."
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du Rassemblement national à la présidentielle",
+        "media": "Rencontre avec les acteurs économiques réunionnais, compte rendu de Zinfos974",
+        "quoi": "Promet, selon le compte rendu, d'augmenter de 600 M€ par an le budget des outre-mer dans une loi de programmation, avec une défiscalisation de 50 % pour les particuliers qui y investissent, 100 % d'IS défiscalisé pour les investissements des sociétés et des aides à l'apprentissage portées de 230 à 330 € par mois ; ces dernières mesures sans coût donné.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": 0.6,
+        "type": "depense",
+        "source": "https://www.zinfos974.com/marine-le-pen-a-la-reunion-quelles-sont-ses-propositions-pour-relancer-leconomie-ultramarine/",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme complet publié. Montant rapporté par le journal sans guillemets ; l'effort global de 18 Md€ « sur la période » cité dans le même article n'est pas décomposé."
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "lfi",
+        "qui": "Gabrielle Cathala",
+        "fonction": "Députée, oratrice du groupe LFI-NFP sur le texte de CMP relatif aux violences sexistes et sexuelles",
+        "media": "Assemblée nationale, compte rendu de la 2e séance du 14 décembre 2026",
+        "quoi": "Engage LFI à investir 5 Md€ dès juillet 2027 contre toutes les formes de violences faites aux femmes et aux enfants.",
+        "verbatim": "Dès juillet 2027, nous investirons les 5 milliards d'euros nécessaires pour lutter contre toutes les formes de violences faites aux femmes et aux enfants.",
+        "mesure": "violences",
+        "montant": 5,
+        "type": "depense",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-lundi-14-decembre-2026#4257929",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Danièle Obono annonçait 3 Md€ pour la politique contre les violences sexistes et sexuelles (25 novembre 2026) ; Gabrielle Cathala y ajoutait 2 Md€ pour les enfants le 9 décembre : les 5 Md€ en sont la somme. Le texte ne dit pas si le montant est annuel. Députée non porte-parole de la campagne."
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "hor",
+        "qui": "Frédéric Valletoux",
+        "fonction": "Député, orateur du groupe Horizons sur les motions de censure du PLFSS",
+        "media": "Assemblée nationale, compte rendu de la 1re séance du 14 décembre 2026",
+        "quoi": "Propose, au nom du groupe Horizons, de faire payer 1,7 Md€ de franchises médicales restant dues, de réduire les frais de gestion des caisses et de rendre d'ordre public deux jours de carence ; s'oppose à la hausse de 3,7 Md€ du coût du travail. Député, pas porte-parole d'Édouard Philippe : rattaché au camp avec prudence.",
+        "verbatim": "nous proposions de faire enfin payer les franchises médicales qui restent dues à hauteur de 1,7 milliard",
+        "mesure": null,
+        "montant": 1.7,
+        "type": "economie",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-14-decembre-2026#4257642",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme publié par Édouard Philippe ; proposition de groupe parlementaire, pas du candidat."
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "ne",
+        "qui": "Geoffroy Boulard",
+        "fonction": "Vice-président de Nouvelle Énergie",
+        "media": "franceinfo.fr, article de Laure Cometti",
+        "quoi": "Précise la réforme de l'assurance maladie de David Lisnard : chaque assuré pourrait rester à la Sécurité sociale ou choisir un organisme privé couvrant dès le premier euro un panier de soins fixé par la loi, contre une cotisation proportionnelle aux revenus ; l'équipe reconnaît que le projet n'est pas abouti ; aucun montant.",
+        "verbatim": "une cotisation proportionnelle aux revenus, sans prime forfaitaire, sans franchise et sans surprime liée à l'âge ou à l'état de santé",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Programme pas encore présenté (attendu en janvier 2027) ; franceinfo juge l'effet budgétaire impossible à chiffrer."
+      }
+    ],
+    "partis": {
+      "ren": {
+        "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026)",
+        "source": {
+          "t": "Gabriel Attal, à l'heure du choix : « J'ai toutes les raisons de me battre jusqu'au bout pour notre projet » — Le Figaro, 14 décembre 2026",
+          "u": "https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.42,
+        "date": "2026-12-14",
+        "detail": "TEC 10 de la Banque de France à 4,424 % le 14 décembre (4,455 % le 11, 4,483 % le 10, 4,465 % le 9, 4,463 % le 8).",
+        "source": {
+          "t": "Banque de France / Webstat — Taux de l'échéance constante 10 ans (FM.D.FR.EUR.FR2.BB.FRMOYTEC10.HSTA), export du 15 décembre 2026",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 130.4,
+        "date": "2026-12-14",
+        "detail": "OAT 10 ans 4,42 %, Bund 3,12 % : écart de 130,4 pb le 14 décembre (132,5 pb le 11, 131,3 pb le 10).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-15",
+    "applique": "2026-12-15",
+    "ajouts": [
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "quoi": "Promet qu'avec Marine Le Pen le budget permettra de baisser de 20 Md€ les impôts de production, de ramener la TVA sur carburant, gaz, fioul et électricité à 5,5 % avant l'été et de supprimer plus de 120 taxes.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-14-decembre-2026#4258080"
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "quoi": "Annonce une loi de programmation sur dix ans pour les infrastructures des outre-mer, financée selon elle par « 9 milliards cumulés » qui s'ajoutent aux crédits actuels, en comptant la suppression de l'octroi de mer sur les produits qui ne concurrencent pas la production locale (1,8 Md€ par an rendus aux habitants, déjà relevés) ; montant cumulé sur plusieurs années, non annuel, donc pas reporté en Md€ par an.",
+        "source": "https://www.linfo.re/la-reunion/societe/marine-le-pen-a-la-reunion-on-supprime-l-octroi-de-mer-sur-les-produits-ne-concurrencant-pas-la-production-locale"
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "quoi": "Promet, selon le compte rendu, d'augmenter de 600 M€ par an le budget des outre-mer dans une loi de programmation, avec une défiscalisation de 50 % pour les particuliers qui y investissent, 100 % d'IS défiscalisé pour les investissements des sociétés et des aides à l'apprentissage portées de 230 à 330 € par mois ; ces dernières mesures sans coût donné.",
+        "source": "https://www.zinfos974.com/marine-le-pen-a-la-reunion-quelles-sont-ses-propositions-pour-relancer-leconomie-ultramarine/"
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "lfi",
+        "quoi": "Engage LFI à investir 5 Md€ dès juillet 2027 contre toutes les formes de violences faites aux femmes et aux enfants.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-lundi-14-decembre-2026#4257929"
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "hor",
+        "quoi": "Propose, au nom du groupe Horizons, de faire payer 1,7 Md€ de franchises médicales restant dues, de réduire les frais de gestion des caisses et de rendre d'ordre public deux jours de carence ; s'oppose à la hausse de 3,7 Md€ du coût du travail. Député, pas porte-parole d'Édouard Philippe : rattaché au camp avec prudence.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-14-decembre-2026#4257642"
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "ne",
+        "quoi": "Précise la réforme de l'assurance maladie de David Lisnard : chaque assuré pourrait rester à la Sécurité sociale ou choisir un organisme privé couvrant dès le premier euro un panier de soins fixé par la loi, contre une cotisation proportionnelle aux revenus ; l'équipe reconnaît que le projet n'est pas abouti ; aucun montant.",
+        "source": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ren.statutCandidature",
+        "avant": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; se donne « jusqu'à Noël pour décider d'un mode de départage » et proposera en janvier aux candidats « qui ne veulent ni du RN ni de LFI » de se réunir ; son porte-parole Jad Zahab assure qu'il soutiendra le vainqueur de la primaire de la droite et du centre et ne sera pas candidat face à lui (1er décembre 2026) ; espère que les quatre candidats participeront au débat du 12 janvier proposé par 187 parlementaires (7 décembre 2026) ; assure ne pas avoir l'intention de se retirer et croit toujours à une primaire de la droite et du centre (franceinfo, 9 décembre 2026)",
+        "apres": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026)",
+        "source": "https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.46,
+        "apres": 4.42,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 132.5,
+        "apres": 130.4,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}
