@@ -1,0 +1,202 @@
+{
+  "patch": {
+    "_comment": "Relève du 16 décembre 2026 : mardi 15 décembre (Sarah Knafo sur LCI, Marine Le Pen sur Réunion La 1ère et devant les acteurs économiques réunionnais selon Free Dom, Sénat), OAT et écart avec le Bund au 15 décembre. Aucun sondage de premier tour exploitable : l'OpinionWay pour CNews (14-15 déc.) n'a encore ni rapport ni notice.",
+    "releve": "2026-12-16",
+    "annonces": [
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "qui": "Sarah Knafo",
+        "fonction": "Eurodéputée Reconquête, soutien d'Éric Zemmour",
+        "media": "LCI, entretien de 21 h",
+        "quoi": "Redit la baisse de 140 Md€ d'impôts du programme d'Éric Zemmour, qui ramènerait selon elle les prélèvements à la moyenne européenne.",
+        "verbatim": "Je propose une baisse de 140 milliards d'euros d'impôts avec le programme d'Eric Zemmour, ce qui nous ramènerait à la moyenne européenne",
+        "mesure": null,
+        "montant": 140,
+        "type": "recette",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Programme détaillé de Reconquête pas encore publié ; même montant que les annonces d'Éric Zemmour du 15 novembre et de Sarah Knafo du 28 novembre 2026."
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "qui": "Sarah Knafo",
+        "fonction": "Eurodéputée Reconquête, soutien d'Éric Zemmour",
+        "media": "LCI, entretien de 21 h",
+        "quoi": "Chiffre à 43 Md€ l'économie tirée de la suppression de 800 000 postes de fonctionnaires par non-remplacement des départs à la retraite et des fins de CDD, dont la suppression de France Travail (55 000 personnes).",
+        "verbatim": "Si on supprime 800.000 postes de fonctionnaires en ne les remplaçant pas, cela économise 43 milliards d'euros.",
+        "mesure": "effectifs800",
+        "montant": 43,
+        "type": "economie",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Programme détaillé non publié. Le camp chiffrait la même mesure à 40 Md€ par an (Sarah Knafo, 18 septembre 2026 ; Éric Zemmour, « plus de 40 Md€ », 15 novembre 2026)."
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "qui": "Sarah Knafo",
+        "fonction": "Eurodéputée Reconquête, soutien d'Éric Zemmour",
+        "media": "LCI, entretien de 21 h",
+        "quoi": "Redit 30 Md€ d'économies par la suppression d'agences et d'opérateurs de l'État.",
+        "verbatim": "La suppression d'agences et d'opérateurs de l'État, ce sont 30 milliards d'euros d'économies.",
+        "mesure": "agences",
+        "montant": 30,
+        "type": "economie",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Programme détaillé non publié ; même montant qu'Éric Zemmour le 15 novembre 2026."
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "qui": "Sarah Knafo",
+        "fonction": "Eurodéputée Reconquête, soutien d'Éric Zemmour",
+        "media": "LCI, entretien de 21 h",
+        "quoi": "Se dit favorable à la suppression de l'abattement de 10 % des retraités et de la plupart des niches fiscales, en échange d'une baisse de quatre points de chaque tranche de l'impôt sur le revenu, opération qu'elle présente comme budgétairement neutre ; aucun montant.",
+        "verbatim": "Je suis pour la suppression de cet abattement, comme pour la suppression de la plupart des niches fiscales, mais aussi pour une baisse de quatre points de chaque tranche de l'impôt sur le revenu. Ce serait une opération budgétairement neutre.",
+        "mesure": null,
+        "montant": null,
+        "type": "recette",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Programme détaillé non publié ; la neutralité budgétaire est affirmée, pas chiffrée."
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du Rassemblement national à la présidentielle",
+        "media": "Journal télévisé de Réunion La 1ère",
+        "quoi": "Redit la limitation de l'octroi de mer aux importations qui concurrencent la production locale (1,8 Md€ par an selon la rédaction, montant déjà relevé le 14 décembre) et s'engage à ce que l'État compense le manque à gagner des communes.",
+        "verbatim": "Nous allons financer les collectivités comme toutes les autres collectivités françaises. Voilà, c'est aussi simple que ça",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme complet publié ; le coût de la compensation aux communes n'est pas chiffré."
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du Rassemblement national à la présidentielle",
+        "media": "Rencontre avec les acteurs économiques réunionnais, compte rendu de Free Dom",
+        "quoi": "S'oppose au cadre financier pluriannuel de l'UE et réclame un retour de la contribution nette de la France à 6 Md€, contre environ 10 Md€ par an aujourd'hui selon elle ; l'économie qui en résulterait n'est pas énoncée.",
+        "verbatim": "6 milliards nets, pas plus",
+        "mesure": "ue",
+        "montant": null,
+        "type": "economie",
+        "source": "https://freedom.fr/octroi-de-mer-energie-industrie-marine-le-pen-devoile-son-plan-a-18-milliards-pour-loutre-mer-face-aux-acteurs-economiques-pei-photos-videos/",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le 14 octobre 2026, Marine Le Pen s'engageait à plafonner la contribution nette à 5 Md€ par an, objectif repris par Jean-Philippe Tanguy le 15 octobre. Compte rendu de journal qui mêle paraphrase et citation."
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "lfi",
+        "qui": "Gabriel Amard",
+        "fonction": "Sénateur LFI du Rhône, non inscrit ; ni porte-parole ni responsable du programme",
+        "media": "Sénat, compte rendu analytique de la séance du 15 décembre 2026 (projet de loi contre le racisme et l'antisémitisme)",
+        "quoi": "Annonce qu'avec une nouvelle majorité au printemps, LFI consacrera notamment 1 Md€ à la lutte contre tous les racismes ; sénateur sans fonction de campagne, rattaché au camp avec prudence ; montant sans précision d'annualité.",
+        "verbatim": "Au printemps, avec une nouvelle majorité, nous reprendrons ce travail avec notamment 1 milliard d'euros pour la lutte contre tous les racismes",
+        "mesure": null,
+        "montant": 1,
+        "type": "depense",
+        "source": "https://www.senat.fr/cra/s20261215/s20261215_mono.html#par_741",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le programme L'Avenir en commun 2027 prévoirait un plan d'un milliard d'euros contre l'islamophobie, l'antisémitisme et le racisme (Public Sénat, 6 novembre 2026), mais son chiffrage d'ensemble n'est attendu qu'au début de 2027 : cohérence non vérifiable à la source."
+      }
+    ],
+    "contexte": {
+      "oat10": {
+        "valeur": 4.4,
+        "date": "2026-12-15",
+        "detail": "TEC 10 de la Banque de France à 4,396 % le 15 décembre (4,424 % le 14, 4,455 % le 11).",
+        "source": {
+          "t": "Banque de France / Webstat — Taux de l'échéance constante 10 ans (FM.D.FR.EUR.FR2.BB.FRMOYTEC10.HSTA), export du 16 décembre 2026",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 129.6,
+        "date": "2026-12-15",
+        "detail": "OAT 10 ans 4,40 %, Bund 3,10 % : écart de 129,6 pb le 15 décembre (130,4 pb le 14, 132,5 pb le 11).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-16",
+    "applique": "2026-12-16",
+    "ajouts": [
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "quoi": "Redit la baisse de 140 Md€ d'impôts du programme d'Éric Zemmour, qui ramènerait selon elle les prélèvements à la moyenne européenne.",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html"
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "quoi": "Chiffre à 43 Md€ l'économie tirée de la suppression de 800 000 postes de fonctionnaires par non-remplacement des départs à la retraite et des fins de CDD, dont la suppression de France Travail (55 000 personnes).",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html"
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "quoi": "Redit 30 Md€ d'économies par la suppression d'agences et d'opérateurs de l'État.",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html"
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rec",
+        "quoi": "Se dit favorable à la suppression de l'abattement de 10 % des retraités et de la plupart des niches fiscales, en échange d'une baisse de quatre points de chaque tranche de l'impôt sur le revenu, opération qu'elle présente comme budgétairement neutre ; aucun montant.",
+        "source": "https://www.lci.fr/politique/elections/presidentielle/direct-budget-2027-les-motions-de-censure-s-enchainent-en-vain-sebastien-lecornu-finalise-sa-copie-des-dernieres-informations-du-15-decembre-2026-2481998.html"
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "rn",
+        "quoi": "Redit la limitation de l'octroi de mer aux importations qui concurrencent la production locale (1,8 Md€ par an selon la rédaction, montant déjà relevé le 14 décembre) et s'engage à ce que l'État compense le manque à gagner des communes.",
+        "source": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-a-la-reunion-la-candidate-du-rassemblement-national-est-l-invitee-du-jt-de-reunion-la-1ere-1767677.html"
+      },
+      {
+        "date": "2026-12-14",
+        "parti": "rn",
+        "quoi": "S'oppose au cadre financier pluriannuel de l'UE et réclame un retour de la contribution nette de la France à 6 Md€, contre environ 10 Md€ par an aujourd'hui selon elle ; l'économie qui en résulterait n'est pas énoncée.",
+        "source": "https://freedom.fr/octroi-de-mer-energie-industrie-marine-le-pen-devoile-son-plan-a-18-milliards-pour-loutre-mer-face-aux-acteurs-economiques-pei-photos-videos/"
+      },
+      {
+        "date": "2026-12-15",
+        "parti": "lfi",
+        "quoi": "Annonce qu'avec une nouvelle majorité au printemps, LFI consacrera notamment 1 Md€ à la lutte contre tous les racismes ; sénateur sans fonction de campagne, rattaché au camp avec prudence ; montant sans précision d'annualité.",
+        "source": "https://www.senat.fr/cra/s20261215/s20261215_mono.html#par_741"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.42,
+        "apres": 4.4,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 130.4,
+        "apres": 129.6,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}

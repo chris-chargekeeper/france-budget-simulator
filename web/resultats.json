@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-15",
+ "citation": "quipaie2027.fr, données au 2026-12-16",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 2.4,
   "derive": 0.7,
-  "tauxMarche": 4.42,
+  "tauxMarche": 4.4,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
   "deficit2032": 7,
-  "dette2032": 133.8,
+  "dette2032": 133.7,
   "trajectoire": [
    {
     "annee": 2025,
@@ -44,13 +44,13 @@
    },
    {
     "annee": 2028,
-    "deficitPct": 6.4,
+    "deficitPct": 6.3,
     "dettePct": 123.5
    },
    {
     "annee": 2029,
     "deficitPct": 6.5,
-    "dettePct": 126
+    "dettePct": 125.9
    },
    {
     "annee": 2030,
@@ -60,12 +60,12 @@
    {
     "annee": 2031,
     "deficitPct": 6.8,
-    "dettePct": 131.1
+    "dettePct": 131
    },
    {
     "annee": 2032,
     "deficitPct": 7,
-    "dettePct": 133.8
+    "dettePct": 133.7
    }
   ]
  },
@@ -85,9 +85,9 @@
     "detaille": 82.4
    },
    "deficit2032": 6.9,
-   "dette2032": 133.4,
+   "dette2032": 133.3,
    "deficit2032Promesses": 5.6,
-   "dette2032Promesses": 128.4,
+   "dette2032Promesses": 128.3,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -108,7 +108,7 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
+     "deficitPct": 6.3,
      "dettePct": 123.8
     },
     {
@@ -124,12 +124,12 @@
     {
      "annee": 2031,
      "deficitPct": 6.7,
-     "dettePct": 130.8
+     "dettePct": 130.7
     },
     {
      "annee": 2032,
      "deficitPct": 6.9,
-     "dettePct": 133.4
+     "dettePct": 133.3
     }
    ],
    "effets2032": {
@@ -890,8 +890,8 @@
    },
    "deficit2032": 9.3,
    "dette2032": 141.8,
-   "deficit2032Promesses": 7.8,
-   "dette2032Promesses": 135.8,
+   "deficit2032Promesses": 7.7,
+   "dette2032Promesses": 135.7,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -918,7 +918,7 @@
     {
      "annee": 2029,
      "deficitPct": 7.9,
-     "dettePct": 127.2
+     "dettePct": 127.1
     },
     {
      "annee": 2030,
@@ -2005,7 +2005,7 @@
    "deficit2032": 6.2,
    "dette2032": 131.7,
    "deficit2032Promesses": 5.2,
-   "dette2032Promesses": 128.3,
+   "dette2032Promesses": 128.2,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2037,7 +2037,7 @@
     {
      "annee": 2030,
      "deficitPct": 6.2,
-     "dettePct": 127.9
+     "dettePct": 127.8
     },
     {
      "annee": 2031,
@@ -2701,7 +2701,7 @@
    "deficit2032": 6.3,
    "dette2032": 130.9,
    "deficit2032Promesses": 6,
-   "dette2032Promesses": 129.7,
+   "dette2032Promesses": 129.6,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2728,17 +2728,17 @@
     {
      "annee": 2029,
      "deficitPct": 6,
-     "dettePct": 125.3
+     "dettePct": 125.2
     },
     {
      "annee": 2030,
      "deficitPct": 6.1,
-     "dettePct": 127.1
+     "dettePct": 127
     },
     {
      "annee": 2031,
      "deficitPct": 6.2,
-     "dettePct": 129
+     "dettePct": 128.9
     },
     {
      "annee": 2032,
@@ -4114,7 +4114,7 @@
     "detaille": null
    },
    "deficit2032": 7,
-   "dette2032": 133.5,
+   "dette2032": 133.4,
    "deficit2032Promesses": 6.7,
    "dette2032Promesses": 132,
    "effetNet2032": -4.6,
@@ -4142,7 +4142,7 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.5,
+     "deficitPct": 6.4,
      "dettePct": 125.4
     },
     {
@@ -4153,12 +4153,12 @@
     {
      "annee": 2031,
      "deficitPct": 6.9,
-     "dettePct": 130.7
+     "dettePct": 130.6
     },
     {
      "annee": 2032,
      "deficitPct": 7,
-     "dettePct": 133.5
+     "dettePct": 133.4
     }
    ],
    "effets2032": {
@@ -4826,13 +4826,13 @@
    "statutChiffrage": "ia",
    "annonce": {
     "titre": "Un budget calculé, pas promis",
-    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,7 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,6 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 6.7,
+   "deficit2032": 6.6,
    "dette2032": 132.1,
-   "deficit2032Promesses": 6.7,
+   "deficit2032Promesses": 6.6,
    "dette2032Promesses": 132.1,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
@@ -4874,7 +4874,7 @@
     },
     {
      "annee": 2032,
-     "deficitPct": 6.7,
+     "deficitPct": 6.6,
      "dettePct": 132.1
     }
    ],
@@ -5161,9 +5161,9 @@
     "detaille": 2.5
    },
    "deficit2032": 6.2,
-   "dette2032": 131.5,
-   "deficit2032Promesses": 6.2,
-   "dette2032Promesses": 131.3,
+   "dette2032": 131.4,
+   "deficit2032Promesses": 6.1,
+   "dette2032Promesses": 131.2,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5190,7 +5190,7 @@
     {
      "annee": 2029,
      "deficitPct": 6.1,
-     "dettePct": 126.1
+     "dettePct": 126
     },
     {
      "annee": 2030,
@@ -5205,7 +5205,7 @@
     {
      "annee": 2032,
      "deficitPct": 6.2,
-     "dettePct": 131.5
+     "dettePct": 131.4
     }
    ],
    "effets2032": {
@@ -5847,7 +5847,7 @@
     "detaille": 90
    },
    "deficit2032": 6,
-   "dette2032": 130.7,
+   "dette2032": 130.6,
    "deficit2032Promesses": 4.8,
    "dette2032Promesses": 126.2,
    "effetNet2032": 36.8,
@@ -5876,7 +5876,7 @@
     {
      "annee": 2029,
      "deficitPct": 6,
-     "dettePct": 125.5
+     "dettePct": 125.4
     },
     {
      "annee": 2030,
@@ -5886,12 +5886,12 @@
     {
      "annee": 2031,
      "deficitPct": 6,
-     "dettePct": 129
+     "dettePct": 128.9
     },
     {
      "annee": 2032,
      "deficitPct": 6,
-     "dettePct": 130.7
+     "dettePct": 130.6
     }
    ],
    "effets2032": {

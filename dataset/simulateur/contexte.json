@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.42,
+          "date": "2026-12-14",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        },
         {
           "valeur": 4.46,
           "date": "2026-12-11",
@@ -135,11 +140,11 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.42,
-      "date": "2026-12-14",
-      "detail": "TEC 10 de la Banque de France à 4,424 % le 14 décembre (4,455 % le 11, 4,483 % le 10, 4,465 % le 9, 4,463 % le 8).",
+      "valeur": 4.4,
+      "date": "2026-12-15",
+      "detail": "TEC 10 de la Banque de France à 4,396 % le 15 décembre (4,424 % le 14, 4,455 % le 11).",
       "source": {
-        "t": "Banque de France / Webstat — Taux de l'échéance constante 10 ans (FM.D.FR.EUR.FR2.BB.FRMOYTEC10.HSTA), export du 15 décembre 2026",
+        "t": "Banque de France / Webstat — Taux de l'échéance constante 10 ans (FM.D.FR.EUR.FR2.BB.FRMOYTEC10.HSTA), export du 16 décembre 2026",
         "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
       },
       "hypothese": "rmkt",
@@ -154,6 +159,11 @@
       "unite": "pb",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 130.4,
+          "date": "2026-12-14",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
         {
           "valeur": 132.5,
           "date": "2026-12-11",
@@ -285,9 +295,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 130.4,
-      "date": "2026-12-14",
-      "detail": "OAT 10 ans 4,42 %, Bund 3,12 % : écart de 130,4 pb le 14 décembre (132,5 pb le 11, 131,3 pb le 10).",
+      "valeur": 129.6,
+      "date": "2026-12-15",
+      "detail": "OAT 10 ans 4,40 %, Bund 3,10 % : écart de 129,6 pb le 15 décembre (130,4 pb le 14, 132,5 pb le 11).",
       "source": {
         "t": "Idéal Investisseur — spread OAT-Bund, tableau quotidien",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
