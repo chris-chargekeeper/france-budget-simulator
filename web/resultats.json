@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-16",
+ "citation": "quipaie2027.fr, données au 2026-12-17",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,7 +19,7 @@
   "croissance": 1,
   "inflation": 2.4,
   "derive": 0.7,
-  "tauxMarche": 4.4,
+  "tauxMarche": 4.41,
   "multiplicateur": 0.9,
   "erosion": 25
  },
@@ -60,7 +60,7 @@
    {
     "annee": 2031,
     "deficitPct": 6.8,
-    "dettePct": 131
+    "dettePct": 131.1
    },
    {
     "annee": 2032,
@@ -76,7 +76,7 @@
    "parti": "Rassemblement national",
    "sigle": "RN",
    "horsCourse": false,
-   "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+   "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; le 16 décembre 2026, la Cour de cassation a refusé de renvoyer au Conseil constitutionnel les QPC posées à l'appui des pourvois et annonce que l'examen des pourvois « aura lieu le 4 mars 2027 » (communiqué de la chambre criminelle, 16 décembre 2026) ; elle se dit prête à « faire campagne avec un boulet au pied » si son pourvoi était rejeté (BFMTV, 16 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "140 Md€ d'économies",
@@ -87,7 +87,7 @@
    "deficit2032": 6.9,
    "dette2032": 133.3,
    "deficit2032Promesses": 5.6,
-   "dette2032Promesses": 128.3,
+   "dette2032Promesses": 128.4,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -124,7 +124,7 @@
     {
      "annee": 2031,
      "deficitPct": 6.7,
-     "dettePct": 130.7
+     "dettePct": 130.8
     },
     {
      "annee": 2032,
@@ -380,6 +380,10 @@
     {
      "t": "Direct présidentielle et budget du jeudi 10 décembre 2026 (communiqué de la Cour de cassation) — TF1info",
      "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-secu-le-rn-ne-censurera-pas-pour-le-moment-mais-maintient-la-pression-sur-lecornu-les-dernieres-informations-de-ce-jeudi-10-decembre2026-2481007.html"
+    },
+    {
+     "t": "Cour de cassation, communiqué du 16 décembre 2026 — affaire dite des assistants parlementaires du Front national (QPC)",
+     "u": "https://www.courdecassation.fr/toutes-les-actualites/2026/12/16/communique-affaire-dite-des-assistants-parlementaires-du-front"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-marine-le-pen.html",
@@ -890,8 +894,8 @@
    },
    "deficit2032": 9.3,
    "dette2032": 141.8,
-   "deficit2032Promesses": 7.7,
-   "dette2032Promesses": 135.7,
+   "deficit2032Promesses": 7.8,
+   "dette2032Promesses": 135.8,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -2005,7 +2009,7 @@
    "deficit2032": 6.2,
    "dette2032": 131.7,
    "deficit2032Promesses": 5.2,
-   "dette2032Promesses": 128.2,
+   "dette2032Promesses": 128.3,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2701,7 +2705,7 @@
    "deficit2032": 6.3,
    "dette2032": 130.9,
    "deficit2032Promesses": 6,
-   "dette2032Promesses": 129.6,
+   "dette2032Promesses": 129.7,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2728,12 +2732,12 @@
     {
      "annee": 2029,
      "deficitPct": 6,
-     "dettePct": 125.2
+     "dettePct": 125.3
     },
     {
      "annee": 2030,
      "deficitPct": 6.1,
-     "dettePct": 127
+     "dettePct": 127.1
     },
     {
      "annee": 2031,
@@ -4114,7 +4118,7 @@
     "detaille": null
    },
    "deficit2032": 7,
-   "dette2032": 133.4,
+   "dette2032": 133.5,
    "deficit2032Promesses": 6.7,
    "dette2032Promesses": 132,
    "effetNet2032": -4.6,
@@ -4142,7 +4146,7 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.4,
+     "deficitPct": 6.5,
      "dettePct": 125.4
     },
     {
@@ -4153,12 +4157,12 @@
     {
      "annee": 2031,
      "deficitPct": 6.9,
-     "dettePct": 130.6
+     "dettePct": 130.7
     },
     {
      "annee": 2032,
      "deficitPct": 7,
-     "dettePct": 133.4
+     "dettePct": 133.5
     }
    ],
    "effets2032": {
@@ -4826,13 +4830,13 @@
    "statutChiffrage": "ia",
    "annonce": {
     "titre": "Un budget calculé, pas promis",
-    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,6 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
+    "texte": "Ce budget n'est le programme de personne. Il est calculé par une intelligence artificielle, qui cherche la meilleure trajectoire d'ensemble pour le pays, et pas seulement le plus petit déficit : elle applique les règles ci-dessous aux 58 mesures chiffrées du simulateur, aux mêmes chiffrages que pour les candidats, sans aucun choix au cas par cas. Il est recalculé chaque jour. Résultat : 0,05 Md€ d'économies et 21,6 Md€ de recettes en 2032, dont une partie rendue en dépenses (4,2 Md€) et baisses d'impôts (8,0 Md€), pour un déficit de 6,7 % du PIB en 2032 et une production plus élevée à long terme (+0,4 %). Avec les effets publiés, on ne peut pas à la fois ramener vite le déficit sous 3 % et préserver l'activité : ce budget fait baisser le déficit sans faire reculer l'emploi en 2032, quitte à aller moins vite. Les règles elles-mêmes sont des conventions : elles sont écrites ici pour être discutées.",
     "revendique": null,
     "detaille": null
    },
-   "deficit2032": 6.6,
+   "deficit2032": 6.7,
    "dette2032": 132.1,
-   "deficit2032Promesses": 6.6,
+   "deficit2032Promesses": 6.7,
    "dette2032Promesses": 132.1,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
@@ -4874,7 +4878,7 @@
     },
     {
      "annee": 2032,
-     "deficitPct": 6.6,
+     "deficitPct": 6.7,
      "dettePct": 132.1
     }
    ],
@@ -5162,8 +5166,8 @@
    },
    "deficit2032": 6.2,
    "dette2032": 131.4,
-   "deficit2032Promesses": 6.1,
-   "dette2032Promesses": 131.2,
+   "deficit2032Promesses": 6.2,
+   "dette2032Promesses": 131.3,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5847,7 +5851,7 @@
     "detaille": 90
    },
    "deficit2032": 6,
-   "dette2032": 130.6,
+   "dette2032": 130.7,
    "deficit2032Promesses": 4.8,
    "dette2032Promesses": 126.2,
    "effetNet2032": 36.8,
@@ -5891,7 +5895,7 @@
     {
      "annee": 2032,
      "deficitPct": 6,
-     "dettePct": 130.6
+     "dettePct": 130.7
     }
    ],
    "effets2032": {

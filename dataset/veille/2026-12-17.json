@@ -1,0 +1,227 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 17 décembre 2026 : sondages OpinionWay/CNews et YouGov/HuffPost, OAT et spread au 16 déc., décision QPC de la Cour de cassation (Le Pen), 49.3 et censures rejetées sur PLF/PLFSS 2027 en nouvelle lecture, question préalable au Sénat.",
+    "releve": "2026-12-17",
+    "annonces": [
+      {
+        "date": "2026-12-16",
+        "parti": null,
+        "qui": null,
+        "fonction": "Assemblée nationale, scrutins publics n° 10460 et 10461",
+        "media": "Assemblée nationale, 1re séance du 16 décembre 2026",
+        "quoi": "Rejet des deux motions de censure déposées contre le 49.3 sur la nouvelle lecture du PLFSS 2027 (majorité requise 288) : motion LFI-Écologistes-GDR 145 voix, motion PS 169 voix ; aucune voix RN, EPR, DR, Dem, Horizons ni UDR. Le PLFSS est considéré comme adopté en nouvelle lecture.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10461",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Résultat de vote, sans engagement programmatique."
+      },
+      {
+        "date": "2026-12-16",
+        "parti": null,
+        "qui": null,
+        "fonction": "Assemblée nationale, scrutins publics n° 10462 et 10463",
+        "media": "Assemblée nationale, 1re séance du 16 décembre 2026",
+        "quoi": "Rejet des deux motions de censure déposées contre le 49.3 sur la nouvelle lecture du PLF 2027 (seconde partie et ensemble) : motion LFI-Écologistes-GDR 134 voix, motion PS 167 voix ; aucune voix RN, EPR, DR, Dem, Horizons ni UDR. Le PLF est considéré comme adopté en nouvelle lecture.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10463",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Résultat de vote, sans engagement programmatique."
+      },
+      {
+        "date": "2026-12-16",
+        "parti": null,
+        "qui": null,
+        "fonction": "Sénat, scrutins publics n° 274 et 275",
+        "media": "Sénat, séance du 16 décembre 2026 (compte rendu analytique)",
+        "quoi": "Le Sénat adopte la question préalable sur le PLFSS 2027 (185 pour, 49 contre) puis sur le PLF 2027 (185 pour, 54 contre) : les deux textes, rejetés en nouvelle lecture, retournent à l'Assemblée nationale pour la lecture définitive.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.senat.fr/cra/s20261216/s20261216_mono.html",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Résultat de vote, sans engagement programmatique."
+      }
+    ],
+    "partis": {
+      "rn": {
+        "statutCandidature": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; le 16 décembre 2026, la Cour de cassation a refusé de renvoyer au Conseil constitutionnel les QPC posées à l'appui des pourvois et annonce que l'examen des pourvois « aura lieu le 4 mars 2027 » (communiqué de la chambre criminelle, 16 décembre 2026) ; elle se dit prête à « faire campagne avec un boulet au pied » si son pourvoi était rejeté (BFMTV, 16 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "source": {
+          "t": "Cour de cassation, communiqué du 16 décembre 2026 — affaire dite des assistants parlementaires du Front national (QPC)",
+          "u": "https://www.courdecassation.fr/toutes-les-actualites/2026/12/16/communique-affaire-dite-des-assistants-parlementaires-du-front"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.41,
+        "date": "2026-12-16",
+        "detail": "TEC 10 de la Banque de France à 4,408 % le 16 décembre (4,396 % le 15, 4,424 % le 14).",
+        "source": {
+          "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 131.8,
+        "date": "2026-12-16",
+        "detail": "OAT 10 ans 4,41 %, Bund 3,09 % : écart de 131,8 pb le 16 décembre (129,6 pb le 15, 130,4 pb le 14).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT/Bund",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    },
+    "sondages": [
+      {
+        "institut": "OpinionWay",
+        "commanditaire": "CNews",
+        "terrain_debut": "2026-12-14",
+        "terrain_fin": "2026-12-15",
+        "date": "2026-12-15",
+        "echantillon": 1001,
+        "hypothese": "Hypothèse unique, sans Marine Tondelier (Arthaud, Mélenchon, Roussel, Glucksmann, Villepin, Attal, Philippe, Riner, Retailleau, Lisnard, Dupont-Aignan, Zemmour, Le Pen), colonne « Publié »",
+        "scores": {
+          "rn": 32,
+          "lfi": 19,
+          "lr": 3,
+          "ren": 2,
+          "hor": 7,
+          "ps": 12,
+          "ne": 18,
+          "rec": 2
+        },
+        "source": {
+          "t": "Notice OpinionWay pour CNews, intentions de vote présidentielle 2027, terrain des 14 et 15 décembre 2026 (Commission des sondages)",
+          "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462"
+        }
+      },
+      {
+        "institut": "YouGov",
+        "commanditaire": "Le HuffPost",
+        "terrain_debut": "2026-12-09",
+        "terrain_fin": "2026-12-15",
+        "date": "2026-12-17",
+        "echantillon": 1045,
+        "hypothese": "Hypothèse 1 (principale) : 13 candidats dont les neuf suivis, Marine Tondelier encore testée à 2 % (terrain en partie antérieur à son retrait du 13 décembre ; score non repris, candidate retirée) ; résultats pondérés",
+        "scores": {
+          "rn": 31,
+          "lfi": 15,
+          "lr": 4,
+          "ren": 4,
+          "hor": 5,
+          "ps": 12,
+          "ne": 15,
+          "rec": 3
+        },
+        "source": {
+          "t": "Notice YouGov pour Le HuffPost, intentions de vote présidentielle 2027, terrain du 9 au 15 décembre 2026 (Commission des sondages)",
+          "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2464"
+        }
+      }
+    ]
+  },
+  "trace": {
+    "releve": "2026-12-17",
+    "applique": "2026-12-17",
+    "ajouts": [
+      {
+        "date": "2026-12-16",
+        "parti": null,
+        "quoi": "Rejet des deux motions de censure déposées contre le 49.3 sur la nouvelle lecture du PLFSS 2027 (majorité requise 288) : motion LFI-Écologistes-GDR 145 voix, motion PS 169 voix ; aucune voix RN, EPR, DR, Dem, Horizons ni UDR. Le PLFSS est considéré comme adopté en nouvelle lecture.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10461"
+      },
+      {
+        "date": "2026-12-16",
+        "parti": null,
+        "quoi": "Rejet des deux motions de censure déposées contre le 49.3 sur la nouvelle lecture du PLF 2027 (seconde partie et ensemble) : motion LFI-Écologistes-GDR 134 voix, motion PS 167 voix ; aucune voix RN, EPR, DR, Dem, Horizons ni UDR. Le PLF est considéré comme adopté en nouvelle lecture.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10463"
+      },
+      {
+        "date": "2026-12-16",
+        "parti": null,
+        "quoi": "Le Sénat adopte la question préalable sur le PLFSS 2027 (185 pour, 49 contre) puis sur le PLF 2027 (185 pour, 54 contre) : les deux textes, rejetés en nouvelle lecture, retournent à l'Assemblée nationale pour la lecture définitive.",
+        "source": "https://www.senat.fr/cra/s20261216/s20261216_mono.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.rn.statutCandidature",
+        "avant": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; la Cour de cassation examine le 16 décembre 2026 les QPC déposées à l'appui de son pourvoi et indique que l'examen du pourvoi « devrait se tenir » le 4 mars 2027 si aucune QPC n'est transmise (communiqué du 10 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "apres": "Candidate ; éligible après l'arrêt d'appel du 7 juillet 2026 ; Jordan Bardella la soutient ; le 16 décembre 2026, la Cour de cassation a refusé de renvoyer au Conseil constitutionnel les QPC posées à l'appui des pourvois et annonce que l'examen des pourvois « aura lieu le 4 mars 2027 » (communiqué de la chambre criminelle, 16 décembre 2026) ; elle se dit prête à « faire campagne avec un boulet au pied » si son pourvoi était rejeté (BFMTV, 16 décembre 2026) ; « il n'y a aucune chance » qu'elle ne soit pas candidate (Valeurs actuelles, 2 décembre 2026)",
+        "source": "https://www.courdecassation.fr/toutes-les-actualites/2026/12/16/communique-affaire-dite-des-assistants-parlementaires-du-front"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.4,
+        "apres": 4.41,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 129.6,
+        "apres": 131.8,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "parties.sondages.OpinionWay",
+        "avant": {
+          "rn": 34,
+          "lfi": 18,
+          "lr": 3,
+          "ren": 2,
+          "hor": 7,
+          "ps": 12,
+          "eco": 1,
+          "ne": 16,
+          "rec": 3
+        },
+        "apres": {
+          "rn": 32,
+          "lfi": 19,
+          "lr": 3,
+          "ren": 2,
+          "hor": 7,
+          "ps": 12,
+          "ne": 18,
+          "rec": 2
+        },
+        "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462"
+      },
+      {
+        "quoi": "parties.sondages.YouGov",
+        "avant": {
+          "rn": 32,
+          "lfi": 19,
+          "lr": 6,
+          "ren": 5,
+          "hor": 8,
+          "ps": 9,
+          "eco": 4,
+          "ne": 9,
+          "rec": 3
+        },
+        "apres": {
+          "rn": 31,
+          "lfi": 15,
+          "lr": 4,
+          "ren": 4,
+          "hor": 5,
+          "ps": 12,
+          "ne": 15,
+          "rec": 3
+        },
+        "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2464"
+      }
+    ]
+  }
+}
