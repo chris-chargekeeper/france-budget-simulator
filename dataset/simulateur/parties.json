@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -279,7 +279,7 @@
       "candidat": "Bruno Retailleau",
       "avatar": "h",
       "couleur": "#2E6FB7",
-      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026)",
+      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -369,6 +369,10 @@
         {
           "t": "Bruno Retailleau invité de Darius Rochebin sur LCI, « Le Grand Entretien » — TF1info, 9 décembre 2026",
           "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-video-bruno-retailleau-invite-de-darius-rochebin-ce-soir-sur-lci-suivez-le-grand-entretien-du-candidat-lr-2480945.html"
+        },
+        {
+          "t": "« Je prendrai ma responsabilité » : à Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle — ICI Drôme Ardèche, 17 décembre 2026",
+          "u": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341"
         }
       ]
     },
@@ -776,7 +780,7 @@
         "rachats": "Retenue à sa borne basse (0,50 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 2,0 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,01 point de PIB ; effet sur la production : −0,00 % en 2032, −0,00 % à long terme, d'après les effets publiés.",
         "exit": "Retenue à sa borne basse (0,20 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 1,0 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,00 point de PIB ; effet sur la production : −0,00 % en 2032, +0,00 % à long terme, d'après les effets publiés.",
         "institutions": "Retenue à sa borne basse (0,05 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 0,30 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,00 point de PIB ; effet sur la production : −0,00 % en 2032, −0,00 % à long terme, d'après les effets publiés.",
-        "csgbaisse": "Retenue à son chiffrage central (8,0 Md€ par an). Dans ce budget, elle dégrade le solde public 2032 de 0,25 point de PIB ; effet sur la production : +0,17 % en 2032, +0,24 % à long terme, d'après les effets publiés.",
+        "csgbaisse": "Retenue à son chiffrage central (8,0 Md€ par an). Dans ce budget, elle dégrade le solde public 2032 de 0,26 point de PIB ; effet sur la production : +0,17 % en 2032, +0,24 % à long terme, d'après les effets publiés.",
         "pfu": "Retenue à son chiffrage central (4,0 Md€ par an). Dans ce budget, elle améliore le solde public 2032 de 0,08 point de PIB ; effet sur la production : −0,04 % en 2032, +0,00 % à long terme, d'après les effets publiés.",
         "superp": "Retenue à sa borne basse (2,0 Md€ par an), par prudence : les chiffrages publiés vont jusqu'à 15,0 Md€. Dans ce budget, elle améliore le solde public 2032 de 0,05 point de PIB ; effet sur la production : −0,02 % en 2032, +0,00 % à long terme, d'après les effets publiés."
       },
@@ -798,7 +802,7 @@
         "irbaisse": "Départage : son effet sur l'activité est comparable à celui de « Baisse de la CSG ou des cotisations sur les revenus d'activité » (les fourchettes publiées se recouvrent), qui profite davantage aux classes moyennes, aux bas salaires, aux retraités et aux agents publics ; c'est celle-ci qui est retenue.",
         "tvaener": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,32 point de PIB, production +0,22 % en 2032 et +0,23 % à long terme.",
         "prod": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,15 point de PIB, production +0,06 % en 2032 et +0,03 % à long terme.",
-        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,59 point de PIB, production +0,59 % en 2032 et +0,31 % à long terme.",
+        "prod50": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −1,60 point de PIB, production +0,59 % en 2032 et +0,31 % à long terme.",
         "retr62": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −0,73 %).",
         "retr60": "Garde-fou : l'activité, donc l'emploi, reculerait en 2032 (production −1,36 %).",
         "indexation": "Coûte davantage aux finances publiques qu'elle n'apporte en activité : solde public 2032 −0,11 point de PIB, production +0,09 % en 2032 et +0,07 % à long terme.",
@@ -838,9 +842,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-17",
-        "deficit2032": 6.65,
-        "dette2032": 132.1,
+        "date": "2026-12-18",
+        "deficit2032": 6.72,
+        "dette2032": 132.3,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,
@@ -1008,6 +1012,29 @@
   },
   "sondages": [
     {
+      "commanditaire": "LCI, Le Figaro et Sud Radio",
+      "date": "2026-12-16",
+      "hypothese": "Hypothèse « offre élargie » à 14 candidats (Arthaud, Mélenchon, Roussel, Glucksmann, Attal, Philippe, Villepin, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour, Polony, Riner), seule à tester les huit candidats suivis ; premier Ifop sans Marine Tondelier ; résultats publiés, en % des exprimés (1 225 personnes exprimant une intention de vote)",
+      "echantillon": 1605,
+      "terrain_debut": "2026-12-14",
+      "source": {
+        "t": "Notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, intentions de vote présidentielle 2027, terrain du 14 au 16 décembre 2026 (Commission des sondages)",
+        "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2467"
+      },
+      "scores": {
+        "rn": 31.5,
+        "lfi": 19,
+        "lr": 2.5,
+        "ren": 3,
+        "hor": 6,
+        "ps": 11.5,
+        "ne": 17,
+        "rec": 2.5
+      },
+      "terrain_fin": "2026-12-16",
+      "institut": "Ifop-Fiducial"
+    },
+    {
       "date": "2026-12-15",
       "source": {
         "t": "Notice OpinionWay pour CNews, intentions de vote présidentielle 2027, terrain des 14 et 15 décembre 2026 (Commission des sondages)",
@@ -1076,30 +1103,6 @@
       "commanditaire": "BFMTV et La Tribune Dimanche",
       "hypothese": "Configuration 1 (seule à tester les 9 candidats suivis) : Arthaud, Roussel, Mélenchon, Tondelier, Glucksmann, Polony, Riner, Villepin, Attal, Philippe, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour",
       "terrain_debut": "2026-12-10"
-    },
-    {
-      "terrain_fin": "2026-12-09",
-      "terrain_debut": "2026-12-07",
-      "scores": {
-        "rn": 31,
-        "lfi": 18,
-        "lr": 2,
-        "ren": 3,
-        "hor": 7,
-        "ps": 10,
-        "eco": 1.5,
-        "ne": 17,
-        "rec": 3
-      },
-      "commanditaire": "LCI et Sud Radio",
-      "hypothese": "Hypothèse « offre élargie », la seule à tester les neuf candidats suivis (Arthaud, Roussel, Villepin, Dupont-Aignan, Polony et Riner aussi testés)",
-      "institut": "Ifop-Fiducial",
-      "echantillon": 1884,
-      "source": {
-        "t": "Les intentions de vote à l'élection présidentielle, notice — Ifop-Fiducial pour LCI et Sud Radio, 10 décembre 2026 (Commission des sondages)",
-        "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454"
-      },
-      "date": "2026-12-10"
     },
     {
       "scores": {
@@ -1197,6 +1200,23 @@
     }
   ],
   "sondages_historique": [
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio",
+      "terrain_fin": "2026-12-09",
+      "scores": {
+        "rn": 31,
+        "lfi": 18,
+        "lr": 2,
+        "ren": 3,
+        "hor": 7,
+        "ps": 10,
+        "eco": 1.5,
+        "ne": 17,
+        "rec": 3
+      },
+      "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454"
+    },
     {
       "institut": "YouGov",
       "commanditaire": "Le HuffPost",

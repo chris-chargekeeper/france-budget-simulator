@@ -1,7 +1,23 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-17",
+      "parti": "lfi",
+      "qui": "Jean-Luc Mélenchon",
+      "fonction": "candidat LFI à la présidentielle",
+      "media": "Outremers360 (avec AFP), déplacement à Capesterre-Belle-Eau (Guadeloupe)",
+      "quoi": "LFI présente pendant le déplacement de Jean-Luc Mélenchon en Guadeloupe un plan d'investissement pour l'eau et l'assainissement de 2,3 Md€ sur le quinquennat, dont 670 M€ la première année d'exécution, avec l'annulation de dettes d'usagers et une « opération d'intérêt national » de sept ans ; montant pluriannuel, non annuel, donc pas reporté en Md€ par an.",
+      "verbatim": "Dès la première année du quinquennat, un plan d'investissement à hauteur des besoins sera élaboré, d'un montant de 2,3 milliards d'euros. Il inclura 670 millions d'euros dès la première année d'exécution du plan",
+      "mesure": null,
+      "montant": null,
+      "type": "depense",
+      "source": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-veut-investir-2-3-milliards-deuros-contre-la-crise-de-leau-en-guadeloupe",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Texte de LFI cité par l'article, document original non retrouvé ; non confronté au chapitre outre-mer de L'Avenir en commun 2027, qui ne chiffre pas poste par poste, et sans doute inclus dans les 2 Md€ par an pour l'outre-mer relevés le 12 décembre : à ne pas additionner."
+    },
     {
       "date": "2026-12-16",
       "parti": null,

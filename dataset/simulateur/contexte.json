@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.41,
+          "date": "2026-12-16",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        },
         {
           "valeur": 4.4,
           "date": "2026-12-15",
@@ -145,9 +150,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.41,
-      "date": "2026-12-16",
-      "detail": "TEC 10 de la Banque de France à 4,408 % le 16 décembre (4,396 % le 15, 4,424 % le 14).",
+      "valeur": 4.49,
+      "date": "2026-12-17",
+      "detail": "TEC 10 de la Banque de France à 4,488 % le 17 décembre (4,408 % le 16, 4,396 % le 15), au lendemain de la hausse des taux de la BCE.",
       "source": {
         "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
         "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
@@ -164,6 +169,11 @@
       "unite": "pb",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 131.8,
+          "date": "2026-12-16",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
         {
           "valeur": 129.6,
           "date": "2026-12-15",
@@ -305,9 +315,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 131.8,
-      "date": "2026-12-16",
-      "detail": "OAT 10 ans 4,41 %, Bund 3,09 % : écart de 131,8 pb le 16 décembre (129,6 pb le 15, 130,4 pb le 14).",
+      "valeur": 134.8,
+      "date": "2026-12-17",
+      "detail": "OAT 10 ans 4,49 %, Bund 3,14 % : écart de 134,8 pb le 17 décembre (131,8 pb le 16, 129,6 pb le 15).",
       "source": {
         "t": "Idéal Investisseur — spread OAT/Bund",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -322,13 +332,19 @@
       "lab": "Taux de dépôt de la BCE",
       "unite": "%",
       "groupe": "marches",
-      "historique": [],
-      "valeur": 2.5,
-      "date": "2026-10-29",
-      "detail": "Inchangé le 29 octobre, après deux hausses en juin et septembre 2026.",
+      "historique": [
+        {
+          "valeur": 2.5,
+          "date": "2026-10-29",
+          "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        }
+      ],
+      "valeur": 2.75,
+      "date": "2026-12-17",
+      "detail": "Le Conseil des gouverneurs relève les trois taux directeurs de 25 pb le 17 décembre : dépôt 2,75 %, refinancement 2,90 %, prêt marginal 3,15 %, à compter du 23 décembre 2026. Projections des services de l'Eurosystème pour la zone euro : croissance 1,1 % en 2026 puis 1,4 % par an en 2027-2029.",
       "source": {
-        "t": "Key ECB interest rates — Banque centrale européenne",
-        "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        "t": "BCE — Monetary policy decisions, 17 December 2026",
+        "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
       },
       "bornes": [
         -1,

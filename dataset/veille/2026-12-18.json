@@ -1,0 +1,150 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 18 décembre 2026 : sondage Ifop-Fiducial (14-16 déc.), hausse de 25 pb du taux de dépôt de la BCE (17 déc.), OAT et spread au 17 déc. Plan LFI pour l'eau en Guadeloupe ; Retailleau prêt à se retirer d'ici début février.",
+    "releve": "2026-12-18",
+    "annonces": [
+      {
+        "date": "2026-12-17",
+        "parti": "lfi",
+        "qui": "Jean-Luc Mélenchon",
+        "fonction": "candidat LFI à la présidentielle",
+        "media": "Outremers360 (avec AFP), déplacement à Capesterre-Belle-Eau (Guadeloupe)",
+        "quoi": "LFI présente pendant le déplacement de Jean-Luc Mélenchon en Guadeloupe un plan d'investissement pour l'eau et l'assainissement de 2,3 Md€ sur le quinquennat, dont 670 M€ la première année d'exécution, avec l'annulation de dettes d'usagers et une « opération d'intérêt national » de sept ans ; montant pluriannuel, non annuel, donc pas reporté en Md€ par an.",
+        "verbatim": "Dès la première année du quinquennat, un plan d'investissement à hauteur des besoins sera élaboré, d'un montant de 2,3 milliards d'euros. Il inclura 670 millions d'euros dès la première année d'exécution du plan",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-veut-investir-2-3-milliards-deuros-contre-la-crise-de-leau-en-guadeloupe",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Texte de LFI cité par l'article, document original non retrouvé ; non confronté au chapitre outre-mer de L'Avenir en commun 2027, qui ne chiffre pas poste par poste, et sans doute inclus dans les 2 Md€ par an pour l'outre-mer relevés le 12 décembre : à ne pas additionner."
+      }
+    ],
+    "contexte": {
+      "oat10": {
+        "valeur": 4.49,
+        "date": "2026-12-17",
+        "detail": "TEC 10 de la Banque de France à 4,488 % le 17 décembre (4,408 % le 16, 4,396 % le 15), au lendemain de la hausse des taux de la BCE.",
+        "source": {
+          "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 134.8,
+        "date": "2026-12-17",
+        "detail": "OAT 10 ans 4,49 %, Bund 3,14 % : écart de 134,8 pb le 17 décembre (131,8 pb le 16, 129,6 pb le 15).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT/Bund",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      },
+      "bce": {
+        "valeur": 2.75,
+        "date": "2026-12-17",
+        "detail": "Le Conseil des gouverneurs relève les trois taux directeurs de 25 pb le 17 décembre : dépôt 2,75 %, refinancement 2,90 %, prêt marginal 3,15 %, à compter du 23 décembre 2026. Projections des services de l'Eurosystème pour la zone euro : croissance 1,1 % en 2026 puis 1,4 % par an en 2027-2029.",
+        "source": {
+          "t": "BCE — Monetary policy decisions, 17 December 2026",
+          "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        }
+      }
+    },
+    "sondages": [
+      {
+        "institut": "Ifop-Fiducial",
+        "commanditaire": "LCI, Le Figaro et Sud Radio",
+        "terrain_debut": "2026-12-14",
+        "terrain_fin": "2026-12-16",
+        "date": "2026-12-16",
+        "echantillon": 1605,
+        "hypothese": "Hypothèse « offre élargie » à 14 candidats (Arthaud, Mélenchon, Roussel, Glucksmann, Attal, Philippe, Villepin, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour, Polony, Riner), seule à tester les huit candidats suivis ; premier Ifop sans Marine Tondelier ; résultats publiés, en % des exprimés (1 225 personnes exprimant une intention de vote)",
+        "scores": {
+          "rn": 31.5,
+          "lfi": 19,
+          "lr": 2.5,
+          "ren": 3,
+          "hor": 6,
+          "ps": 11.5,
+          "ne": 17,
+          "rec": 2.5
+        },
+        "source": {
+          "t": "Notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, intentions de vote présidentielle 2027, terrain du 14 au 16 décembre 2026 (Commission des sondages)",
+          "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2467"
+        }
+      }
+    ],
+    "partis": {
+      "lr": {
+        "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026)",
+        "source": {
+          "t": "« Je prendrai ma responsabilité » : à Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle — ICI Drôme Ardèche, 17 décembre 2026",
+          "u": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-18",
+    "applique": "2026-12-18",
+    "ajouts": [
+      {
+        "date": "2026-12-17",
+        "parti": "lfi",
+        "quoi": "LFI présente pendant le déplacement de Jean-Luc Mélenchon en Guadeloupe un plan d'investissement pour l'eau et l'assainissement de 2,3 Md€ sur le quinquennat, dont 670 M€ la première année d'exécution, avec l'annulation de dettes d'usagers et une « opération d'intérêt national » de sept ans ; montant pluriannuel, non annuel, donc pas reporté en Md€ par an.",
+        "source": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-veut-investir-2-3-milliards-deuros-contre-la-crise-de-leau-en-guadeloupe"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.lr.statutCandidature",
+        "avant": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026)",
+        "apres": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026)",
+        "source": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.41,
+        "apres": 4.49,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 131.8,
+        "apres": 134.8,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "contexte.bce",
+        "avant": 2.5,
+        "apres": 2.75,
+        "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "quoi": "parties.sondages.Ifop-Fiducial",
+        "avant": {
+          "rn": 31,
+          "lfi": 18,
+          "lr": 2,
+          "ren": 3,
+          "hor": 7,
+          "ps": 10,
+          "eco": 1.5,
+          "ne": 17,
+          "rec": 3
+        },
+        "apres": {
+          "rn": 31.5,
+          "lfi": 19,
+          "lr": 2.5,
+          "ren": 3,
+          "hor": 6,
+          "ps": 11.5,
+          "ne": 17,
+          "rec": 2.5
+        },
+        "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2467"
+      }
+    ]
+  }
+}
