@@ -842,9 +842,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-18",
-        "deficit2032": 6.72,
-        "dette2032": 132.3,
+        "date": "2026-12-20",
+        "deficit2032": 6.74,
+        "dette2032": 132.4,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,

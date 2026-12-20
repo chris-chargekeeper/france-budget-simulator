@@ -2,7 +2,7 @@
 
 > Simulateur budgétaire neutre et gratuit pour l'élection présidentielle française de 2027. On choisit un candidat et on voit ce que son programme changerait au budget de la France d'ici 2032 : déficit public, dette publique, qui paie et qui reçoit, effets sur l'emploi, le chômage, la richesse par habitant et les taux d'intérêt, et l'écart entre ce que le candidat annonce et ce que donnent des chiffrages indépendants.
 
-Données au 2026-12-18, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
+Données au 2026-12-19, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
 
 ## Ce que fait le site
 
@@ -35,22 +35,22 @@ Données au 2026-12-18, mises à jour chaque matin (veille des déclarations chi
 - David Lisnard : 200 Md€ d'économies d'ici 2032
 - Éric Zemmour : 280 Md€ d'économies par an en 2032
 
-## Résultats au 2026-12-18
+## Résultats au 2026-12-19
 
 Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs centrales), comme les affiche le simulateur :
 
 | Candidat | Déficit 2032 (% PIB) | Dette 2032 (% PIB) | Déficit avec les chiffres du parti | Page |
 |---|---|---|---|---|
-| Si rien ne change | 7,0 | 134,0 | — | — |
-| Marine Le Pen (RN) | 6,9 | 133,6 | 5,7 | https://quipaie2027.fr/candidat-marine-le-pen.html |
-| Jean-Luc Mélenchon (LFI) | 9,4 | 142,1 | 7,8 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
-| Bruno Retailleau (LR) | 6,3 | 131,9 | 5,3 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
-| Gabriel Attal (REN) | 6,3 | 131,1 | 6,1 | https://quipaie2027.fr/candidat-gabriel-attal.html |
-| Édouard Philippe (HOR) | 6,9 | 135,1 | 6,2 | https://quipaie2027.fr/candidat-edouard-philippe.html |
-| Raphaël Glucksmann (PS) | 7,1 | 133,7 | 6,8 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
-| Budget apolitique (IA, hors course) | 6,7 | 132,3 | 6,7 | https://quipaie2027.fr/budget-apolitique.html |
-| David Lisnard (NE) | 6,3 | 131,7 | 6,2 | https://quipaie2027.fr/candidat-david-lisnard.html |
-| Éric Zemmour (REC) | 6,1 | 130,9 | 4,9 | https://quipaie2027.fr/candidat-eric-zemmour.html |
+| Si rien ne change | 7,1 | 134,1 | — | — |
+| Marine Le Pen (RN) | 6,9 | 133,7 | 5,7 | https://quipaie2027.fr/candidat-marine-le-pen.html |
+| Jean-Luc Mélenchon (LFI) | 9,4 | 142,2 | 7,8 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
+| Bruno Retailleau (LR) | 6,3 | 132,0 | 5,3 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
+| Gabriel Attal (REN) | 6,4 | 131,2 | 6,1 | https://quipaie2027.fr/candidat-gabriel-attal.html |
+| Édouard Philippe (HOR) | 6,9 | 135,2 | 6,2 | https://quipaie2027.fr/candidat-edouard-philippe.html |
+| Raphaël Glucksmann (PS) | 7,1 | 133,8 | 6,8 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
+| Budget apolitique (IA, hors course) | 6,7 | 132,4 | 6,7 | https://quipaie2027.fr/budget-apolitique.html |
+| David Lisnard (NE) | 6,3 | 131,8 | 6,2 | https://quipaie2027.fr/candidat-david-lisnard.html |
+| Éric Zemmour (REC) | 6,1 | 131,0 | 4,9 | https://quipaie2027.fr/candidat-eric-zemmour.html |
 
 ## Limites
 

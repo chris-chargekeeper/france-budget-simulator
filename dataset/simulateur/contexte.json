@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.49,
+          "date": "2026-12-17",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        },
         {
           "valeur": 4.41,
           "date": "2026-12-16",
@@ -150,9 +155,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.49,
-      "date": "2026-12-17",
-      "detail": "TEC 10 de la Banque de France à 4,488 % le 17 décembre (4,408 % le 16, 4,396 % le 15), au lendemain de la hausse des taux de la BCE.",
+      "valeur": 4.52,
+      "date": "2026-12-18",
+      "detail": "TEC 10 de la Banque de France à 4,516 % le 18 décembre (4,488 % le 17, 4,408 % le 16).",
       "source": {
         "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
         "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
@@ -169,6 +174,11 @@
       "unite": "pb",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 134.8,
+          "date": "2026-12-17",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
         {
           "valeur": 131.8,
           "date": "2026-12-16",
@@ -315,9 +325,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 134.8,
-      "date": "2026-12-17",
-      "detail": "OAT 10 ans 4,49 %, Bund 3,14 % : écart de 134,8 pb le 17 décembre (131,8 pb le 16, 129,6 pb le 15).",
+      "valeur": 133.6,
+      "date": "2026-12-18",
+      "detail": "OAT 10 ans 4,52 %, Bund 3,18 % : écart de 133,6 pb le 18 décembre (134,8 pb le 17, 131,8 pb le 16).",
       "source": {
         "t": "Idéal Investisseur — spread OAT/Bund",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -527,15 +537,21 @@
       "lab": "Dette publique",
       "unite": "% du PIB",
       "groupe": "finances",
-      "historique": [],
-      "valeur": 119.0,
-      "date": "2026-09-29",
-      "detail": "3 596 Md€ à la fin du deuxième trimestre 2026.",
-      "montant": 3595.5,
-      "arrete": "2026-06-30",
+      "historique": [
+        {
+          "valeur": 119.0,
+          "date": "2026-09-29",
+          "u": "https://www.insee.fr/fr/statistiques/9053525"
+        }
+      ],
+      "valeur": 119.6,
+      "date": "2026-12-18",
+      "detail": "3 631,2 Md€ à la fin du troisième trimestre 2026, en hausse de 37,4 Md€ sur le trimestre ; 118,9 % du PIB au deuxième trimestre après révision (119,0 % publié en septembre).",
+      "montant": 3631.2,
+      "arrete": "2026-09-30",
       "source": {
-        "t": "À la fin du deuxième trimestre 2026, le ratio de dette publique s'établit à 119,0 % du PIB — INSEE, Informations rapides n° 239",
-        "u": "https://www.insee.fr/fr/statistiques/9053525"
+        "t": "À la fin du troisième trimestre 2026, le ratio de dette publique s'établit à 119,6 % du PIB — INSEE, Informations rapides n° 312, 18 décembre 2026",
+        "u": "https://www.insee.fr/fr/statistiques/9203481"
       },
       "bornes": [
         50,
