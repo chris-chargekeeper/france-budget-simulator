@@ -1,0 +1,28 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 20 décembre 2026 (week-end) : aucun nouveau sondage de premier tour (Commission des sondages et pages des instituts lues), aucune séance parlementaire, aucune nouvelle valeur de marché ni de notation, aucune annonce chiffrée de candidat trouvée depuis le 18 décembre. Seul fait retenu : Bernard Cazeneuve aux côtés de Raphaël Glucksmann (18 décembre).",
+    "releve": "2026-12-20",
+    "partis": {
+      "ps": {
+        "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)",
+        "source": {
+          "t": "Présidentielle : Cazeneuve rejoint Glucksmann sur une ligne de rassemblement large — AFP via France 24, 18 décembre 2026",
+          "u": "https://www.france24.com/fr/info-en-continu/20261218-présidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-20",
+    "applique": "2026-12-20",
+    "ajouts": [],
+    "revisions": [
+      {
+        "quoi": "parties.ps.statutCandidature",
+        "avant": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026)",
+        "apres": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)",
+        "source": "https://www.france24.com/fr/info-en-continu/20261218-présidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large"
+      }
+    ]
+  }
+}

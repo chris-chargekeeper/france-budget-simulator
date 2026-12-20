@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-19",
+ "citation": "quipaie2027.fr, données au 2026-12-20",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -4113,7 +4113,7 @@
    "parti": "Parti socialiste / Place publique",
    "sigle": "PS",
    "horsCourse": false,
-   "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026)",
+   "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel",
@@ -4382,6 +4382,10 @@
     {
      "t": "Direct présidentielle et budget 2027 du mercredi 9 décembre — TF1info",
      "u": "https://www.tf1info.fr/politique/elections/presidentielle/direct-presidentielle-budget-2027-securite-sociale-le-rn-ne-votera-pas-les-premieres-motions-de-censure-de-la-gauche-2480777.html"
+    },
+    {
+     "t": "Présidentielle : Cazeneuve rejoint Glucksmann sur une ligne de rassemblement large — AFP via France 24, 18 décembre 2026",
+     "u": "https://www.france24.com/fr/info-en-continu/20261218-présidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-raphael-glucksmann.html",
