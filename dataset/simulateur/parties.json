@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -1016,6 +1016,29 @@
   },
   "sondages": [
     {
+      "date": "2026-12-20",
+      "hypothese": "Hypothèse Gabriel Attal et Édouard Philippe (Villepin, Riner, Roussel, Arthaud et Dupont-Aignan aussi testés ; premier Harris sans Marine Tondelier)",
+      "scores": {
+        "rn": 31,
+        "lfi": 19,
+        "ne": 17,
+        "ps": 10,
+        "hor": 6,
+        "ren": 5,
+        "lr": 3,
+        "rec": 3
+      },
+      "terrain_fin": "2026-12-17",
+      "echantillon": 2059,
+      "terrain_debut": "2026-12-15",
+      "commanditaire": "M6, RTL et L'Express",
+      "source": {
+        "t": "Intentions de vote à l'élection présidentielle 2027 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 20 décembre 2026",
+        "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470"
+      },
+      "institut": "Toluna Harris Interactive"
+    },
+    {
       "commanditaire": "LCI, Le Figaro et Sud Radio",
       "date": "2026-12-16",
       "hypothese": "Hypothèse « offre élargie » à 14 candidats (Arthaud, Mélenchon, Roussel, Glucksmann, Attal, Philippe, Villepin, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour, Polony, Riner), seule à tester les huit candidats suivis ; premier Ifop sans Marine Tondelier ; résultats publiés, en % des exprimés (1 225 personnes exprimant une intention de vote)",
@@ -1109,30 +1132,6 @@
       "terrain_debut": "2026-12-10"
     },
     {
-      "scores": {
-        "rn": 31,
-        "lfi": 17,
-        "lr": 4,
-        "ren": 5,
-        "hor": 6,
-        "ps": 9,
-        "eco": 1,
-        "ne": 16,
-        "rec": 5
-      },
-      "terrain_fin": "2026-12-03",
-      "commanditaire": "M6, RTL et L'Express",
-      "institut": "Toluna Harris Interactive",
-      "hypothese": "Hypothèse Gabriel Attal, Édouard Philippe et Marine Tondelier (Villepin, Riner, Roussel, Arthaud et Dupont-Aignan aussi testés)",
-      "echantillon": 2103,
-      "date": "2026-12-06",
-      "source": {
-        "t": "Intentions de vote à l'élection présidentielle 2027, vague 11 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 6 décembre 2026",
-        "u": "https://www.commission-des-sondages.fr/notices/open/2443"
-      },
-      "terrain_debut": "2026-12-02"
-    },
-    {
       "source": {
         "t": "Enquête électorale française, vague 4 (décembre 2026) — Ipsos BVA pour Le Monde, le CEVIPOF, la Fondation Jean Jaurès et l'Institut Montaigne, notice de la Commission des sondages, 6 décembre 2026",
         "u": "https://www.commission-des-sondages.fr/notices/open/2444"
@@ -1204,6 +1203,23 @@
     }
   ],
   "sondages_historique": [
+    {
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL et L'Express",
+      "terrain_fin": "2026-12-03",
+      "scores": {
+        "rn": 31,
+        "lfi": 17,
+        "lr": 4,
+        "ren": 5,
+        "hor": 6,
+        "ps": 9,
+        "eco": 1,
+        "ne": 16,
+        "rec": 5
+      },
+      "u": "https://www.commission-des-sondages.fr/notices/open/2443"
+    },
     {
       "institut": "Ifop-Fiducial",
       "commanditaire": "LCI et Sud Radio",

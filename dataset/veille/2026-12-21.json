@@ -1,0 +1,63 @@
+{
+  "patch": {
+    "_comment": "Relève locale du 21 décembre 2026 : un sondage de premier tour (Toluna Harris Interactive pour M6, RTL et L'Express, terrain 15-17 déc., premier Harris sans Marine Tondelier ; hypothèse Attal et Philippe, qui teste les huit candidats suivis), lu dans la notice déposée à la Commission des sondages le 20 décembre. Aucune annonce chiffrée de candidat trouvée depuis le 18 décembre (Grand Jury du 20 déc. avec Laurent Jacobelli, RTL du 21 déc. avec Andréa Kotarac : attaques contre David Lisnard, aucun chiffre), aucune séance parlementaire, aucune nouvelle valeur de marché ni de notation (week-end).",
+    "releve": "2026-12-21",
+    "sondages": [
+      {
+        "institut": "Toluna Harris Interactive",
+        "commanditaire": "M6, RTL et L'Express",
+        "terrain_debut": "2026-12-15",
+        "terrain_fin": "2026-12-17",
+        "date": "2026-12-20",
+        "echantillon": 2059,
+        "hypothese": "Hypothèse Gabriel Attal et Édouard Philippe (Villepin, Riner, Roussel, Arthaud et Dupont-Aignan aussi testés ; premier Harris sans Marine Tondelier)",
+        "scores": {
+          "rn": 31,
+          "lfi": 19,
+          "ne": 17,
+          "ps": 10,
+          "hor": 6,
+          "ren": 5,
+          "lr": 3,
+          "rec": 3
+        },
+        "source": {
+          "t": "Intentions de vote à l'élection présidentielle 2027 — Toluna Harris Interactive pour M6, RTL et L'Express, notice de la Commission des sondages, 20 décembre 2026",
+          "u": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470"
+        }
+      }
+    ]
+  },
+  "trace": {
+    "releve": "2026-12-21",
+    "applique": "2026-12-21",
+    "ajouts": [],
+    "revisions": [
+      {
+        "quoi": "parties.sondages.Toluna Harris Interactive",
+        "avant": {
+          "rn": 31,
+          "lfi": 17,
+          "lr": 4,
+          "ren": 5,
+          "hor": 6,
+          "ps": 9,
+          "eco": 1,
+          "ne": 16,
+          "rec": 5
+        },
+        "apres": {
+          "rn": 31,
+          "lfi": 19,
+          "ne": 17,
+          "ps": 10,
+          "hor": 6,
+          "ren": 5,
+          "lr": 3,
+          "rec": 3
+        },
+        "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470"
+      }
+    ]
+  }
+}
