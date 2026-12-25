@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.52,
+          "date": "2026-12-18",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        },
         {
           "valeur": 4.49,
           "date": "2026-12-17",
@@ -155,9 +160,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.52,
-      "date": "2026-12-18",
-      "detail": "TEC 10 de la Banque de France à 4,516 % le 18 décembre (4,488 % le 17, 4,408 % le 16).",
+      "valeur": 4.66,
+      "date": "2026-12-23",
+      "detail": "TEC 10 de la Banque de France à 4,656 % le 23 décembre (4,607 % le 22, 4,539 % le 21, 4,516 % le 18).",
       "source": {
         "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
         "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
@@ -174,6 +179,11 @@
       "unite": "pb",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 133.6,
+          "date": "2026-12-18",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
         {
           "valeur": 134.8,
           "date": "2026-12-17",
@@ -325,9 +335,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 133.6,
-      "date": "2026-12-18",
-      "detail": "OAT 10 ans 4,52 %, Bund 3,18 % : écart de 133,6 pb le 18 décembre (134,8 pb le 17, 131,8 pb le 16).",
+      "valeur": 141.6,
+      "date": "2026-12-23",
+      "detail": "OAT 10 ans 4,66 %, Bund 3,24 % : écart de 141,6 pb le 23 décembre, en hausse de 3,9 pb sur la séance (133,6 pb le 18).",
       "source": {
         "t": "Idéal Investisseur — spread OAT/Bund",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -425,13 +435,19 @@
       "lab": "Croissance prévue en 2027 (consensus des prévisionnistes)",
       "unite": "%",
       "groupe": "previsions",
-      "historique": [],
-      "valeur": 0.8,
-      "date": "2026-09-17",
-      "detail": "Gouvernement 1,0 % (jugé « optimiste » par le HCFP), Banque de France 0,9 %, FMI 0,7 %, OFCE 0,5 %.",
+      "historique": [
+        {
+          "valeur": 0.8,
+          "date": "2026-09-17",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf"
+        }
+      ],
+      "valeur": 0.5,
+      "date": "2026-12-10",
+      "detail": "Consensus de décembre 2026, contre 0,8 % en septembre. Gouvernement 0,5 % (révisé de 1,0 %), Banque de France 0,5 %, Rexecode 0,5 %, OFCE 0,5 % ; Insee : acquis de 0,3 % à la mi-2027.",
       "source": {
-        "t": "Avis du Haut Conseil des finances publiques n° 2026-5, tableau des prévisions (Consensus Forecasts du 17 septembre 2026)",
-        "u": "https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf"
+        "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026, tableau 2 (consensus des prévisionnistes du 10 décembre 2026)",
+        "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
       },
       "hypothese": "g27",
       "bornes": [
@@ -446,17 +462,22 @@
       "groupe": "previsions",
       "historique": [
         {
+          "valeur": 2.4,
+          "date": "2026-12-11",
+          "u": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+        },
+        {
           "valeur": 1.8,
           "date": "2026-09-25",
           "u": "https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf"
         }
       ],
       "valeur": 2.4,
-      "date": "2026-12-11",
-      "detail": "Prévision du Gouvernement révisée de 1,8 % à 2,4 % pour 2027 (2,2 % au lieu de 2,1 % pour 2026), en même temps que la croissance (0,5 % en 2027 au lieu de 1 %), présentée par le ministre de l'économie à l'Assemblée en nouvelle lecture du PLF ; pas encore d'avis du HCFP sur ces hypothèses. 1,9 % pour l'OFCE (septembre).",
+      "date": "2026-12-17",
+      "detail": "Prévision révisée du Gouvernement (1,8 % dans le projet initial), jugée « plausible » par le HCFP le 17 décembre, un peu au-dessus du consensus de décembre (2,2 %). Banque de France : 2,9 % en indice harmonisé (18 décembre).",
       "source": {
-        "t": "Assemblée nationale, 2e séance du 11 décembre 2026, intervention de Roland Lescure (PLF 2027, nouvelle lecture)",
-        "u": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-vendredi-11-decembre-2026"
+        "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
+        "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
       },
       "hypothese": "infl",
       "bornes": [
@@ -506,6 +527,11 @@
       "historique": [
         {
           "valeur": 5.1,
+          "date": "2026-12-09",
+          "u": "https://www.senat.fr/cra/s20261209/s20261209_mono.html#par_455"
+        },
+        {
+          "valeur": 5.1,
           "date": "2026-11-29",
           "u": "https://www.senat.fr/cra/s20261129/s20261129_mono.html#par_238"
         },
@@ -520,12 +546,12 @@
           "u": "https://www.france24.com/fr/france/20261001-budget-2027-le-gouvernement-d%C3%A9voile-son-projet-sous-la-pression-des-march%C3%A9s"
         }
       ],
-      "valeur": 5.1,
-      "date": "2026-12-09",
-      "detail": "PLF 2027 adopté par le Sénat le 9 décembre (188 pour, 123 contre) à 5,1 % du PIB « avant actualisation des prévisions » (David Amiel). Le même jour, le Premier ministre confirme des hypothèses révisées (« inflation revue à 2,4 %, croissance à 0,5 % ») et annonce 3 à 4 Md€ d'effort supplémentaire pour tenir la cible de 5 %. La Commission européenne prévoit 5,4 % à politique inchangée (17 novembre).",
+      "valeur": 5.0,
+      "date": "2026-12-17",
+      "detail": "Cible du Gouvernement (−158,0 Md€) ; elle « pourrait être atteinte », avec des risques « surtout défavorables », selon le HCFP. Banque de France : 5,4 %, sur la base des projets de loi initiaux (18 décembre). Lois adoptées le 18 décembre, déférées au Conseil constitutionnel.",
       "source": {
-        "t": "Sénat, compte rendu analytique du 9 décembre 2026, vote sur l'ensemble du PLF 2027 (David Amiel)",
-        "u": "https://www.senat.fr/cra/s20261209/s20261209_mono.html#par_455"
+        "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
+        "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
       },
       "bornes": [
         0,

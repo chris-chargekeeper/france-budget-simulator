@@ -2,7 +2,7 @@
 
 > Simulateur budgétaire neutre et gratuit pour l'élection présidentielle française de 2027. On choisit un candidat et on voit ce que son programme changerait au budget de la France d'ici 2032 : déficit public, dette publique, qui paie et qui reçoit, effets sur l'emploi, le chômage, la richesse par habitant et les taux d'intérêt, et l'écart entre ce que le candidat annonce et ce que donnent des chiffrages indépendants.
 
-Données au 2026-12-21, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
+Données au 2026-12-25, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
 
 ## Ce que fait le site
 
@@ -21,7 +21,7 @@ Données au 2026-12-21, mises à jour chaque matin (veille des déclarations chi
 - Gabriel Attal (Renaissance) : Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026)
 - Édouard Philippe (Horizons) : Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)
 - Raphaël Glucksmann (Parti socialiste / Place publique) : Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)
-- David Lisnard (Nouvelle Énergie) : Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)
+- David Lisnard (Nouvelle Énergie) : Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre), il observera « une stricte réserve » dans la représentation publique de l'association du 15 janvier à l'élection présidentielle ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)
 - Éric Zemmour (Reconquête) : Candidat déclaré (17 septembre 2026), candidature officialisée au 20H de TF1 (10 novembre 2026) ; dit avoir 300 à 350 promesses de parrainage sur les 500 requises et annonce « ma dernière campagne » (26 novembre 2026)
 
 ## Dernières annonces chiffrées par candidat
@@ -35,22 +35,22 @@ Données au 2026-12-21, mises à jour chaque matin (veille des déclarations chi
 - David Lisnard : 200 Md€ d'économies d'ici 2032
 - Éric Zemmour : 280 Md€ d'économies par an en 2032
 
-## Résultats au 2026-12-21
+## Résultats au 2026-12-25
 
 Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs centrales), comme les affiche le simulateur :
 
 | Candidat | Déficit 2032 (% PIB) | Dette 2032 (% PIB) | Déficit avec les chiffres du parti | Page |
 |---|---|---|---|---|
-| Si rien ne change | 7,1 | 134,1 | — | — |
-| Marine Le Pen (RN) | 6,9 | 133,7 | 5,7 | https://quipaie2027.fr/candidat-marine-le-pen.html |
-| Jean-Luc Mélenchon (LFI) | 9,4 | 142,2 | 7,8 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
-| Bruno Retailleau (LR) | 6,3 | 132,0 | 5,3 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
-| Gabriel Attal (REN) | 6,4 | 131,2 | 6,1 | https://quipaie2027.fr/candidat-gabriel-attal.html |
-| Édouard Philippe (HOR) | 6,9 | 135,2 | 6,2 | https://quipaie2027.fr/candidat-edouard-philippe.html |
-| Raphaël Glucksmann (PS) | 7,1 | 133,8 | 6,8 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
-| Budget apolitique (IA, hors course) | 6,7 | 132,4 | 6,7 | https://quipaie2027.fr/budget-apolitique.html |
-| David Lisnard (NE) | 6,3 | 131,8 | 6,2 | https://quipaie2027.fr/candidat-david-lisnard.html |
-| Éric Zemmour (REC) | 6,1 | 131,0 | 4,9 | https://quipaie2027.fr/candidat-eric-zemmour.html |
+| Si rien ne change | 7,4 | 135,8 | — | — |
+| Marine Le Pen (RN) | 7,3 | 135,4 | 6,0 | https://quipaie2027.fr/candidat-marine-le-pen.html |
+| Jean-Luc Mélenchon (LFI) | 9,7 | 144,0 | 8,2 | https://quipaie2027.fr/candidat-jean-luc-melenchon.html |
+| Bruno Retailleau (LR) | 6,6 | 133,8 | 5,6 | https://quipaie2027.fr/candidat-bruno-retailleau.html |
+| Gabriel Attal (REN) | 6,7 | 133,0 | 6,4 | https://quipaie2027.fr/candidat-gabriel-attal.html |
+| Édouard Philippe (HOR) | 7,3 | 136,9 | 6,5 | https://quipaie2027.fr/candidat-edouard-philippe.html |
+| Raphaël Glucksmann (PS) | 7,5 | 135,6 | 7,1 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
+| Budget apolitique (IA, hors course) | 7,1 | 134,2 | 7,1 | https://quipaie2027.fr/budget-apolitique.html |
+| David Lisnard (NE) | 6,6 | 133,5 | 6,6 | https://quipaie2027.fr/candidat-david-lisnard.html |
+| Éric Zemmour (REC) | 6,4 | 132,8 | 5,2 | https://quipaie2027.fr/candidat-eric-zemmour.html |
 
 ## Limites
 

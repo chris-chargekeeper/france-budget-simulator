@@ -1,0 +1,335 @@
+{
+  "patch": {
+    "_comment": "Relève de rattrapage commencée le 24 décembre 2026 et terminée le 25 au soir (mises en veille répétées du Mac) ; elle couvre du 18 au 25 décembre. Contexte : OAT et écart avec le Bund au 23 déc., consensus de croissance 2027 de décembre et avis du HCFP n° 2026-7. Annonces : David Lisnard (RTL, Valeurs actuelles), Jean-Philippe Tanguy (Sud Radio), Franck Allisio (TF1), Éric Coquerel (Assemblée). Position de David Lisnard sur l'OTAN (L'Express). Aucun nouveau sondage de premier tour (notices 2471 à 2473 : baromètres sans intentions de vote). Non vérifié, article inaccessible : Le Monde du 22 déc. sur un éventuel retrait du pourvoi de Marine Le Pen.",
+    "releve": "2026-12-25",
+    "annonces": [
+      {
+        "date": "2026-12-15",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "media": "RTL, invité de Marc-Olivier Fogiel (compte rendu de Nouvelle Énergie)",
+        "quoi": "Estime à près de 18 Md€ le surcoût de la double gestion administrative entre l'Assurance maladie et les complémentaires santé, à laquelle son projet mettrait fin ; estimation d'un coût, pas d'une économie datée.",
+        "verbatim": "Ce qui perdra, c'est la bureaucratie.",
+        "mesure": null,
+        "montant": 18,
+        "type": "contexte",
+        "source": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Deux jours plus tôt, au meeting de Lyon, il chiffrait à 17 Md€ par an le coût de cette « double bureaucratie ». Son programme n'est pas encore publié (attendu en janvier 2027)."
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "media": "Valeurs actuelles (entretien repris par Nouvelle Énergie le 18 décembre 2026)",
+        "quoi": "Vise environ 80 Md€ d'économies, soit 4 à 5 % de la dépense publique, en 2028, « première année pleine ».",
+        "verbatim": "En 2028, première année pleine, je vise 4 à 5 % d'économies sur 1 750 milliards d'euros de dépenses publiques, soit environ 80 milliards.",
+        "mesure": null,
+        "montant": 80,
+        "type": "economie",
+        "source": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le 27 octobre 2026, il annonçait ces 80 Md€ « dès la première année » ; il les situe maintenant en 2028."
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "media": "Valeurs actuelles (entretien repris par Nouvelle Énergie le 18 décembre 2026)",
+        "quoi": "Attend de la baisse du nombre d'élèves environ 6 Md€ d'économies à l'horizon 2032, à encadrement constant ; en réaffecterait environ 1 Md€ au handicap et au moins 2 Md€ au reste de sa réforme de l'école, notamment aux salaires.",
+        "verbatim": "La baisse annoncée du nombre d'élèves représenterait, à encadrement constant, environ six milliards d'euros d'économies à l'horizon 2032.",
+        "mesure": null,
+        "montant": 6,
+        "type": "economie",
+        "source": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Programme pas encore publié (attendu en janvier 2027) ; le lien avec les 200 Md€ d'économies annoncés d'ici 2032 n'est pas précisé."
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "media": "Valeurs actuelles (entretien repris par Nouvelle Énergie le 18 décembre 2026)",
+        "quoi": "Veut automatiser France Travail et réduire ses effectifs, pour plus de 1 Md€ d'économies en dix-huit mois, sans toucher à la formation ni à l'accompagnement.",
+        "verbatim": "L'automatisation permettrait de réduire considérablement le nombre d'agents et d'économiser plus d'un milliard en dix-huit mois",
+        "mesure": null,
+        "montant": 1,
+        "type": "economie",
+        "source": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Programme pas encore publié (attendu en janvier 2027) ; il dit « plus d'un milliard », sans montant exact."
+      },
+      {
+        "date": "2026-12-22",
+        "parti": "rn",
+        "qui": "Jean-Philippe Tanguy",
+        "fonction": "Député RN de la Somme, membre du bureau national",
+        "media": "Sud Radio, l'invité politique de Benjamin Glaise",
+        "quoi": "Promet une part fiscale pleine dès le deuxième enfant, soit 5 Md€ de baisse d'impôts pour les familles ; redit la TVA à 5,5 % sur l'énergie, à 0 % sur des produits de première nécessité, et la baisse des impôts de production, financées par des économies.",
+        "verbatim": "Une part fiscale pleine dès le deuxième enfant, c'est une baisse d'impôts de 5 milliards pour les familles.",
+        "mesure": null,
+        "montant": 5,
+        "type": "depense",
+        "source": "https://www.sudradio.fr/politique/jean-philippe-tanguy-macron-est-lhomme-politique-le-plus-radical-que-la-france-ait-subi-depuis-la-seconde-guerre-mondiale",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Mesure absente du scénario suivi sur cette page ; l'interview ne dit pas si ces 5 Md€ sont compris dans les 140 Md€ d'économies nettes annoncés d'ici 2032."
+      },
+      {
+        "date": "2026-12-21",
+        "parti": "rn",
+        "qui": "Franck Allisio",
+        "fonction": "Député RN des Bouches-du-Rhône",
+        "media": "TF1, matinale (cité par Capital)",
+        "quoi": "Promet de revenir après la présidentielle sur les hausses d'impôts du budget 2027, soit 15 Md€ selon un chiffre avancé par la journaliste et qu'il reprend ; redit l'objectif de 140 Md€ d'économies sur cinq ans.",
+        "verbatim": "nous savons que dans cinq mois nous reviendrons sur ces 15 milliards d'impôts",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.capital.fr/economie-politique/massacrer-les-retraites-franck-allisio-promet-d-annuler-dans-cinq-mois-les-hausses-d-impots-du-budget-1532842",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Franck Allisio n'est pas porte-parole de la campagne ; les 15 Md€ viennent de la question posée, pas d'un chiffrage du RN."
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "lfi",
+        "qui": "Éric Coquerel",
+        "fonction": "Président de la commission des finances de l'Assemblée nationale (LFI-NFP)",
+        "media": "Assemblée nationale, séance du 18 décembre 2026 (motions de censure, PLF 2027)",
+        "quoi": "Affirme que taxer davantage les plus fortunés, les multinationales et les superprofits et réformer les niches fiscales rapporterait 100 Md€, sans ventilation par mesure.",
+        "verbatim": "tout cela permettrait de récupérer facilement 100 milliards d'euros",
+        "mesure": null,
+        "montant": 100,
+        "type": "recette",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/seance-du-vendredi-18-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Total non ventilé, du même ordre que les 100 Md€ de recettes fiscales promis par Manon Aubry le 11 novembre 2026 ; le chiffrage d'ensemble du programme est annoncé pour le début de 2027."
+      }
+    ],
+    "partis": {
+      "ne": {
+        "statutCandidature": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre), il observera « une stricte réserve » dans la représentation publique de l'association du 15 janvier à l'élection présidentielle ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+        "source": {
+          "t": "Organisation de la gouvernance de l'AMF pendant la période de l'élection présidentielle — Association des maires de France, décembre 2026",
+          "u": "https://www.amf.asso.fr/documents-organisation-la-gouvernance-lamf-pendant-la-periode-lelection-presidentielle/43453"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.66,
+        "date": "2026-12-23",
+        "detail": "TEC 10 de la Banque de France à 4,656 % le 23 décembre (4,607 % le 22, 4,539 % le 21, 4,516 % le 18).",
+        "source": {
+          "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 141.6,
+        "date": "2026-12-23",
+        "detail": "OAT 10 ans 4,66 %, Bund 3,24 % : écart de 141,6 pb le 23 décembre, en hausse de 3,9 pb sur la séance (133,6 pb le 18).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT/Bund",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      },
+      "pib27": {
+        "valeur": 0.5,
+        "date": "2026-12-10",
+        "detail": "Consensus de décembre 2026, contre 0,8 % en septembre. Gouvernement 0,5 % (révisé de 1,0 %), Banque de France 0,5 %, Rexecode 0,5 %, OFCE 0,5 % ; Insee : acquis de 0,3 % à la mi-2027.",
+        "source": {
+          "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026, tableau 2 (consensus des prévisionnistes du 10 décembre 2026)",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+        }
+      },
+      "infl27": {
+        "valeur": 2.4,
+        "date": "2026-12-17",
+        "detail": "Prévision révisée du Gouvernement (1,8 % dans le projet initial), jugée « plausible » par le HCFP le 17 décembre, un peu au-dessus du consensus de décembre (2,2 %). Banque de France : 2,9 % en indice harmonisé (18 décembre).",
+        "source": {
+          "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+        }
+      },
+      "deficit27": {
+        "valeur": 5.0,
+        "date": "2026-12-17",
+        "detail": "Cible du Gouvernement (−158,0 Md€) ; elle « pourrait être atteinte », avec des risques « surtout défavorables », selon le HCFP. Banque de France : 5,4 %, sur la base des projets de loi initiaux (18 décembre). Lois adoptées le 18 décembre, déférées au Conseil constitutionnel.",
+        "source": {
+          "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+        }
+      }
+    },
+    "europe": {
+      "positions": [
+        {
+          "candidat": "ne",
+          "axe": "usa",
+          "critere": "otan",
+          "position": "rester",
+          "texte": "David Lisnard juge pertinent que la France pèse dans la défense collective de l'OTAN, « y compris au sein du commandement intégré », et veut mettre l'Europe au cœur de l'Alliance.",
+          "citation": "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent",
+          "source": {
+            "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+            "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+            "d": "2026-12-15"
+          }
+        }
+      ],
+      "russie": [
+        {
+          "candidat": "ne",
+          "date": "2026-12-15",
+          "fait": "Dans L'Express, David Lisnard cite la Russie en premier parmi les puissances qui menacent la sécurité de la France et dit que l'article 42.7 du traité sur l'UE et l'article 5 de l'OTAN s'appliqueraient en cas d'attaque russe contre la Pologne ou un pays balte.",
+          "source": {
+            "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+            "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+          }
+        }
+      ],
+      "faits": [
+        {
+          "candidat": "ne",
+          "puissance": "chine",
+          "date": "2026-12-15",
+          "fait": "Dans L'Express, David Lisnard qualifie la Chine de « dictature totalitaire moderne », dit qu'elle mène des opérations d'influence contre la France, notamment outre-mer, et veut à la fois commercer avec elle et exiger des réciprocités technologiques et industrielles.",
+          "source": {
+            "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+            "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-25",
+    "applique": "2026-12-25",
+    "ajouts": [
+      {
+        "date": "2026-12-15",
+        "parti": "ne",
+        "quoi": "Estime à près de 18 Md€ le surcoût de la double gestion administrative entre l'Assurance maladie et les complémentaires santé, à laquelle son projet mettrait fin ; estimation d'un coût, pas d'une économie datée.",
+        "source": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/"
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "ne",
+        "quoi": "Vise environ 80 Md€ d'économies, soit 4 à 5 % de la dépense publique, en 2028, « première année pleine ».",
+        "source": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "ne",
+        "quoi": "Attend de la baisse du nombre d'élèves environ 6 Md€ d'économies à l'horizon 2032, à encadrement constant ; en réaffecterait environ 1 Md€ au handicap et au moins 2 Md€ au reste de sa réforme de l'école, notamment aux salaires.",
+        "source": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "ne",
+        "quoi": "Veut automatiser France Travail et réduire ses effectifs, pour plus de 1 Md€ d'économies en dix-huit mois, sans toucher à la formation ni à l'accompagnement.",
+        "source": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+      },
+      {
+        "date": "2026-12-22",
+        "parti": "rn",
+        "quoi": "Promet une part fiscale pleine dès le deuxième enfant, soit 5 Md€ de baisse d'impôts pour les familles ; redit la TVA à 5,5 % sur l'énergie, à 0 % sur des produits de première nécessité, et la baisse des impôts de production, financées par des économies.",
+        "source": "https://www.sudradio.fr/politique/jean-philippe-tanguy-macron-est-lhomme-politique-le-plus-radical-que-la-france-ait-subi-depuis-la-seconde-guerre-mondiale"
+      },
+      {
+        "date": "2026-12-21",
+        "parti": "rn",
+        "quoi": "Promet de revenir après la présidentielle sur les hausses d'impôts du budget 2027, soit 15 Md€ selon un chiffre avancé par la journaliste et qu'il reprend ; redit l'objectif de 140 Md€ d'économies sur cinq ans.",
+        "source": "https://www.capital.fr/economie-politique/massacrer-les-retraites-franck-allisio-promet-d-annuler-dans-cinq-mois-les-hausses-d-impots-du-budget-1532842"
+      },
+      {
+        "date": "2026-12-18",
+        "parti": "lfi",
+        "quoi": "Affirme que taxer davantage les plus fortunés, les multinationales et les superprofits et réformer les niches fiscales rapporterait 100 Md€, sans ventilation par mesure.",
+        "source": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/seance-du-vendredi-18-decembre-2026"
+      },
+      {
+        "europe": "ne.faits.russie",
+        "date": "2026-12-15",
+        "quoi": "Dans L'Express, David Lisnard cite la Russie en premier parmi les puissances qui menacent la sécurité de la France et dit que l'article 42.7 du traité sur l'UE et l'article 5 de l'OTAN s'appliqueraient en cas d'attaque russe contre la Pologne ou un pays balte.",
+        "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+      },
+      {
+        "europe": "ne.faits.chine",
+        "date": "2026-12-15",
+        "quoi": "Dans L'Express, David Lisnard qualifie la Chine de « dictature totalitaire moderne », dit qu'elle mène des opérations d'influence contre la France, notamment outre-mer, et veut à la fois commercer avec elle et exiger des réciprocités technologiques et industrielles.",
+        "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ne.statutCandidature",
+        "avant": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre) ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; 17 % chez Ifop-Fiducial (7-9 déc.) et 16 % chez OpinionWay (8-9 déc.) au premier tour ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+        "apres": "Maire de Cannes, candidat déclaré (31 mars 2026) ; réélu président de l'AMF (25 novembre), il observera « une stricte réserve » dans la représentation publique de l'association du 15 janvier à l'élection présidentielle ; soutenu par huit députés LR plutôt que Bruno Retailleau (26 novembre) ; favorable à une primaire ouverte, constate « l'impasse » après le dîner de Gérard Larcher (30 novembre 2026) et refuse le débat du 12 janvier s'il n'y a pas de vote à la fin (France 2, 10 décembre 2026) ; rallié par Guillaume Kasbarian, député EPR d'Eure-et-Loir, qui quitte Renaissance (6 décembre 2026) ; programme pas encore présenté, attendu en janvier 2027 (LCP, 10 décembre 2026)",
+        "source": "https://www.amf.asso.fr/documents-organisation-la-gouvernance-lamf-pendant-la-periode-lelection-presidentielle/43453"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.52,
+        "apres": 4.66,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 133.6,
+        "apres": 141.6,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      },
+      {
+        "quoi": "contexte.pib27",
+        "avant": 0.8,
+        "apres": 0.5,
+        "source": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+      },
+      {
+        "quoi": "contexte.infl27",
+        "avant": 2.4,
+        "apres": 2.4,
+        "source": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+      },
+      {
+        "quoi": "contexte.deficit27",
+        "avant": 5.1,
+        "apres": 5.0,
+        "source": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+      },
+      {
+        "quoi": "europe.ne.usa.otan",
+        "avant": {
+          "position": "inconnu",
+          "texte": null,
+          "citation": null,
+          "source": null,
+          "evolution": null
+        },
+        "apres": {
+          "position": "rester",
+          "texte": "David Lisnard juge pertinent que la France pèse dans la défense collective de l'OTAN, « y compris au sein du commandement intégré », et veut mettre l'Europe au cœur de l'Alliance.",
+          "citation": "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent",
+          "source": {
+            "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+            "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+            "d": "2026-12-15"
+          }
+        },
+        "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+      }
+    ]
+  }
+}

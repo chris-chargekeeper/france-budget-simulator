@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-14",
+ "updated": "2026-12-25",
  "criteres": {
   "europe": [
    {
@@ -3278,16 +3278,27 @@
        "t": "« La paix en Ukraine ne peut pas être une victoire de la Russie », affirme David Lisnard — TF1 Info, 13 décembre 2026",
        "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-la-paix-en-ukraine-ne-peut-pas-etre-une-victoire-de-la-russie-affirme-david-lisnard-2481701.html"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "fait": "Dans L'Express, David Lisnard cite la Russie en premier parmi les puissances qui menacent la sécurité de la France et dit que l'article 42.7 du traité sur l'UE et l'article 5 de l'OTAN s'appliqueraient en cas d'attaque russe contre la Pologne ou un pays balte.",
+      "source": {
+       "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+       "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+      }
      }
     ]
    },
    "usa": {
     "otan": {
-     "position": "inconnu",
-     "texte": null,
-     "citation": null,
-     "source": null,
-     "evolution": null
+     "position": "rester",
+     "texte": "David Lisnard juge pertinent que la France pèse dans la défense collective de l'OTAN, « y compris au sein du commandement intégré », et veut mettre l'Europe au cœur de l'Alliance.",
+     "citation": "un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent",
+     "source": {
+      "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+      "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+      "d": "2026-12-15"
+     }
     },
     "armement": {
      "position": "inconnu",
@@ -3403,6 +3414,14 @@
        "t": "Quel candidat à la présidentielle 2027 a une vision sur l'intelligence artificielle ? — Nouvelle Énergie, 2026",
        "u": "https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/",
        "d": "2026-04-22"
+      }
+     },
+     {
+      "date": "2026-12-15",
+      "fait": "Dans L'Express, David Lisnard qualifie la Chine de « dictature totalitaire moderne », dit qu'elle mène des opérations d'influence contre la France, notamment outre-mer, et veut à la fois commercer avec elle et exiger des réciprocités technologiques et industrielles.",
+      "source": {
+       "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
+       "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
       }
      }
     ]
