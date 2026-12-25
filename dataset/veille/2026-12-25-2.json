@@ -1,0 +1,187 @@
+{
+  "patch": {
+    "_comment": "Second patch de la relève du 25 décembre 2026 : statuts d'Édouard Philippe, Bruno Retailleau et Raphaël Glucksmann ; position de Gabriel Attal sur l'adhésion de l'Ukraine à l'UE ; faits datés Russie, États-Unis, Chine. L'Élysée a avancé l'élection aux 11 et 25 avril 2027 (LCP, 23 décembre 2026).",
+    "releve": "2026-12-25",
+    "annonces": [
+      {
+        "date": "2026-12-19",
+        "parti": "ren",
+        "qui": "Gabriel Attal",
+        "fonction": "Candidat à la présidentielle",
+        "media": "Financial Times (compte rendu de son site de campagne)",
+        "quoi": "Redit son plan de 150 Md€ d'économies sur le quinquennat, avec un frein d'urgence dès l'été 2027 ; y place une année blanche sur les prestations sociales et un frein à la progression des dépenses sociales, sans montant propre.",
+        "verbatim": null,
+        "mesure": "blanche",
+        "montant": null,
+        "type": "economie",
+        "source": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le 19 novembre 2026, l'année blanche portait sur les dépenses de l'État (15 Md€ selon ses calculs) ; ici elle porte sur les prestations sociales."
+      }
+    ],
+    "partis": {
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+        "source": {
+          "t": "Dans « Les Dossiers » de Gaspard G, Édouard Philippe assure qu'il « prendra ses responsabilités » — TF1 Info, 24 décembre 2026",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html"
+        }
+      },
+      "lr": {
+        "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
+        "source": {
+          "t": "François-Xavier Bellamy, invité politique — Sud Radio, 18 décembre 2026",
+          "u": "https://www.sudradio.fr/linvite-politique/francois-xavier-bellamy-retailleau-et-lisnard-ne-seront-pas-candidats-lun-contre-lautre-au-premier-tour-de-la-presidentielle"
+        }
+      },
+      "ps": {
+        "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
+        "source": {
+          "t": "Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann — LCP, 22 décembre 2026",
+          "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
+        }
+      }
+    },
+    "europe": {
+      "positions": [
+        {
+          "candidat": "ren",
+          "axe": "ukraine",
+          "critere": "adhesionUE",
+          "position": "conditionnel",
+          "texte": "Gabriel Attal propose une adhésion progressive de l'Ukraine à l'UE, pour protéger les intérêts français, notamment agricoles, et lui laisser le temps d'atteindre les exigences européennes ; le lendemain, il dit vouloir une voie « plus rapide que les adhésions passées ».",
+          "citation": "Le destin de l'Ukraine est européen.",
+          "source": {
+            "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+            "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+            "d": "2026-12-18"
+          }
+        }
+      ],
+      "russie": [
+        {
+          "candidat": "rn",
+          "date": "2026-12-24",
+          "fait": "Marine Le Pen condamne « avec la plus grande fermeté » la frappe russe contre le siège du CICR en Ukraine.",
+          "source": {
+            "t": "Marine Le Pen condamne la frappe russe contre le siège du CICR — Le Figaro avec AFP, 24 décembre 2026",
+            "u": "https://www.lefigaro.fr/politique/guerre-en-ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-20261224"
+          }
+        },
+        {
+          "candidat": "ren",
+          "date": "2026-12-19",
+          "fait": "En déplacement à Kyiv, Gabriel Attal demande de nouvelles sanctions européennes contre le régime russe et l'utilisation des avoirs russes gelés pour financer l'Ukraine.",
+          "source": {
+            "t": "Gabriel Attal sur la télévision publique ukrainienne — attalpresident.fr, 19 décembre 2026",
+            "u": "https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne"
+          }
+        }
+      ],
+      "faits": [
+        {
+          "candidat": "ren",
+          "puissance": "usa",
+          "date": "2026-12-18",
+          "fait": "Sur BFMTV depuis Kyiv, Gabriel Attal estime que les propos de Donald Trump servent le récit de Vladimir Poutine et veut que le soutien à l'Ukraine ne dépende plus des États-Unis.",
+          "source": {
+            "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+            "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
+          }
+        },
+        {
+          "candidat": "lfi",
+          "puissance": "chine",
+          "date": "2026-12-21",
+          "fait": "Dans Le Grand Continent, Jean-Luc Mélenchon dit de la Chine qu'elle « est devenue puissante sans faire la guerre à personne ».",
+          "source": {
+            "t": "Comment Jean-Luc Mélenchon veut présider la France — Le Grand Continent, 21 décembre 2026",
+            "u": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-25",
+    "applique": "2026-12-25",
+    "ajouts": [
+      {
+        "date": "2026-12-19",
+        "parti": "ren",
+        "quoi": "Redit son plan de 150 Md€ d'économies sur le quinquennat, avec un frein d'urgence dès l'été 2027 ; y place une année blanche sur les prestations sociales et un frein à la progression des dépenses sociales, sans montant propre.",
+        "source": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations"
+      },
+      {
+        "europe": "rn.faits.russie",
+        "date": "2026-12-24",
+        "quoi": "Marine Le Pen condamne « avec la plus grande fermeté » la frappe russe contre le siège du CICR en Ukraine.",
+        "source": "https://www.lefigaro.fr/politique/guerre-en-ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-20261224"
+      },
+      {
+        "europe": "ren.faits.russie",
+        "date": "2026-12-19",
+        "quoi": "En déplacement à Kyiv, Gabriel Attal demande de nouvelles sanctions européennes contre le régime russe et l'utilisation des avoirs russes gelés pour financer l'Ukraine.",
+        "source": "https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne"
+      },
+      {
+        "europe": "ren.faits.usa",
+        "date": "2026-12-18",
+        "quoi": "Sur BFMTV depuis Kyiv, Gabriel Attal estime que les propos de Donald Trump servent le récit de Vladimir Poutine et veut que le soutien à l'Ukraine ne dépende plus des États-Unis.",
+        "source": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
+      },
+      {
+        "europe": "lfi.faits.chine",
+        "date": "2026-12-21",
+        "quoi": "Dans Le Grand Continent, Jean-Luc Mélenchon dit de la Chine qu'elle « est devenue puissante sans faire la guerre à personne ».",
+        "source": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+        "source": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html"
+      },
+      {
+        "quoi": "parties.lr.statutCandidature",
+        "avant": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026)",
+        "apres": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
+        "source": "https://www.sudradio.fr/linvite-politique/francois-xavier-bellamy-retailleau-et-lisnard-ne-seront-pas-candidats-lun-contre-lautre-au-premier-tour-de-la-presidentielle"
+      },
+      {
+        "quoi": "parties.ps.statutCandidature",
+        "avant": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)",
+        "apres": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
+        "source": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
+      },
+      {
+        "quoi": "europe.ren.ukraine.adhesionUE",
+        "avant": {
+          "position": "inconnu",
+          "texte": "Aucune déclaration de Gabriel Attal sur l'entrée de l'Ukraine dans l'UE n'a été trouvée dans une source de première main.",
+          "citation": null,
+          "source": {
+            "t": "Aide à l'Ukraine : que proposent les candidats à la présidentielle ? — Public Sénat, 16 nov. 2026",
+            "u": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle",
+            "d": "2026-11-16"
+          },
+          "evolution": null
+        },
+        "apres": {
+          "position": "conditionnel",
+          "texte": "Gabriel Attal propose une adhésion progressive de l'Ukraine à l'UE, pour protéger les intérêts français, notamment agricoles, et lui laisser le temps d'atteindre les exigences européennes ; le lendemain, il dit vouloir une voie « plus rapide que les adhésions passées ».",
+          "citation": "Le destin de l'Ukraine est européen.",
+          "source": {
+            "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+            "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+            "d": "2026-12-18"
+          }
+        },
+        "source": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
+      }
+    ]
+  }
+}

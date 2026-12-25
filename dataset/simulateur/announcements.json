@@ -35,6 +35,22 @@
       "ecart": "Franck Allisio n'est pas porte-parole de la campagne ; les 15 Md€ viennent de la question posée, pas d'un chiffrage du RN."
     },
     {
+      "date": "2026-12-19",
+      "parti": "ren",
+      "qui": "Gabriel Attal",
+      "fonction": "Candidat à la présidentielle",
+      "media": "Financial Times (compte rendu de son site de campagne)",
+      "quoi": "Redit son plan de 150 Md€ d'économies sur le quinquennat, avec un frein d'urgence dès l'été 2027 ; y place une année blanche sur les prestations sociales et un frein à la progression des dépenses sociales, sans montant propre.",
+      "verbatim": null,
+      "mesure": "blanche",
+      "montant": null,
+      "type": "economie",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
+      "verifie": true,
+      "contredit": "annonce",
+      "ecart": "Le 19 novembre 2026, l'année blanche portait sur les dépenses de l'État (15 Md€ selon ses calculs) ; ici elle porte sur les prestations sociales."
+    },
+    {
       "date": "2026-12-18",
       "parti": "ne",
       "qui": "David Lisnard",

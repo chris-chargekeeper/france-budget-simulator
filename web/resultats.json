@@ -655,6 +655,14 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-24",
+       "fait": "Marine Le Pen condamne « avec la plus grande fermeté » la frappe russe contre le siège du CICR en Ukraine.",
+       "source": {
+        "t": "Marine Le Pen condamne la frappe russe contre le siège du CICR — Le Figaro avec AFP, 24 décembre 2026",
+        "u": "https://www.lefigaro.fr/politique/guerre-en-ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-20261224"
+       }
+      },
+      {
        "date": "2026-12-09",
        "fait": "Dans un entretien au Grand Continent, Marine Le Pen dit vouloir tenir la France « à équidistance » des grandes puissances, « sans dépendre d'aucune », et juge qu'il faut pouvoir parler à la Russie de Vladimir Poutine comme aux États-Unis de Donald Trump et à la Chine de Xi Jinping.",
        "source": {
@@ -1911,6 +1919,14 @@
      ],
      "chine": [
       {
+       "date": "2026-12-21",
+       "fait": "Dans Le Grand Continent, Jean-Luc Mélenchon dit de la Chine qu'elle « est devenue puissante sans faire la guerre à personne ».",
+       "source": {
+        "t": "Comment Jean-Luc Mélenchon veut présider la France — Le Grand Continent, 21 décembre 2026",
+        "u": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
+       }
+      },
+      {
        "date": "2026-12-01",
        "fait": "Le projet d'accord publié avec Les Écologistes indique, sur le détroit de Taïwan, l'attachement à la liberté de circulation et à « un règlement pacifique du conflit dans le respect du droit international ».",
        "source": {
@@ -1998,7 +2014,7 @@
    "parti": "Les Républicains",
    "sigle": "LR",
    "horsCourse": false,
-   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026)",
+   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -2315,6 +2331,10 @@
     {
      "t": "« Je prendrai ma responsabilité » : à Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle — ICI Drôme Ardèche, 17 décembre 2026",
      "u": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341"
+    },
+    {
+     "t": "François-Xavier Bellamy, invité politique — Sud Radio, 18 décembre 2026",
+     "u": "https://www.sudradio.fr/linvite-politique/francois-xavier-bellamy-retailleau-et-lisnard-ne-seront-pas-candidats-lun-contre-lautre-au-premier-tour-de-la-presidentielle"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-bruno-retailleau.html",
@@ -3035,7 +3055,7 @@
      "points": 7,
      "min": -9,
      "max": 9,
-     "connues": 4,
+     "connues": 5,
      "questions": 6,
      "provisoire": false,
      "reponses": [
@@ -3089,10 +3109,14 @@
       },
       {
        "question": "Entrée de l'Ukraine dans l'UE",
-       "reponse": "Non précisé",
-       "points": null,
-       "texte": null,
-       "source": null,
+       "reponse": "Sous conditions, plus tard",
+       "points": 0,
+       "texte": "Gabriel Attal propose une adhésion progressive de l'Ukraine à l'UE, pour protéger les intérêts français, notamment agricoles, et lui laisser le temps d'atteindre les exigences européennes ; le lendemain, il dit vouloir une voie « plus rapide que les adhésions passées ».",
+       "source": {
+        "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+        "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+        "d": "2026-12-18"
+       },
        "auparavant": null
       },
       {
@@ -3232,6 +3256,14 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-19",
+       "fait": "En déplacement à Kyiv, Gabriel Attal demande de nouvelles sanctions européennes contre le régime russe et l'utilisation des avoirs russes gelés pour financer l'Ukraine.",
+       "source": {
+        "t": "Gabriel Attal sur la télévision publique ukrainienne — attalpresident.fr, 19 décembre 2026",
+        "u": "https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne"
+       }
+      },
+      {
        "date": "2026-11-16",
        "fait": "Public Sénat indique qu'il s'est rendu en Ukraine au cours de l'année écoulée et qu'il défend, comme Édouard Philippe, la saisie des avoirs russes gelés.",
        "citation": null,
@@ -3273,6 +3305,14 @@
       }
      ],
      "usa": [
+      {
+       "date": "2026-12-18",
+       "fait": "Sur BFMTV depuis Kyiv, Gabriel Attal estime que les propos de Donald Trump servent le récit de Vladimir Poutine et veut que le soutien à l'Ukraine ne dépende plus des États-Unis.",
+       "source": {
+        "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+        "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
+       }
+      },
       {
        "date": "2026-06-18",
        "fait": "Sur France Info, au lendemain du G7 de Versailles, il juge l'accord sur l'Iran signé par Donald Trump « une forme de soulagement » pour la réouverture du détroit d'Ormuz, tout en le qualifiant de texte « mystérieux ».",
@@ -3372,7 +3412,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -3726,6 +3766,10 @@
     {
      "t": "Présidentielle 2027 : « On a perdu du temps », déplore Édouard Philippe — franceinfo, direct du 8 déc. 2026",
      "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
+    },
+    {
+     "t": "Dans « Les Dossiers » de Gaspard G, Édouard Philippe assure qu'il « prendra ses responsabilités » — TF1 Info, 24 décembre 2026",
+     "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
@@ -4113,7 +4157,7 @@
    "parti": "Parti socialiste / Place publique",
    "sigle": "PS",
    "horsCourse": false,
-   "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)",
+   "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel",
@@ -4386,6 +4430,10 @@
     {
      "t": "Présidentielle : Cazeneuve rejoint Glucksmann sur une ligne de rassemblement large — AFP via France 24, 18 décembre 2026",
      "u": "https://www.france24.com/fr/info-en-continu/20261218-présidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large"
+    },
+    {
+     "t": "Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann — LCP, 22 décembre 2026",
+     "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-raphael-glucksmann.html",

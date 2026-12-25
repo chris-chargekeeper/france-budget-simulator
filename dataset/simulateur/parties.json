@@ -279,7 +279,7 @@
       "candidat": "Bruno Retailleau",
       "avatar": "h",
       "couleur": "#2E6FB7",
-      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026)",
+      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -373,6 +373,10 @@
         {
           "t": "« Je prendrai ma responsabilité » : à Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle — ICI Drôme Ardèche, 17 décembre 2026",
           "u": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341"
+        },
+        {
+          "t": "François-Xavier Bellamy, invité politique — Sud Radio, 18 décembre 2026",
+          "u": "https://www.sudradio.fr/linvite-politique/francois-xavier-bellamy-retailleau-et-lisnard-ne-seront-pas-candidats-lun-contre-lautre-au-premier-tour-de-la-presidentielle"
         }
       ]
     },
@@ -472,7 +476,7 @@
       "candidat": "Édouard Philippe",
       "avatar": "h",
       "couleur": "#4FB0C6",
-      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026)",
+      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -555,6 +559,10 @@
         {
           "t": "Présidentielle 2027 : « On a perdu du temps », déplore Édouard Philippe — franceinfo, direct du 8 déc. 2026",
           "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
+        },
+        {
+          "t": "Dans « Les Dossiers » de Gaspard G, Édouard Philippe assure qu'il « prendra ses responsabilités » — TF1 Info, 24 décembre 2026",
+          "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html"
         }
       ]
     },
@@ -565,7 +573,7 @@
       "candidat": "Raphaël Glucksmann",
       "avatar": "h",
       "couleur": "#E4557A",
-      "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026)",
+      "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel",
@@ -622,6 +630,10 @@
         {
           "t": "Présidentielle : Cazeneuve rejoint Glucksmann sur une ligne de rassemblement large — AFP via France 24, 18 décembre 2026",
           "u": "https://www.france24.com/fr/info-en-continu/20261218-présidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large"
+        },
+        {
+          "t": "Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann — LCP, 22 décembre 2026",
+          "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
         }
       ]
     },

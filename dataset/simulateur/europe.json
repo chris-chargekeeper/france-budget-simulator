@@ -610,6 +610,14 @@
        "t": "Comment Marine Le Pen veut présider la France, entretien — Le Grand Continent, 9 décembre 2026",
        "u": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
       }
+     },
+     {
+      "date": "2026-12-24",
+      "fait": "Marine Le Pen condamne « avec la plus grande fermeté » la frappe russe contre le siège du CICR en Ukraine.",
+      "source": {
+       "t": "Marine Le Pen condamne la frappe russe contre le siège du CICR — Le Figaro avec AFP, 24 décembre 2026",
+       "u": "https://www.lefigaro.fr/politique/guerre-en-ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-20261224"
+      }
      }
     ]
    },
@@ -1759,6 +1767,14 @@
        "u": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
        "d": "2026-12-01"
       }
+     },
+     {
+      "date": "2026-12-21",
+      "fait": "Dans Le Grand Continent, Jean-Luc Mélenchon dit de la Chine qu'elle « est devenue puissante sans faire la guerre à personne ».",
+      "source": {
+       "t": "Comment Jean-Luc Mélenchon veut présider la France — Le Grand Continent, 21 décembre 2026",
+       "u": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/"
+      }
      }
     ]
    },
@@ -2577,15 +2593,14 @@
      "evolution": "Comme Premier ministre (Sénat, 28 févr. 2024), il évoquait des soldats français pour des « actions de formation », sans combat au front."
     },
     "adhesionUE": {
-     "position": "inconnu",
-     "texte": "Aucune déclaration de Gabriel Attal sur l'entrée de l'Ukraine dans l'UE n'a été trouvée dans une source de première main.",
-     "citation": null,
+     "position": "conditionnel",
+     "texte": "Gabriel Attal propose une adhésion progressive de l'Ukraine à l'UE, pour protéger les intérêts français, notamment agricoles, et lui laisser le temps d'atteindre les exigences européennes ; le lendemain, il dit vouloir une voie « plus rapide que les adhésions passées ».",
+     "citation": "Le destin de l'Ukraine est européen.",
      "source": {
-      "t": "Aide à l'Ukraine : que proposent les candidats à la présidentielle ? — Public Sénat, 16 nov. 2026",
-      "u": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle",
-      "d": "2026-11-16"
-     },
-     "evolution": null
+      "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+      "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+      "d": "2026-12-18"
+     }
     },
     "adhesionOTAN": {
      "position": "inconnu",
@@ -2637,6 +2652,14 @@
        "t": "Aide à l'Ukraine : que proposent les candidats à la présidentielle ? — Public Sénat, 16 nov. 2026",
        "u": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle",
        "d": "2026-11-16"
+      }
+     },
+     {
+      "date": "2026-12-19",
+      "fait": "En déplacement à Kyiv, Gabriel Attal demande de nouvelles sanctions européennes contre le régime russe et l'utilisation des avoirs russes gelés pour financer l'Ukraine.",
+      "source": {
+       "t": "Gabriel Attal sur la télévision publique ukrainienne — attalpresident.fr, 19 décembre 2026",
+       "u": "https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne"
       }
      }
     ]
@@ -2715,6 +2738,14 @@
        "t": "Gabriel Attal sur France Info : IA, pouvoir d'achat et climat au cœur de sa campagne — attalpresident.fr, 18 juin 2026",
        "u": "https://attalpresident.fr/actualites/gabriel-attal-sur-france-info-ia-pouvoir-d-achat-et-climat-au-coeur-de-sa-campagne",
        "d": "2026-06-18"
+      }
+     },
+     {
+      "date": "2026-12-18",
+      "fait": "Sur BFMTV depuis Kyiv, Gabriel Attal estime que les propos de Donald Trump servent le récit de Vladimir Poutine et veut que le soutien à l'Ukraine ne dépende plus des États-Unis.",
+      "source": {
+       "t": "Gabriel Attal sur BFMTV depuis Kyiv — attalpresident.fr, 18 décembre 2026",
+       "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen"
       }
      }
     ]
