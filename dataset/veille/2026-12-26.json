@@ -1,0 +1,79 @@
+{
+  "patch": {
+    "_comment": "Relève du 26 décembre 2026 (soir). David Lisnard : audiovisuel public et impôt sur la fortune, direct YouTube du 22 décembre cité par Capital le 25 (vidéo elle-même non visionnée). Raphaël Glucksmann : réaction au missile abattu en Finlande. Aucun nouveau sondage de premier tour ; OAT et écart avec le Bund : dernière valeur publiée au 23 décembre, déjà en base.",
+    "releve": "2026-12-26",
+    "annonces": [
+      {
+        "date": "2026-12-22",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "media": "Direct sur sa chaîne YouTube (cité par Capital, 25 décembre 2026)",
+        "quoi": "Renonce à privatiser France 2, faute d'un marché publicitaire suffisant ; veut fermer des chaînes publiques et en attend « plus d'un milliard » d'euros d'économies, après un audit lancé dès les premières semaines du mandat.",
+        "verbatim": "On peut très rapidement économiser plus d'un milliard",
+        "mesure": null,
+        "montant": 1,
+        "type": "economie",
+        "source": "https://www.capital.fr/economie-politique/fermer-des-chaines-david-lisnard-renonce-a-privatiser-france-2-et-vise-un-milliard-d-euros-d-economies-1532897",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Il défendait jusqu'ici la privatisation de France 2 et un service public recentré sur deux grandes chaînes (Capital). Il dit « plus d'un milliard », sans montant exact ni liste des chaînes ; programme pas encore publié (attendu en janvier 2027)."
+      },
+      {
+        "date": "2026-12-22",
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "media": "Direct sur sa chaîne YouTube (cité par Capital, 25 décembre 2026)",
+        "quoi": "Écarte tout rétablissement d'un impôt sur la fortune, qu'il juge « moral » mais coûteux ; sans montant.",
+        "verbatim": "Il n'y aura pas d'impôt sur la fortune",
+        "mesure": "isf",
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Pas de programme Nouvelle Énergie publié (attendu en janvier 2027)."
+      }
+    ],
+    "europe": {
+      "russie": [
+        {
+          "candidat": "ps",
+          "date": "2026-12-25",
+          "fait": "Après l'abattage par la Finlande d'un engin qu'elle attribue probablement à la Russie, il juge que « chaque agression russe est un test » et demande de saisir les avoirs russes gelés, d'installer un bouclier antimissile pour l'Ukraine et d'augmenter « drastiquement » l'aide militaire.",
+          "source": {
+            "t": "Direct « Guerre en Ukraine » — franceinfo, 25 décembre 2026",
+            "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html",
+            "d": "2026-12-25"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-26",
+    "applique": "2026-12-26",
+    "ajouts": [
+      {
+        "date": "2026-12-22",
+        "parti": "ne",
+        "quoi": "Renonce à privatiser France 2, faute d'un marché publicitaire suffisant ; veut fermer des chaînes publiques et en attend « plus d'un milliard » d'euros d'économies, après un audit lancé dès les premières semaines du mandat.",
+        "source": "https://www.capital.fr/economie-politique/fermer-des-chaines-david-lisnard-renonce-a-privatiser-france-2-et-vise-un-milliard-d-euros-d-economies-1532897"
+      },
+      {
+        "date": "2026-12-22",
+        "parti": "ne",
+        "quoi": "Écarte tout rétablissement d'un impôt sur la fortune, qu'il juge « moral » mais coûteux ; sans montant.",
+        "source": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890"
+      },
+      {
+        "europe": "ps.faits.russie",
+        "date": "2026-12-25",
+        "quoi": "Après l'abattage par la Finlande d'un engin qu'elle attribue probablement à la Russie, il juge que « chaque agression russe est un test » et demande de saisir les avoirs russes gelés, d'installer un bouclier antimissile pour l'Ukraine et d'augmenter « drastiquement » l'aide militaire.",
+        "source": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html"
+      }
+    ],
+    "revisions": []
+  }
+}

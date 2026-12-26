@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "criteres": {
   "europe": [
    {
@@ -1968,6 +1968,15 @@
       "source": {
        "t": "Route nationale 2027 — TF1 Info, 29 novembre 2026",
        "u": "https://www.tf1info.fr/politique/elections/presidentielle/video-route-nationale-2027-moi-je-ne-veux-pas-de-la-gauche-brutale-raphael-glucksmann-prend-la-route-avec-anne-claire-coudray-2478816.html"
+      }
+     },
+     {
+      "date": "2026-12-25",
+      "fait": "Après l'abattage par la Finlande d'un engin qu'elle attribue probablement à la Russie, il juge que « chaque agression russe est un test » et demande de saisir les avoirs russes gelés, d'installer un bouclier antimissile pour l'Ukraine et d'augmenter « drastiquement » l'aide militaire.",
+      "source": {
+       "t": "Direct « Guerre en Ukraine » — franceinfo, 25 décembre 2026",
+       "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html",
+       "d": "2026-12-25"
       }
      }
     ]

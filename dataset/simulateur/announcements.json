@@ -1,6 +1,6 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "date": "2026-12-22",
@@ -17,6 +17,38 @@
       "verifie": true,
       "contredit": "inconnu",
       "ecart": "Mesure absente du scénario suivi sur cette page ; l'interview ne dit pas si ces 5 Md€ sont compris dans les 140 Md€ d'économies nettes annoncés d'ici 2032."
+    },
+    {
+      "date": "2026-12-22",
+      "parti": "ne",
+      "qui": "David Lisnard",
+      "fonction": "Candidat de Nouvelle Énergie",
+      "media": "Direct sur sa chaîne YouTube (cité par Capital, 25 décembre 2026)",
+      "quoi": "Renonce à privatiser France 2, faute d'un marché publicitaire suffisant ; veut fermer des chaînes publiques et en attend « plus d'un milliard » d'euros d'économies, après un audit lancé dès les premières semaines du mandat.",
+      "verbatim": "On peut très rapidement économiser plus d'un milliard",
+      "mesure": null,
+      "montant": 1,
+      "type": "economie",
+      "source": "https://www.capital.fr/economie-politique/fermer-des-chaines-david-lisnard-renonce-a-privatiser-france-2-et-vise-un-milliard-d-euros-d-economies-1532897",
+      "verifie": true,
+      "contredit": "annonce",
+      "ecart": "Il défendait jusqu'ici la privatisation de France 2 et un service public recentré sur deux grandes chaînes (Capital). Il dit « plus d'un milliard », sans montant exact ni liste des chaînes ; programme pas encore publié (attendu en janvier 2027)."
+    },
+    {
+      "date": "2026-12-22",
+      "parti": "ne",
+      "qui": "David Lisnard",
+      "fonction": "Candidat de Nouvelle Énergie",
+      "media": "Direct sur sa chaîne YouTube (cité par Capital, 25 décembre 2026)",
+      "quoi": "Écarte tout rétablissement d'un impôt sur la fortune, qu'il juge « moral » mais coûteux ; sans montant.",
+      "verbatim": "Il n'y aura pas d'impôt sur la fortune",
+      "mesure": "isf",
+      "montant": null,
+      "type": "contexte",
+      "source": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Pas de programme Nouvelle Énergie publié (attendu en janvier 2027)."
     },
     {
       "date": "2026-12-21",

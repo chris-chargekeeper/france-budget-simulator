@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-25",
+ "citation": "quipaie2027.fr, données au 2026-12-26",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -4709,6 +4709,15 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-25",
+       "fait": "Après l'abattage par la Finlande d'un engin qu'elle attribue probablement à la Russie, il juge que « chaque agression russe est un test » et demande de saisir les avoirs russes gelés, d'installer un bouclier antimissile pour l'Ukraine et d'augmenter « drastiquement » l'aide militaire.",
+       "source": {
+        "t": "Direct « Guerre en Ukraine » — franceinfo, 25 décembre 2026",
+        "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html",
+        "d": "2026-12-25"
+       }
+      },
+      {
        "date": "2026-11-29",
        "fait": "Sur TF1, Raphaël Glucksmann appelle à utiliser les « 210 milliards d'euros d'avoirs publics russes » gelés pour soutenir l'Ukraine.",
        "source": {
@@ -6530,7 +6539,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {
