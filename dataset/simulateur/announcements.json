@@ -1,7 +1,39 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-26",
+      "parti": "ren",
+      "qui": "Gabriel Attal",
+      "fonction": "Candidat, Renaissance",
+      "media": "Vidéo sur X, présentée sur attalpresident.fr",
+      "quoi": "Redit vouloir supprimer la CSG sur les 3 000 premiers euros bruts de chaque salaire, jusqu'à 270 € nets de plus par mois dès l'été 2027, financée par le gel des dépenses de l'État, la suppression d'une couche administrative et une réforme du système social ; sans coût total.",
+      "verbatim": "Pas avec vos impôts, mais avec des économies",
+      "mesure": "csgbaisse",
+      "montant": null,
+      "type": "depense",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "La page ne donne ni le coût de la mesure ni le montant de chaque économie ; 50 Md€ de baisse de cotisations avaient été annoncés le 19 novembre, 40 Md€ rapportés par CNews le 2 décembre."
+    },
+    {
+      "date": "2026-12-23",
+      "parti": "rn",
+      "qui": "Sébastien Chenu",
+      "fonction": "Président du groupe Rassemblement national à l'Assemblée nationale",
+      "media": "Saisine du Conseil constitutionnel, affaire n° 2026-919 DC",
+      "quoi": "Demande au Conseil constitutionnel, avec les députés RN, de censurer les articles liminaire, 2, 3, 7, 21 et 23 de la loi de finances pour 2027, dont l'imposition des indemnités de rupture et le prélèvement de 40 % sur les avoirs en déshérence, d'un rendement attendu d'environ 3,3 Md€ ; juge insincère le déficit affiché de 5,0 % du PIB.",
+      "verbatim": "L'objectif de 5,0 % n'est donc tenu, dans la présentation soumise au Parlement, qu'à la faveur des arrondis.",
+      "mesure": null,
+      "montant": null,
+      "type": "contexte",
+      "source": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-4.pdf",
+      "verifie": true,
+      "contredit": "annonce",
+      "ecart": "Le groupe n'a pas censuré le Gouvernement sur ce budget ; Jean-Philippe Tanguy défend ce choix, un budget adopté pouvant être modifié avant l'été (BFMTV, 20 décembre, cité par Capital). Les 3,3 Md€ sont le rendement cité dans la saisine, pas un chiffrage du programme RN."
+    },
     {
       "date": "2026-12-22",
       "parti": "rn",

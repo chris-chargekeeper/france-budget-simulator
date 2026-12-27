@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "criteres": {
   "europe": [
    {
@@ -2669,6 +2669,15 @@
       "source": {
        "t": "Gabriel Attal sur la télévision publique ukrainienne — attalpresident.fr, 19 décembre 2026",
        "u": "https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne"
+      }
+     },
+     {
+      "date": "2026-12-23",
+      "fait": "Après des frappes russes sur Zaporijjia et Kyiv à la veille de la trêve de Noël, il juge que prétendre que Vladimir Poutine veut la paix relève « soit de l'aveuglement volontaire, soit de la naïveté, soit pire, de la complicité ».",
+      "source": {
+       "t": "Frappes russes à la veille de Noël : la réaction de Gabriel Attal — attalpresident.fr, 23 décembre 2026",
+       "u": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
+       "d": "2026-12-23"
       }
      }
     ]
