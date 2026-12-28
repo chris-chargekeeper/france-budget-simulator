@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-27",
+ "citation": "quipaie2027.fr, données au 2026-12-28",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -1880,6 +1880,15 @@
       }
      ],
      "usa": [
+      {
+       "date": "2026-12-26",
+       "fait": "Il accuse sur X les États-Unis de préparer « une invasion violente et destructrice » de Cuba et souhaite que « l'Empire criminel de Trump » soit « bientôt hors d'état de nuire au monde ».",
+       "source": {
+        "t": "Menace américaine contre Cuba : la gauche appelle la France à réagir — AFP (Boursorama), 27 décembre 2026",
+        "u": "https://www.boursorama.com/actualite-economique/actualites/melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-a-cuba-par-les-etats-unis-89f3dbc9037ab31cd0a928328204f2e2",
+        "d": "2026-12-27"
+       }
+      },
       {
        "date": "2026-11-27",
        "fait": "À Berlin, il déclare : « nous n'aiderons pas les Américains à faire la guerre aux Chinois ».",
@@ -4718,6 +4727,15 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-27",
+       "fait": "Après les violations présumées de l'espace aérien finlandais par la Russie, il écrit sur X que « la France ne peut pas se donner à des candidats qui la soumettront à Poutine ».",
+       "source": {
+        "t": "Menaces russes en Finlande : Glucksmann met en garde… — AFP (Yahoo Actualités), 27 décembre 2026",
+        "u": "https://fr.news.yahoo.com/menaces-russes-finlande-glucksmann-met-141303082.html",
+        "d": "2026-12-27"
+       }
+      },
+      {
        "date": "2026-12-25",
        "fait": "Après l'abattage par la Finlande d'un engin qu'elle attribue probablement à la Russie, il juge que « chaque agression russe est un test » et demande de saisir les avoirs russes gelés, d'installer un bouclier antimissile pour l'Ukraine et d'augmenter « drastiquement » l'aide militaire.",
        "source": {
@@ -5577,13 +5595,13 @@
        "question": "Faire primer le droit français sur le droit européen",
        "reponse": "Le propose",
        "points": -1,
-       "texte": "Le programme prévoit qu'en cas de blocage dû à des règles supranationales, les citoyens puissent trancher par référendum, ce qui implique de « revoir partiellement la hiérarchie des normes ».",
+       "texte": "Il veut réécrire la hiérarchie des normes pour que la Constitution donne à la France le dernier mot sur ses « intérêts vitaux » (armement, sécurité, politique migratoire), et négocier une dérogation européenne sur l'asile et l'immigration, comme celle du Danemark.",
        "source": {
-        "t": "Notre programme, axe « Être maître de notre destin » — unenouvelleenergie.fr",
-        "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
-        "d": "2026-11-27"
+        "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+        "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "d": "2026-12-28"
        },
-       "auparavant": null
+       "auparavant": "Le programme de Nouvelle Énergie (consulté le 27 novembre 2026) parlait de « revoir partiellement la hiérarchie des normes », par référendum en cas de blocage."
       },
       {
        "question": "Ne plus appliquer, seul, certaines règles européennes",
@@ -5882,6 +5900,15 @@
       }
      ],
      "chine": [
+      {
+       "date": "2026-12-28",
+       "fait": "Dans Le Grand Continent, il veut imposer à la Chine et à l'Inde une réciprocité commerciale « systématique », notamment sur les normes environnementales, et fait de « l'arme protectionniste » « un moyen, non une fin ».",
+       "source": {
+        "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+        "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "d": "2026-12-28"
+       }
+      },
       {
        "date": "2026-12-15",
        "fait": "Dans L'Express, David Lisnard qualifie la Chine de « dictature totalitaire moderne », dit qu'elle mène des opérations d'influence contre la France, notamment outre-mer, et veut à la fois commercer avec elle et exiger des réciprocités technologiques et industrielles.",
@@ -6548,7 +6575,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {

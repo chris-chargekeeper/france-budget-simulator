@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "criteres": {
   "europe": [
    {
@@ -1676,6 +1676,15 @@
        "u": "https://fr.news.yahoo.com/disciple-marx-amateur-beethoven-%C3%A0-164840623.html",
        "d": "2026-11-27"
       }
+     },
+     {
+      "date": "2026-12-26",
+      "fait": "Il accuse sur X les États-Unis de préparer « une invasion violente et destructrice » de Cuba et souhaite que « l'Empire criminel de Trump » soit « bientôt hors d'état de nuire au monde ».",
+      "source": {
+       "t": "Menace américaine contre Cuba : la gauche appelle la France à réagir — AFP (Boursorama), 27 décembre 2026",
+       "u": "https://www.boursorama.com/actualite-economique/actualites/melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-a-cuba-par-les-etats-unis-89f3dbc9037ab31cd0a928328204f2e2",
+       "d": "2026-12-27"
+      }
      }
     ]
    },
@@ -1977,6 +1986,15 @@
        "t": "Direct « Guerre en Ukraine » — franceinfo, 25 décembre 2026",
        "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html",
        "d": "2026-12-25"
+      }
+     },
+     {
+      "date": "2026-12-27",
+      "fait": "Après les violations présumées de l'espace aérien finlandais par la Russie, il écrit sur X que « la France ne peut pas se donner à des candidats qui la soumettront à Poutine ».",
+      "source": {
+       "t": "Menaces russes en Finlande : Glucksmann met en garde… — AFP (Yahoo Actualités), 27 décembre 2026",
+       "u": "https://fr.news.yahoo.com/menaces-russes-finlande-glucksmann-met-141303082.html",
+       "d": "2026-12-27"
       }
      }
     ]
@@ -3169,14 +3187,14 @@
     },
     "primaute": {
      "position": "oui",
-     "texte": "Le programme prévoit qu'en cas de blocage dû à des règles supranationales, les citoyens puissent trancher par référendum, ce qui implique de « revoir partiellement la hiérarchie des normes ».",
-     "citation": "il devra être possible, en cas de blocage, de demander aux citoyens d'arbitrer par référendum.",
+     "texte": "Il veut réécrire la hiérarchie des normes pour que la Constitution donne à la France le dernier mot sur ses « intérêts vitaux » (armement, sécurité, politique migratoire), et négocier une dérogation européenne sur l'asile et l'immigration, comme celle du Danemark.",
+     "citation": "Je ferai réécrire la hiérarchie des normes en conséquence.",
      "source": {
-      "t": "Notre programme, axe « Être maître de notre destin » — unenouvelleenergie.fr",
-      "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
-      "d": "2026-11-27"
+      "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+      "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "d": "2026-12-28"
      },
-     "evolution": null
+     "evolution": "Le programme de Nouvelle Énergie (consulté le 27 novembre 2026) parlait de « revoir partiellement la hiérarchie des normes », par référendum en cas de blocage."
     },
     "desobeissance": {
      "position": "inconnu",
@@ -3471,6 +3489,15 @@
       "source": {
        "t": "Entretien à L'Express, publié le 15 décembre 2026, repris par Nouvelle Énergie",
        "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+      }
+     },
+     {
+      "date": "2026-12-28",
+      "fait": "Dans Le Grand Continent, il veut imposer à la Chine et à l'Inde une réciprocité commerciale « systématique », notamment sur les normes environnementales, et fait de « l'arme protectionniste » « un moyen, non une fin ».",
+      "source": {
+       "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+       "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+       "d": "2026-12-28"
       }
      }
     ]

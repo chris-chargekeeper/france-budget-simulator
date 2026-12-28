@@ -1,0 +1,180 @@
+{
+  "patch": {
+    "_comment": "Relève du 28 décembre 2026 (matin). David Lisnard : âge de départ à 65 ans (27 décembre), audiovisuel public (27 décembre), entretien au Grand Continent (28 décembre). Faits datés : Mélenchon sur Cuba, Glucksmann sur la Russie. Aucun nouveau sondage de premier tour (dernière notice : 10443) ; TEC 10, écart avec le Bund et BCE : dernières valeurs publiées déjà en base ; pas de séance parlementaire.",
+    "releve": "2026-12-28",
+    "annonces": [
+      {
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "verifie": true,
+        "date": "2026-12-27",
+        "media": "Extrait vidéo diffusé sur X, cité par Capital",
+        "quoi": "Veut une « dernière réforme paramétrique » des retraites, avec un départ à 65 ans et 43 années et demie de cotisation, pour assurer la transition vers un système à âge de départ choisi, sous condition d'une pension minimale exprimée en pourcentage du Smic ; sans montant d'économie.",
+        "verbatim": "On pourra partir à l'âge que l'on veut",
+        "mesure": "age65",
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
+        "contredit": "inconnu",
+        "ecart": "Ni rendement ni calendrier énoncés, et le seuil de pension minimale n'est pas fixé (« X pour 100 du SMIC ») ; Capital date la diffusion de l'extrait, pas son enregistrement. Programme pas encore publié (attendu en janvier 2027)."
+      },
+      {
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "verifie": true,
+        "date": "2026-12-27",
+        "media": "Message sur X, cité par Capital",
+        "quoi": "Confirme vouloir économiser « au moins un milliard d'euros par an » sur France Télévisions, avec moins de chaînes et de stations de radio publiques, recentrées sur le pluralisme, la culture, les terroirs et les outre-mer.",
+        "verbatim": "Je confirme mon objectif d'économiser au moins un milliard d'euros par an sur France Télévisions",
+        "mesure": null,
+        "montant": 1,
+        "type": "economie",
+        "source": "https://www.capital.fr/economie-politique/nos-impots-nont-pas-vocation-a-financer-de-la-propagande-david-lisnard-vise-aussi-radio-france-1532916",
+        "contredit": "inconnu",
+        "ecart": "Même ordre de grandeur que le « plus d'un milliard » du 22 décembre, désormais par an et sur France Télévisions seule : les deux montants ne s'additionnent pas. Chaînes et stations concernées non précisées ; programme pas encore publié (attendu en janvier 2027)."
+      },
+      {
+        "parti": "ne",
+        "qui": "David Lisnard",
+        "fonction": "Candidat de Nouvelle Énergie",
+        "verifie": true,
+        "date": "2026-12-28",
+        "media": "Le Grand Continent, entretien avec Benjamin Morel",
+        "quoi": "Gouvernerait « largement par ordonnances » dès l'été 2027, d'abord pour redresser les comptes publics et alléger les contraintes sur la production, et soumettrait au référendum les grandes réformes que le Parlement bloquerait ; aucun montant.",
+        "verbatim": "Je gouvernerai largement par ordonnances, comme l'a fait le Général, dès l'été 2027, et les lois d'habilitation sont en préparation.",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "contredit": "inconnu",
+        "ecart": "Méthode de gouvernement, sans chiffrage ; programme pas encore publié (attendu en janvier 2027)."
+      }
+    ],
+    "europe": {
+      "positions": [
+        {
+          "candidat": "ne",
+          "axe": "europe",
+          "critere": "primaute",
+          "position": "oui",
+          "texte": "Il veut réécrire la hiérarchie des normes pour que la Constitution donne à la France le dernier mot sur ses « intérêts vitaux » (armement, sécurité, politique migratoire), et négocier une dérogation européenne sur l'asile et l'immigration, comme celle du Danemark.",
+          "citation": "Je ferai réécrire la hiérarchie des normes en conséquence.",
+          "source": {
+            "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+            "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "d": "2026-12-28"
+          },
+          "evolution": "Le programme de Nouvelle Énergie (consulté le 27 novembre 2026) parlait de « revoir partiellement la hiérarchie des normes », par référendum en cas de blocage."
+        }
+      ],
+      "russie": [
+        {
+          "candidat": "ps",
+          "date": "2026-12-27",
+          "fait": "Après les violations présumées de l'espace aérien finlandais par la Russie, il écrit sur X que « la France ne peut pas se donner à des candidats qui la soumettront à Poutine ».",
+          "source": {
+            "t": "Menaces russes en Finlande : Glucksmann met en garde… — AFP (Yahoo Actualités), 27 décembre 2026",
+            "u": "https://fr.news.yahoo.com/menaces-russes-finlande-glucksmann-met-141303082.html",
+            "d": "2026-12-27"
+          }
+        }
+      ],
+      "faits": [
+        {
+          "candidat": "lfi",
+          "puissance": "usa",
+          "date": "2026-12-26",
+          "fait": "Il accuse sur X les États-Unis de préparer « une invasion violente et destructrice » de Cuba et souhaite que « l'Empire criminel de Trump » soit « bientôt hors d'état de nuire au monde ».",
+          "source": {
+            "t": "Menace américaine contre Cuba : la gauche appelle la France à réagir — AFP (Boursorama), 27 décembre 2026",
+            "u": "https://www.boursorama.com/actualite-economique/actualites/melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-a-cuba-par-les-etats-unis-89f3dbc9037ab31cd0a928328204f2e2",
+            "d": "2026-12-27"
+          }
+        },
+        {
+          "candidat": "ne",
+          "puissance": "chine",
+          "date": "2026-12-28",
+          "fait": "Dans Le Grand Continent, il veut imposer à la Chine et à l'Inde une réciprocité commerciale « systématique », notamment sur les normes environnementales, et fait de « l'arme protectionniste » « un moyen, non une fin ».",
+          "source": {
+            "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+            "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "d": "2026-12-28"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-28",
+    "applique": "2026-12-28",
+    "ajouts": [
+      {
+        "date": "2026-12-27",
+        "parti": "ne",
+        "quoi": "Veut une « dernière réforme paramétrique » des retraites, avec un départ à 65 ans et 43 années et demie de cotisation, pour assurer la transition vers un système à âge de départ choisi, sous condition d'une pension minimale exprimée en pourcentage du Smic ; sans montant d'économie.",
+        "source": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918"
+      },
+      {
+        "date": "2026-12-27",
+        "parti": "ne",
+        "quoi": "Confirme vouloir économiser « au moins un milliard d'euros par an » sur France Télévisions, avec moins de chaînes et de stations de radio publiques, recentrées sur le pluralisme, la culture, les terroirs et les outre-mer.",
+        "source": "https://www.capital.fr/economie-politique/nos-impots-nont-pas-vocation-a-financer-de-la-propagande-david-lisnard-vise-aussi-radio-france-1532916"
+      },
+      {
+        "date": "2026-12-28",
+        "parti": "ne",
+        "quoi": "Gouvernerait « largement par ordonnances » dès l'été 2027, d'abord pour redresser les comptes publics et alléger les contraintes sur la production, et soumettrait au référendum les grandes réformes que le Parlement bloquerait ; aucun montant.",
+        "source": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+      },
+      {
+        "europe": "ps.faits.russie",
+        "date": "2026-12-27",
+        "quoi": "Après les violations présumées de l'espace aérien finlandais par la Russie, il écrit sur X que « la France ne peut pas se donner à des candidats qui la soumettront à Poutine ».",
+        "source": "https://fr.news.yahoo.com/menaces-russes-finlande-glucksmann-met-141303082.html"
+      },
+      {
+        "europe": "lfi.faits.usa",
+        "date": "2026-12-26",
+        "quoi": "Il accuse sur X les États-Unis de préparer « une invasion violente et destructrice » de Cuba et souhaite que « l'Empire criminel de Trump » soit « bientôt hors d'état de nuire au monde ».",
+        "source": "https://www.boursorama.com/actualite-economique/actualites/melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-a-cuba-par-les-etats-unis-89f3dbc9037ab31cd0a928328204f2e2"
+      },
+      {
+        "europe": "ne.faits.chine",
+        "date": "2026-12-28",
+        "quoi": "Dans Le Grand Continent, il veut imposer à la Chine et à l'Inde une réciprocité commerciale « systématique », notamment sur les normes environnementales, et fait de « l'arme protectionniste » « un moyen, non une fin ».",
+        "source": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "europe.ne.europe.primaute",
+        "avant": {
+          "position": "oui",
+          "texte": "Le programme prévoit qu'en cas de blocage dû à des règles supranationales, les citoyens puissent trancher par référendum, ce qui implique de « revoir partiellement la hiérarchie des normes ».",
+          "citation": "il devra être possible, en cas de blocage, de demander aux citoyens d'arbitrer par référendum.",
+          "source": {
+            "t": "Notre programme, axe « Être maître de notre destin » — unenouvelleenergie.fr",
+            "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+            "d": "2026-11-27"
+          },
+          "evolution": null
+        },
+        "apres": {
+          "position": "oui",
+          "texte": "Il veut réécrire la hiérarchie des normes pour que la Constitution donne à la France le dernier mot sur ses « intérêts vitaux » (armement, sécurité, politique migratoire), et négocier une dérogation européenne sur l'asile et l'immigration, comme celle du Danemark.",
+          "citation": "Je ferai réécrire la hiérarchie des normes en conséquence.",
+          "source": {
+            "t": "Comment David Lisnard veut présider la France — Le Grand Continent, 28 décembre 2026",
+            "u": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "d": "2026-12-28"
+          },
+          "evolution": "Le programme de Nouvelle Énergie (consulté le 27 novembre 2026) parlait de « revoir partiellement la hiérarchie des normes », par référendum en cas de blocage."
+        },
+        "source": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/"
+      }
+    ]
+  }
+}
