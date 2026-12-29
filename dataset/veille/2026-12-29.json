@@ -1,0 +1,215 @@
+{
+  "patch": {
+    "_comment": "Relève du 29 décembre 2026 (matin). TEC 10 et écart avec le Bund au 28 décembre ; Gaëtan Dussausaye sur France Inter (Ukraine, budget européen) ; réactions des candidats aux frappes américaines sur Cuba. Aucun nouveau sondage de premier tour (dernière notice : 10443). Conseil constitutionnel attendu le 30 décembre sur les budgets 2027.",
+    "releve": "2026-12-29",
+    "annonces": [
+      {
+        "date": "2026-12-28",
+        "parti": "rn",
+        "qui": "Gaëtan Dussausaye",
+        "fonction": "Député des Vosges, porte-parole de la campagne de Marine Le Pen",
+        "media": "France Inter, le Grand entretien",
+        "quoi": "Confirme l'arrêt de l'aide financière à l'Ukraine si Marine Le Pen est élue, sans revenir sur les engagements déjà pris, dont le prêt européen de 90 Md€ ; l'appui passerait par la diplomatie, la formation militaire et la logistique ; aucun montant d'économie.",
+        "verbatim": "La France n'a plus les moyens d'apporter son soutien financier",
+        "mesure": null,
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-lundi-28-decembre-2026-9652543",
+        "verifie": true,
+        "contredit": "non",
+        "ecart": null
+      },
+      {
+        "date": "2026-12-28",
+        "parti": "rn",
+        "qui": "Gaëtan Dussausaye",
+        "fonction": "Député des Vosges, porte-parole de la campagne de Marine Le Pen",
+        "media": "France Inter, le Grand entretien (écouté et résumé par PolitiqueMatin)",
+        "quoi": "Si les partenaires européens refusent une baisse de la contribution française au budget de l'Union, Paris fixerait seul le montant versé et refuserait de payer d'éventuelles amendes ; aucun montant.",
+        "verbatim": null,
+        "mesure": "ue",
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.politiquematin.fr/gaetan-dussausaye-france-inter-budget-europeen-amendes-28-decembre-2026",
+        "verifie": true,
+        "contredit": "programme",
+        "ecart": "Les règles des ressources propres de l'Union sont adoptées à l'unanimité puis approuvées par chaque État (article 311 du traité sur le fonctionnement de l'UE) : une baisse décidée seul leur est juridiquement incompatible. Le montant visé varie aussi selon les déclarations : contribution nette à 5 Md€ (14 octobre) ou à 6 Md€ (14 décembre)."
+      }
+    ],
+    "contexte": {
+      "oat10": {
+        "valeur": 4.71,
+        "date": "2026-12-28",
+        "detail": "TEC 10 de la Banque de France à 4,711 % le 28 décembre (4,656 % le 23, 4,607 % le 22, 4,539 % le 21).",
+        "source": {
+          "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 144.1,
+        "date": "2026-12-28",
+        "detail": "OAT 10 ans 4,71 %, Bund 3,27 % : écart de 144,1 pb le 28 décembre, en hausse de 2,5 pb sur la séance (141,6 pb le 23).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT/Bund",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    },
+    "europe": {
+      "faits": [
+        {
+          "candidat": "rn",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Dans un communiqué, elle demande que la France condamne « sans attendre » les frappes américaines sur Cuba, qu'elle qualifie d'« agression caractérisée », en précisant que cela « n'absout en rien la dictature communiste ».",
+          "source": {
+            "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+            "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+            "d": "2026-12-28"
+          }
+        },
+        {
+          "candidat": "lfi",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Après les frappes américaines sur La Havane, il dénonce « une nouvelle agression militaire des USA » et veut que la France agisse à l'ONU pour « faire stopper l'agression et isoler Trump ».",
+          "source": {
+            "t": "Frappe « unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba — LCP, 28 décembre 2026",
+            "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "d": "2026-12-28"
+          }
+        },
+        {
+          "candidat": "ps",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Il juge « inacceptable » l'attaque américaine contre Cuba, tout en qualifiant la dictature castriste de « détestable », et y voit la preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».",
+          "source": {
+            "t": "Frappe « unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba — LCP, 28 décembre 2026",
+            "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "d": "2026-12-28"
+          }
+        },
+        {
+          "candidat": "hor",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Il qualifie la frappe américaine sur Cuba de « violation flagrante du droit international » et demande que la France la condamne « fermement » et saisisse le Conseil de sécurité de l'ONU.",
+          "source": {
+            "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+            "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+            "d": "2026-12-28"
+          }
+        },
+        {
+          "candidat": "ren",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Après les frappes sur Cuba, il écrit que « les États-Unis bafouent le droit international et affirment que seule compte la loi du plus fort », et que « déplorer ne suffit pas ».",
+          "source": {
+            "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+            "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+            "d": "2026-12-28"
+          }
+        },
+        {
+          "candidat": "ne",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Dans un communiqué sur les frappes à Cuba, il estime qu'« en l'absence de menace imminente établie », cette remise en cause des règles internationales risque d'encourager « les velléités chinoises à l'égard de Taïwan » et de servir le régime de Vladimir Poutine.",
+          "source": {
+            "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+            "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+            "d": "2026-12-28"
+          }
+        },
+        {
+          "candidat": "lr",
+          "puissance": "usa",
+          "date": "2026-12-28",
+          "fait": "Sur les frappes à Cuba, il écrit qu'« on ne frappe pas un pays sans menace imminente démontrée et en violation du droit international », sans « aucune complaisance envers le régime castriste ».",
+          "source": {
+            "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+            "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+            "d": "2026-12-28"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2026-12-29",
+    "applique": "2026-12-29",
+    "ajouts": [
+      {
+        "date": "2026-12-28",
+        "parti": "rn",
+        "quoi": "Confirme l'arrêt de l'aide financière à l'Ukraine si Marine Le Pen est élue, sans revenir sur les engagements déjà pris, dont le prêt européen de 90 Md€ ; l'appui passerait par la diplomatie, la formation militaire et la logistique ; aucun montant d'économie.",
+        "source": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-lundi-28-decembre-2026-9652543"
+      },
+      {
+        "date": "2026-12-28",
+        "parti": "rn",
+        "quoi": "Si les partenaires européens refusent une baisse de la contribution française au budget de l'Union, Paris fixerait seul le montant versé et refuserait de payer d'éventuelles amendes ; aucun montant.",
+        "source": "https://www.politiquematin.fr/gaetan-dussausaye-france-inter-budget-europeen-amendes-28-decembre-2026"
+      },
+      {
+        "europe": "rn.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Dans un communiqué, elle demande que la France condamne « sans attendre » les frappes américaines sur Cuba, qu'elle qualifie d'« agression caractérisée », en précisant que cela « n'absout en rien la dictature communiste ».",
+        "source": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+      },
+      {
+        "europe": "lfi.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Après les frappes américaines sur La Havane, il dénonce « une nouvelle agression militaire des USA » et veut que la France agisse à l'ONU pour « faire stopper l'agression et isoler Trump ».",
+        "source": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l"
+      },
+      {
+        "europe": "ps.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Il juge « inacceptable » l'attaque américaine contre Cuba, tout en qualifiant la dictature castriste de « détestable », et y voit la preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».",
+        "source": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l"
+      },
+      {
+        "europe": "hor.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Il qualifie la frappe américaine sur Cuba de « violation flagrante du droit international » et demande que la France la condamne « fermement » et saisisse le Conseil de sécurité de l'ONU.",
+        "source": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+      },
+      {
+        "europe": "ren.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Après les frappes sur Cuba, il écrit que « les États-Unis bafouent le droit international et affirment que seule compte la loi du plus fort », et que « déplorer ne suffit pas ».",
+        "source": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+      },
+      {
+        "europe": "ne.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Dans un communiqué sur les frappes à Cuba, il estime qu'« en l'absence de menace imminente établie », cette remise en cause des règles internationales risque d'encourager « les velléités chinoises à l'égard de Taïwan » et de servir le régime de Vladimir Poutine.",
+        "source": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+      },
+      {
+        "europe": "lr.faits.usa",
+        "date": "2026-12-28",
+        "quoi": "Sur les frappes à Cuba, il écrit qu'« on ne frappe pas un pays sans menace imminente démontrée et en violation du droit international », sans « aucune complaisance envers le régime castriste ».",
+        "source": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.66,
+        "apres": 4.71,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 141.6,
+        "apres": 144.1,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}

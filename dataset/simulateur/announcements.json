@@ -1,7 +1,39 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-28",
+      "parti": "rn",
+      "qui": "Gaëtan Dussausaye",
+      "fonction": "Député des Vosges, porte-parole de la campagne de Marine Le Pen",
+      "media": "France Inter, le Grand entretien",
+      "quoi": "Confirme l'arrêt de l'aide financière à l'Ukraine si Marine Le Pen est élue, sans revenir sur les engagements déjà pris, dont le prêt européen de 90 Md€ ; l'appui passerait par la diplomatie, la formation militaire et la logistique ; aucun montant d'économie.",
+      "verbatim": "La France n'a plus les moyens d'apporter son soutien financier",
+      "mesure": null,
+      "montant": null,
+      "type": "economie",
+      "source": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-lundi-28-decembre-2026-9652543",
+      "verifie": true,
+      "contredit": "non",
+      "ecart": null
+    },
+    {
+      "date": "2026-12-28",
+      "parti": "rn",
+      "qui": "Gaëtan Dussausaye",
+      "fonction": "Député des Vosges, porte-parole de la campagne de Marine Le Pen",
+      "media": "France Inter, le Grand entretien (écouté et résumé par PolitiqueMatin)",
+      "quoi": "Si les partenaires européens refusent une baisse de la contribution française au budget de l'Union, Paris fixerait seul le montant versé et refuserait de payer d'éventuelles amendes ; aucun montant.",
+      "verbatim": null,
+      "mesure": "ue",
+      "montant": null,
+      "type": "economie",
+      "source": "https://www.politiquematin.fr/gaetan-dussausaye-france-inter-budget-europeen-amendes-28-decembre-2026",
+      "verifie": true,
+      "contredit": "programme",
+      "ecart": "Les règles des ressources propres de l'Union sont adoptées à l'unanimité puis approuvées par chaque État (article 311 du traité sur le fonctionnement de l'UE) : une baisse décidée seul leur est juridiquement incompatible. Le montant visé varie aussi selon les déclarations : contribution nette à 5 Md€ (14 octobre) ou à 6 Md€ (14 décembre)."
+    },
     {
       "date": "2026-12-28",
       "parti": "ne",

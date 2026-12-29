@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-28",
+ "citation": "quipaie2027.fr, données au 2026-12-29",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 2.4,
   "derive": 0.7,
-  "tauxMarche": 4.66,
+  "tauxMarche": 4.71,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
   "deficit2032": 7.4,
-  "dette2032": 135.8,
+  "dette2032": 136,
   "trajectoire": [
    {
     "annee": 2025,
@@ -45,7 +45,7 @@
    {
     "annee": 2028,
     "deficitPct": 6.6,
-    "dettePct": 124.3
+    "dettePct": 124.4
    },
    {
     "annee": 2029,
@@ -55,17 +55,17 @@
    {
     "annee": 2030,
     "deficitPct": 7,
-    "dettePct": 129.9
+    "dettePct": 130
    },
    {
     "annee": 2031,
     "deficitPct": 7.2,
-    "dettePct": 132.8
+    "dettePct": 132.9
    },
    {
     "annee": 2032,
     "deficitPct": 7.4,
-    "dettePct": 135.8
+    "dettePct": 136
    }
   ]
  },
@@ -85,9 +85,9 @@
     "detaille": 82.4
    },
    "deficit2032": 7.3,
-   "dette2032": 135.4,
+   "dette2032": 135.6,
    "deficit2032Promesses": 6,
-   "dette2032Promesses": 130.5,
+   "dette2032Promesses": 130.6,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -109,7 +109,7 @@
     {
      "annee": 2028,
      "deficitPct": 6.6,
-     "dettePct": 124.6
+     "dettePct": 124.7
     },
     {
      "annee": 2029,
@@ -119,17 +119,17 @@
     {
      "annee": 2030,
      "deficitPct": 6.9,
-     "dettePct": 129.8
+     "dettePct": 129.9
     },
     {
      "annee": 2031,
      "deficitPct": 7.1,
-     "dettePct": 132.5
+     "dettePct": 132.6
     },
     {
      "annee": 2032,
      "deficitPct": 7.3,
-     "dettePct": 135.4
+     "dettePct": 135.6
     }
    ],
    "effets2032": {
@@ -763,6 +763,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Dans un communiqué, elle demande que la France condamne « sans attendre » les frappes américaines sur Cuba, qu'elle qualifie d'« agression caractérisée », en précisant que cela « n'absout en rien la dictature communiste ».",
+       "source": {
+        "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+        "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-06-14",
        "fait": "Jordan Bardella qualifie le comportement de Donald Trump d'« erratique » et refuse tout soutien de sa part pour 2027, en parlant d'ingérence.",
        "source": {
@@ -900,10 +909,10 @@
     "revendique": 106.4,
     "detaille": 106.4
    },
-   "deficit2032": 9.7,
-   "dette2032": 144,
+   "deficit2032": 9.8,
+   "dette2032": 144.1,
    "deficit2032Promesses": 8.2,
-   "dette2032Promesses": 137.9,
+   "dette2032Promesses": 138,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -924,28 +933,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 7.4,
-     "dettePct": 123.8
+     "deficitPct": 7.5,
+     "dettePct": 123.9
     },
     {
      "annee": 2029,
-     "deficitPct": 8.2,
-     "dettePct": 128.2
+     "deficitPct": 8.3,
+     "dettePct": 128.3
     },
     {
      "annee": 2030,
      "deficitPct": 8.8,
-     "dettePct": 133.3
+     "dettePct": 133.4
     },
     {
      "annee": 2031,
      "deficitPct": 9.3,
-     "dettePct": 138.6
+     "dettePct": 138.7
     },
     {
      "annee": 2032,
-     "deficitPct": 9.7,
-     "dettePct": 144
+     "deficitPct": 9.8,
+     "dettePct": 144.1
     }
    ],
    "effets2032": {
@@ -1881,6 +1890,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Après les frappes américaines sur La Havane, il dénonce « une nouvelle agression militaire des USA » et veut que la France agisse à l'ONU pour « faire stopper l'agression et isoler Trump ».",
+       "source": {
+        "t": "Frappe « unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba — LCP, 28 décembre 2026",
+        "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-12-26",
        "fait": "Il accuse sur X les États-Unis de préparer « une invasion violente et destructrice » de Cuba et souhaite que « l'Empire criminel de Trump » soit « bientôt hors d'état de nuire au monde ».",
        "source": {
@@ -2031,10 +2049,10 @@
     "revendique": 197,
     "detaille": 133.5
    },
-   "deficit2032": 6.6,
-   "dette2032": 133.8,
-   "deficit2032Promesses": 5.6,
-   "dette2032Promesses": 130.3,
+   "deficit2032": 6.7,
+   "dette2032": 133.9,
+   "deficit2032Promesses": 5.7,
+   "dette2032Promesses": 130.5,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2055,28 +2073,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
+     "deficitPct": 6.5,
      "dettePct": 124.7
     },
     {
      "annee": 2029,
      "deficitPct": 6.5,
-     "dettePct": 127
+     "dettePct": 127.1
     },
     {
      "annee": 2030,
      "deficitPct": 6.5,
-     "dettePct": 129.3
+     "dettePct": 129.4
     },
     {
      "annee": 2031,
      "deficitPct": 6.6,
-     "dettePct": 131.5
+     "dettePct": 131.6
     },
     {
      "annee": 2032,
-     "deficitPct": 6.6,
-     "dettePct": 133.8
+     "deficitPct": 6.7,
+     "dettePct": 133.9
     }
    ],
    "effets2032": {
@@ -2649,6 +2667,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Sur les frappes à Cuba, il écrit qu'« on ne frappe pas un pays sans menace imminente démontrée et en violation du droit international », sans « aucune complaisance envers le régime castriste ».",
+       "source": {
+        "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+        "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-01-08",
        "fait": "Sur France Inter, Bruno Retailleau estime que les États-Unis étaient « fondés » à intervenir au Venezuela au titre de l'article 51 « en termes de narcotrafic », tout en déclarant que l'avenir du pétrole et des minerais vénézuéliens n'appartient « certainement pas » à Donald Trump.",
        "source": {
@@ -2736,9 +2763,9 @@
     "detaille": 27
    },
    "deficit2032": 6.7,
-   "dette2032": 133,
+   "dette2032": 133.1,
    "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 131.7,
+   "dette2032Promesses": 131.9,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2755,11 +2782,11 @@
     {
      "annee": 2027,
      "deficitPct": 6.3,
-     "dettePct": 122.2
+     "dettePct": 122.3
     },
     {
      "annee": 2028,
-     "deficitPct": 6.2,
+     "deficitPct": 6.3,
      "dettePct": 124.3
     },
     {
@@ -2770,17 +2797,17 @@
     {
      "annee": 2030,
      "deficitPct": 6.4,
-     "dettePct": 128.5
+     "dettePct": 128.6
     },
     {
      "annee": 2031,
-     "deficitPct": 6.5,
-     "dettePct": 130.7
+     "deficitPct": 6.6,
+     "dettePct": 130.8
     },
     {
      "annee": 2032,
      "deficitPct": 6.7,
-     "dettePct": 133
+     "dettePct": 133.1
     }
    ],
    "effets2032": {
@@ -3324,6 +3351,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Après les frappes sur Cuba, il écrit que « les États-Unis bafouent le droit international et affirment que seule compte la loi du plus fort », et que « déplorer ne suffit pas ».",
+       "source": {
+        "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+        "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-12-18",
        "fait": "Sur BFMTV depuis Kyiv, Gabriel Attal estime que les propos de Donald Trump servent le récit de Vladimir Poutine et veut que le soutien à l'Ukraine ne dépende plus des États-Unis.",
        "source": {
@@ -3439,9 +3475,9 @@
     "detaille": null
    },
    "deficit2032": 7.3,
-   "dette2032": 136.9,
-   "deficit2032Promesses": 6.5,
-   "dette2032Promesses": 134.2,
+   "dette2032": 137.1,
+   "deficit2032Promesses": 6.6,
+   "dette2032Promesses": 134.3,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -3462,28 +3498,28 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 7,
+     "deficitPct": 7.1,
      "dettePct": 126
     },
     {
      "annee": 2029,
      "deficitPct": 7,
-     "dettePct": 128.9
+     "dettePct": 129
     },
     {
      "annee": 2030,
-     "deficitPct": 7,
-     "dettePct": 131.5
+     "deficitPct": 7.1,
+     "dettePct": 131.6
     },
     {
      "annee": 2031,
-     "deficitPct": 7.1,
-     "dettePct": 134.2
+     "deficitPct": 7.2,
+     "dettePct": 134.3
     },
     {
      "annee": 2032,
      "deficitPct": 7.3,
-     "dettePct": 136.9
+     "dettePct": 137.1
     }
    ],
    "effets2032": {
@@ -4095,6 +4131,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Il qualifie la frappe américaine sur Cuba de « violation flagrante du droit international » et demande que la France la condamne « fermement » et saisisse le Conseil de sécurité de l'ONU.",
+       "source": {
+        "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+        "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-10-08",
        "fait": "Dans « L'Heure de vérité » (France 2), il décrit une « relation dégradée » avec les États-Unis tout en déclarant qu'« ils sont toujours nos alliés ».",
        "source": {
@@ -4184,9 +4229,9 @@
     "detaille": null
    },
    "deficit2032": 7.5,
-   "dette2032": 135.6,
-   "deficit2032Promesses": 7.1,
-   "dette2032Promesses": 134.1,
+   "dette2032": 135.7,
+   "deficit2032Promesses": 7.2,
+   "dette2032Promesses": 134.2,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -4213,22 +4258,22 @@
     {
      "annee": 2029,
      "deficitPct": 6.8,
-     "dettePct": 126.5
+     "dettePct": 126.6
     },
     {
      "annee": 2030,
      "deficitPct": 7,
-     "dettePct": 129.4
+     "dettePct": 129.5
     },
     {
      "annee": 2031,
-     "deficitPct": 7.2,
-     "dettePct": 132.4
+     "deficitPct": 7.3,
+     "dettePct": 132.5
     },
     {
      "annee": 2032,
      "deficitPct": 7.5,
-     "dettePct": 135.6
+     "dettePct": 135.7
     }
    ],
    "effets2032": {
@@ -4800,6 +4845,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Il juge « inacceptable » l'attaque américaine contre Cuba, tout en qualifiant la dictature castriste de « détestable », et y voit la preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».",
+       "source": {
+        "t": "Frappe « unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba — LCP, 28 décembre 2026",
+        "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-08-25",
        "fait": "Dans sa lettre de candidature, il écrit que « les valets de Trump et de Poutine sont aux portes du pouvoir ».",
        "source": {
@@ -4927,9 +4981,9 @@
     "detaille": null
    },
    "deficit2032": 7.1,
-   "dette2032": 134.2,
+   "dette2032": 134.3,
    "deficit2032Promesses": 7.1,
-   "dette2032Promesses": 134.2,
+   "dette2032Promesses": 134.3,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -4956,22 +5010,22 @@
     {
      "annee": 2029,
      "deficitPct": 6.5,
-     "dettePct": 126.2
+     "dettePct": 126.3
     },
     {
      "annee": 2030,
      "deficitPct": 6.7,
-     "dettePct": 128.8
+     "dettePct": 128.9
     },
     {
      "annee": 2031,
      "deficitPct": 6.9,
-     "dettePct": 131.4
+     "dettePct": 131.6
     },
     {
      "annee": 2032,
      "deficitPct": 7.1,
-     "dettePct": 134.2
+     "dettePct": 134.3
     }
    ],
    "effets2032": {
@@ -5257,9 +5311,9 @@
     "detaille": 2.5
    },
    "deficit2032": 6.6,
-   "dette2032": 133.5,
+   "dette2032": 133.7,
    "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 133.4,
+   "dette2032Promesses": 133.5,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5280,8 +5334,8 @@
     },
     {
      "annee": 2028,
-     "deficitPct": 6.4,
-     "dettePct": 124.9
+     "deficitPct": 6.5,
+     "dettePct": 125
     },
     {
      "annee": 2029,
@@ -5290,18 +5344,18 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.4,
-     "dettePct": 129.2
+     "deficitPct": 6.5,
+     "dettePct": 129.3
     },
     {
      "annee": 2031,
      "deficitPct": 6.5,
-     "dettePct": 131.3
+     "dettePct": 131.4
     },
     {
      "annee": 2032,
      "deficitPct": 6.6,
-     "dettePct": 133.5
+     "dettePct": 133.7
     }
    ],
    "effets2032": {
@@ -5330,7 +5384,7 @@
      "centre": -0.05,
      "fourchette": [
       -0.19,
-      -0.04
+      -0.05
      ]
     }
    },
@@ -5872,6 +5926,15 @@
      ],
      "usa": [
       {
+       "date": "2026-12-28",
+       "fait": "Dans un communiqué sur les frappes à Cuba, il estime qu'« en l'absence de menace imminente établie », cette remise en cause des règles internationales risque d'encourager « les velléités chinoises à l'égard de Taïwan » et de servir le régime de Vladimir Poutine.",
+       "source": {
+        "t": "« Il est urgent que la France et ses alliés européens se désolidarisent » : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle — franceinfo, 28 décembre 2026",
+        "u": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+        "d": "2026-12-28"
+       }
+      },
+      {
        "date": "2026-07-03",
        "fait": "Au meeting de Saint-Raphaël, David Lisnard dénonce « la soumission numérique qui fait de la France et de l'Europe une colonie numérique de la Chine et des États-Unis ».",
        "source": {
@@ -5975,10 +6038,10 @@
     "revendique": 280,
     "detaille": 90
    },
-   "deficit2032": 6.4,
-   "dette2032": 132.8,
-   "deficit2032Promesses": 5.2,
-   "dette2032Promesses": 128.3,
+   "deficit2032": 6.5,
+   "dette2032": 132.9,
+   "deficit2032Promesses": 5.3,
+   "dette2032Promesses": 128.4,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -5995,7 +6058,7 @@
     {
      "annee": 2027,
      "deficitPct": 6.4,
-     "dettePct": 122.1
+     "dettePct": 122.2
     },
     {
      "annee": 2028,
@@ -6010,17 +6073,17 @@
     {
      "annee": 2030,
      "deficitPct": 6.3,
-     "dettePct": 128.6
+     "dettePct": 128.7
     },
     {
      "annee": 2031,
      "deficitPct": 6.4,
-     "dettePct": 130.7
+     "dettePct": 130.8
     },
     {
      "annee": 2032,
-     "deficitPct": 6.4,
-     "dettePct": 132.8
+     "deficitPct": 6.5,
+     "dettePct": 132.9
     }
    ],
    "effets2032": {
@@ -6575,7 +6638,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {
