@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -279,7 +279,7 @@
       "candidat": "Bruno Retailleau",
       "avatar": "h",
       "couleur": "#2E6FB7",
-      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
+      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -377,6 +377,10 @@
         {
           "t": "François-Xavier Bellamy, invité politique — Sud Radio, 18 décembre 2026",
           "u": "https://www.sudradio.fr/linvite-politique/francois-xavier-bellamy-retailleau-et-lisnard-ne-seront-pas-candidats-lun-contre-lautre-au-premier-tour-de-la-presidentielle"
+        },
+        {
+          "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
         }
       ]
     },
@@ -476,7 +480,7 @@
       "candidat": "Édouard Philippe",
       "avatar": "h",
       "couleur": "#4FB0C6",
-      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -563,6 +567,10 @@
         {
           "t": "Dans « Les Dossiers » de Gaspard G, Édouard Philippe assure qu'il « prendra ses responsabilités » — TF1 Info, 24 décembre 2026",
           "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html"
+        },
+        {
+          "t": "Présidentielle 2027, page d'actualité : le débat de la droite et du centre « au point mort » — Le Parisien, 29 décembre 2026",
+          "u": "https://www.leparisien.fr/elections/presidentielle/"
         }
       ]
     },
@@ -573,7 +581,7 @@
       "candidat": "Raphaël Glucksmann",
       "avatar": "h",
       "couleur": "#E4557A",
-      "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
+      "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026) ; son équipe dit avoir « enregistré 1 000 intentions de parrainage », le double du minimum requis (franceinfo, 29 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel",
@@ -634,6 +642,10 @@
         {
           "t": "Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann — LCP, 22 décembre 2026",
           "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
+        },
+        {
+          "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
         }
       ]
     },
@@ -858,9 +870,9 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-29",
-        "deficit2032": 7.11,
-        "dette2032": 134.3,
+        "date": "2026-12-30",
+        "deficit2032": 7.15,
+        "dette2032": 134.5,
         "economies": 0.1,
         "recettes": 21.6,
         "depenses": 4.2,

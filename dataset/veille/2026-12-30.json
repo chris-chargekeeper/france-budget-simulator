@@ -1,0 +1,177 @@
+{
+  "patch": {
+    "_comment": "Relève du 30 décembre 2026 (matin). TEC 10 et écart avec le Bund au 29 décembre ; Marine Le Pen contre la taxe émeutes ; Aleksandar Nikolic (franceinfo) et Guillaume Kasbarian (RTL) ; parrainages. Aucun nouveau sondage de premier tour (dernière notice : 10446). Décision du Conseil constitutionnel sur les budgets 2027 attendue dans la journée.",
+    "releve": "2026-12-30",
+    "annonces": [
+      {
+        "date": "2026-12-29",
+        "parti": "rn",
+        "qui": "Marine Le Pen",
+        "fonction": "Candidate du Rassemblement national à l'élection présidentielle",
+        "media": "Vidéo publiée sur X, rapportée par Capital",
+        "quoi": "Promet de revenir sur la « taxe émeutes » de 0,8 % sur la part dommages des primes d'assurance, qui s'applique au 1er janvier 2027, et de faire payer les auteurs des dégâts ; elle n'énonce aucun coût (Capital évoque un rendement d'environ 400 M€ par an).",
+        "verbatim": "ils cassent. Vous payez. Ils recommencent !",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.capital.fr/economie-politique/ils-cassent-vous-payez-ils-recommencent-marine-le-pen-promet-de-revenir-sur-la-taxe-emeutes-de-vos-assurances-1532950",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Ni la recette perdue ni son remplacement pour indemniser les victimes ne sont chiffrés par la candidate."
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "rn",
+        "qui": "Aleksandar Nikolic",
+        "fonction": "Député européen, porte-parole du Rassemblement national",
+        "media": "8h30 franceinfo (écouté et résumé par PolitiqueMatin)",
+        "quoi": "Fait de la baisse de la TVA sur l'énergie la première mesure de Marine Le Pen si elle est élue ; avance un gain de plus de 300 € par an pour un ménage rural faisant deux pleins par mois, sans séparer carburant, fioul et électricité ; aucun coût budgétaire.",
+        "verbatim": null,
+        "mesure": "tvaener",
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.politiquematin.fr/aleksandar-nikolic-franceinfo-tva-energie-29-decembre-2026",
+        "verifie": true,
+        "contredit": "non",
+        "ecart": null
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "ne",
+        "qui": "Guillaume Kasbarian",
+        "fonction": "Député d'Eure-et-Loir, ancien ministre, soutien de David Lisnard",
+        "media": "RTL, l'invité de 7 h 40",
+        "quoi": "Détaille la réforme des retraites de David Lisnard : 3 % des cotisations existantes seraient transférés vers la capitalisation, et l'équilibre du système actuel passerait « probablement » par un allongement de la durée de travail ; aucun montant en euros.",
+        "verbatim": "3% des cotisations existantes qui permettent d'alimenter ce système par capitalisation libre",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.rtl.fr/actu/politique/trois-etages-de-retraites-l-ancien-ministre-macroniste-guillaume-kasbarian-soutien-de-david-lisnard-defend-sur-rtl-leur-projet-de-reforme-pour-2027-7900711431",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Début décembre, Hervé Novelli, coordinateur du projet de David Lisnard, situait la part de capitalisation « autour de 15 %, 20 % » des cotisations (franceinfo, rappelé par Capital le 29 décembre). Le financement des pensions en cours pendant la transition n'est pas précisé."
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "ne",
+        "qui": "Guillaume Kasbarian",
+        "fonction": "Député d'Eure-et-Loir, ancien ministre, soutien de David Lisnard",
+        "media": "RTL, l'invité de 7 h 40",
+        "quoi": "Évoque, parmi les pistes d'équilibrage du système de retraites, une « non-revalorisation systématique de toutes les retraites » ; aucun montant.",
+        "verbatim": "la question de la désindexation, en tout cas de la non-revalorisation systématique de toutes les retraites qui, elles aussi, pèsent sur les finances publiques",
+        "mesure": "indexation",
+        "montant": null,
+        "type": "economie",
+        "source": "https://www.rtl.fr/actu/politique/trois-etages-de-retraites-l-ancien-ministre-macroniste-guillaume-kasbarian-soutien-de-david-lisnard-defend-sur-rtl-leur-projet-de-reforme-pour-2027-7900711431",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "David Lisnard limitait le 10 décembre la désindexation, « partielle et provisoire », aux retraites de plus de 2 200 euros ; son soutien parle ici de toutes les retraites."
+      }
+    ],
+    "partis": {
+      "ps": {
+        "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026) ; son équipe dit avoir « enregistré 1 000 intentions de parrainage », le double du minimum requis (franceinfo, 29 décembre 2026)",
+        "source": {
+          "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+        }
+      },
+      "lr": {
+        "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
+        "source": {
+          "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
+          "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+        }
+      },
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+        "source": {
+          "t": "Présidentielle 2027, page d'actualité : le débat de la droite et du centre « au point mort » — Le Parisien, 29 décembre 2026",
+          "u": "https://www.leparisien.fr/elections/presidentielle/"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.76,
+        "date": "2026-12-29",
+        "detail": "TEC 10 de la Banque de France à 4,757 % le 29 décembre (4,711 % le 28, 4,656 % le 23, 4,607 % le 22).",
+        "source": {
+          "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 143.7,
+        "date": "2026-12-29",
+        "detail": "OAT 10 ans 4,76 %, Bund 3,32 % : écart de 143,7 pb le 29 décembre, en baisse de 0,4 pb sur la séance (144,1 pb le 28).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT/Bund",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-30",
+    "applique": "2026-12-30",
+    "ajouts": [
+      {
+        "date": "2026-12-29",
+        "parti": "rn",
+        "quoi": "Promet de revenir sur la « taxe émeutes » de 0,8 % sur la part dommages des primes d'assurance, qui s'applique au 1er janvier 2027, et de faire payer les auteurs des dégâts ; elle n'énonce aucun coût (Capital évoque un rendement d'environ 400 M€ par an).",
+        "source": "https://www.capital.fr/economie-politique/ils-cassent-vous-payez-ils-recommencent-marine-le-pen-promet-de-revenir-sur-la-taxe-emeutes-de-vos-assurances-1532950"
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "rn",
+        "quoi": "Fait de la baisse de la TVA sur l'énergie la première mesure de Marine Le Pen si elle est élue ; avance un gain de plus de 300 € par an pour un ménage rural faisant deux pleins par mois, sans séparer carburant, fioul et électricité ; aucun coût budgétaire.",
+        "source": "https://www.politiquematin.fr/aleksandar-nikolic-franceinfo-tva-energie-29-decembre-2026"
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "ne",
+        "quoi": "Détaille la réforme des retraites de David Lisnard : 3 % des cotisations existantes seraient transférés vers la capitalisation, et l'équilibre du système actuel passerait « probablement » par un allongement de la durée de travail ; aucun montant en euros.",
+        "source": "https://www.rtl.fr/actu/politique/trois-etages-de-retraites-l-ancien-ministre-macroniste-guillaume-kasbarian-soutien-de-david-lisnard-defend-sur-rtl-leur-projet-de-reforme-pour-2027-7900711431"
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "ne",
+        "quoi": "Évoque, parmi les pistes d'équilibrage du système de retraites, une « non-revalorisation systématique de toutes les retraites » ; aucun montant.",
+        "source": "https://www.rtl.fr/actu/politique/trois-etages-de-retraites-l-ancien-ministre-macroniste-guillaume-kasbarian-soutien-de-david-lisnard-defend-sur-rtl-leur-projet-de-reforme-pour-2027-7900711431"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ps.statutCandidature",
+        "avant": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
+        "apres": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026) ; son équipe dit avoir « enregistré 1 000 intentions de parrainage », le double du minimum requis (franceinfo, 29 décembre 2026)",
+        "source": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+      },
+      {
+        "quoi": "parties.lr.statutCandidature",
+        "avant": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
+        "apres": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
+        "source": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+      },
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+        "source": "https://www.leparisien.fr/elections/presidentielle/"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.71,
+        "apres": 4.76,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 144.1,
+        "apres": 143.7,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}

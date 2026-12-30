@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-29",
+ "citation": "quipaie2027.fr, données au 2026-12-30",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,13 +19,13 @@
   "croissance": 1,
   "inflation": 2.4,
   "derive": 0.7,
-  "tauxMarche": 4.71,
+  "tauxMarche": 4.76,
   "multiplicateur": 0.9,
   "erosion": 25
  },
  "siRienNeChange": {
-  "deficit2032": 7.4,
-  "dette2032": 136,
+  "deficit2032": 7.5,
+  "dette2032": 136.1,
   "trajectoire": [
    {
     "annee": 2025,
@@ -49,23 +49,23 @@
    },
    {
     "annee": 2029,
-    "deficitPct": 6.8,
-    "dettePct": 127.1
+    "deficitPct": 6.9,
+    "dettePct": 127.2
    },
    {
     "annee": 2030,
-    "deficitPct": 7,
-    "dettePct": 130
+    "deficitPct": 7.1,
+    "dettePct": 130.1
    },
    {
     "annee": 2031,
-    "deficitPct": 7.2,
-    "dettePct": 132.9
+    "deficitPct": 7.3,
+    "dettePct": 133
    },
    {
     "annee": 2032,
-    "deficitPct": 7.4,
-    "dettePct": 136
+    "deficitPct": 7.5,
+    "dettePct": 136.1
    }
   ]
  },
@@ -84,10 +84,10 @@
     "revendique": 140,
     "detaille": 82.4
    },
-   "deficit2032": 7.3,
-   "dette2032": 135.6,
-   "deficit2032Promesses": 6,
-   "dette2032Promesses": 130.6,
+   "deficit2032": 7.4,
+   "dette2032": 135.8,
+   "deficit2032Promesses": 6.1,
+   "dette2032Promesses": 130.8,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -113,30 +113,30 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.7,
-     "dettePct": 127.3
+     "deficitPct": 6.8,
+     "dettePct": 127.4
     },
     {
      "annee": 2030,
      "deficitPct": 6.9,
-     "dettePct": 129.9
+     "dettePct": 130
     },
     {
      "annee": 2031,
-     "deficitPct": 7.1,
-     "dettePct": 132.6
+     "deficitPct": 7.2,
+     "dettePct": 132.7
     },
     {
      "annee": 2032,
-     "deficitPct": 7.3,
-     "dettePct": 135.6
+     "deficitPct": 7.4,
+     "dettePct": 135.8
     }
    ],
    "effets2032": {
     "pibPct": {
      "centre": -1.11,
      "fourchette": [
-      -1.26,
+      -1.27,
       -0.78
      ]
     },
@@ -910,9 +910,9 @@
     "detaille": 106.4
    },
    "deficit2032": 9.8,
-   "dette2032": 144.1,
-   "deficit2032Promesses": 8.2,
-   "dette2032Promesses": 138,
+   "dette2032": 144.3,
+   "deficit2032Promesses": 8.3,
+   "dette2032Promesses": 138.2,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
    "trajectoire": [
@@ -929,7 +929,7 @@
     {
      "annee": 2027,
      "deficitPct": 6.9,
-     "dettePct": 120.8
+     "dettePct": 120.9
     },
     {
      "annee": 2028,
@@ -939,22 +939,22 @@
     {
      "annee": 2029,
      "deficitPct": 8.3,
-     "dettePct": 128.3
+     "dettePct": 128.4
     },
     {
      "annee": 2030,
-     "deficitPct": 8.8,
-     "dettePct": 133.4
+     "deficitPct": 8.9,
+     "dettePct": 133.5
     },
     {
      "annee": 2031,
-     "deficitPct": 9.3,
-     "dettePct": 138.7
+     "deficitPct": 9.4,
+     "dettePct": 138.8
     },
     {
      "annee": 2032,
      "deficitPct": 9.8,
-     "dettePct": 144.1
+     "dettePct": 144.3
     }
    ],
    "effets2032": {
@@ -2041,7 +2041,7 @@
    "parti": "Les Républicains",
    "sigle": "LR",
    "horsCourse": false,
-   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026)",
+   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -2050,9 +2050,9 @@
     "detaille": 133.5
    },
    "deficit2032": 6.7,
-   "dette2032": 133.9,
+   "dette2032": 134.1,
    "deficit2032Promesses": 5.7,
-   "dette2032Promesses": 130.5,
+   "dette2032Promesses": 130.7,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2068,7 +2068,7 @@
     },
     {
      "annee": 2027,
-     "deficitPct": 6.5,
+     "deficitPct": 6.6,
      "dettePct": 122.2
     },
     {
@@ -2083,18 +2083,18 @@
     },
     {
      "annee": 2030,
-     "deficitPct": 6.5,
+     "deficitPct": 6.6,
      "dettePct": 129.4
     },
     {
      "annee": 2031,
      "deficitPct": 6.6,
-     "dettePct": 131.6
+     "dettePct": 131.8
     },
     {
      "annee": 2032,
      "deficitPct": 6.7,
-     "dettePct": 133.9
+     "dettePct": 134.1
     }
    ],
    "effets2032": {
@@ -2362,6 +2362,10 @@
     {
      "t": "François-Xavier Bellamy, invité politique — Sud Radio, 18 décembre 2026",
      "u": "https://www.sudradio.fr/linvite-politique/francois-xavier-bellamy-retailleau-et-lisnard-ne-seront-pas-candidats-lun-contre-lautre-au-premier-tour-de-la-presidentielle"
+    },
+    {
+     "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-bruno-retailleau.html",
@@ -2762,10 +2766,10 @@
     "revendique": 150,
     "detaille": 27
    },
-   "deficit2032": 6.7,
-   "dette2032": 133.1,
-   "deficit2032Promesses": 6.4,
-   "dette2032Promesses": 131.9,
+   "deficit2032": 6.8,
+   "dette2032": 133.3,
+   "deficit2032Promesses": 6.5,
+   "dette2032Promesses": 132,
    "effetNet2032": 24,
    "effetNet2032Promesses": 33,
    "trajectoire": [
@@ -2792,22 +2796,22 @@
     {
      "annee": 2029,
      "deficitPct": 6.3,
-     "dettePct": 126.4
+     "dettePct": 126.5
     },
     {
      "annee": 2030,
-     "deficitPct": 6.4,
+     "deficitPct": 6.5,
      "dettePct": 128.6
     },
     {
      "annee": 2031,
      "deficitPct": 6.6,
-     "dettePct": 130.8
+     "dettePct": 130.9
     },
     {
      "annee": 2032,
-     "deficitPct": 6.7,
-     "dettePct": 133.1
+     "deficitPct": 6.8,
+     "dettePct": 133.3
     }
    ],
    "effets2032": {
@@ -3466,7 +3470,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais sera au débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -3475,9 +3479,9 @@
     "detaille": null
    },
    "deficit2032": 7.3,
-   "dette2032": 137.1,
+   "dette2032": 137.2,
    "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 134.3,
+   "dette2032Promesses": 134.5,
    "effetNet2032": 11,
    "effetNet2032Promesses": 36,
    "trajectoire": [
@@ -3509,17 +3513,17 @@
     {
      "annee": 2030,
      "deficitPct": 7.1,
-     "dettePct": 131.6
+     "dettePct": 131.7
     },
     {
      "annee": 2031,
      "deficitPct": 7.2,
-     "dettePct": 134.3
+     "dettePct": 134.4
     },
     {
      "annee": 2032,
      "deficitPct": 7.3,
-     "dettePct": 137.1
+     "dettePct": 137.2
     }
    ],
    "effets2032": {
@@ -3824,6 +3828,10 @@
     {
      "t": "Dans « Les Dossiers » de Gaspard G, Édouard Philippe assure qu'il « prendra ses responsabilités » — TF1 Info, 24 décembre 2026",
      "u": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html"
+    },
+    {
+     "t": "Présidentielle 2027, page d'actualité : le débat de la droite et du centre « au point mort » — Le Parisien, 29 décembre 2026",
+     "u": "https://www.leparisien.fr/elections/presidentielle/"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
@@ -4220,7 +4228,7 @@
    "parti": "Parti socialiste / Place publique",
    "sigle": "PS",
    "horsCourse": false,
-   "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026)",
+   "statutCandidature": "Investi : vainqueur de la primaire PS – Place publique – GRS dès le premier tour (66 %, 11 octobre 2026) ; présentera son programme présidentiel lors de son deuxième meeting, le 31 janvier 2027 à Toulouse (annonce de son équipe, 9 décembre 2026) ; soutenu par l'ancien Premier ministre Bernard Cazeneuve, qui se dit « en soutien, en aide » sans parler de « ralliement » (conférence de presse commune, 18 décembre 2026) ; rallié par Amine Kessaci, qui quitte Les Écologistes dont il était porte-parole (LCP, 22 décembre 2026) ; son équipe dit avoir « enregistré 1 000 intentions de parrainage », le double du minimum requis (franceinfo, 29 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Contre-budget 2027 publié (39,5 Md€ de recettes), pas de chiffrage présidentiel",
@@ -4229,9 +4237,9 @@
     "detaille": null
    },
    "deficit2032": 7.5,
-   "dette2032": 135.7,
+   "dette2032": 135.9,
    "deficit2032Promesses": 7.2,
-   "dette2032Promesses": 134.2,
+   "dette2032Promesses": 134.4,
    "effetNet2032": -4.6,
    "effetNet2032Promesses": 5.3,
    "trajectoire": [
@@ -4253,27 +4261,27 @@
     {
      "annee": 2028,
      "deficitPct": 6.5,
-     "dettePct": 124
+     "dettePct": 124.1
     },
     {
      "annee": 2029,
      "deficitPct": 6.8,
-     "dettePct": 126.6
+     "dettePct": 126.7
     },
     {
      "annee": 2030,
-     "deficitPct": 7,
-     "dettePct": 129.5
+     "deficitPct": 7.1,
+     "dettePct": 129.6
     },
     {
      "annee": 2031,
      "deficitPct": 7.3,
-     "dettePct": 132.5
+     "dettePct": 132.6
     },
     {
      "annee": 2032,
      "deficitPct": 7.5,
-     "dettePct": 135.7
+     "dettePct": 135.9
     }
    ],
    "effets2032": {
@@ -4497,6 +4505,10 @@
     {
      "t": "Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann — LCP, 22 décembre 2026",
      "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael"
+    },
+    {
+     "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
+     "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-raphael-glucksmann.html",
@@ -4981,9 +4993,9 @@
     "detaille": null
    },
    "deficit2032": 7.1,
-   "dette2032": 134.3,
+   "dette2032": 134.5,
    "deficit2032Promesses": 7.1,
-   "dette2032Promesses": 134.3,
+   "dette2032Promesses": 134.5,
    "effetNet2032": 9.4,
    "effetNet2032Promesses": 9.4,
    "trajectoire": [
@@ -5000,7 +5012,7 @@
     {
      "annee": 2027,
      "deficitPct": 6.3,
-     "dettePct": 121.9
+     "dettePct": 122
     },
     {
      "annee": 2028,
@@ -5009,23 +5021,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.5,
-     "dettePct": 126.3
+     "deficitPct": 6.6,
+     "dettePct": 126.4
     },
     {
      "annee": 2030,
-     "deficitPct": 6.7,
-     "dettePct": 128.9
+     "deficitPct": 6.8,
+     "dettePct": 129
     },
     {
      "annee": 2031,
-     "deficitPct": 6.9,
-     "dettePct": 131.6
+     "deficitPct": 7,
+     "dettePct": 131.7
     },
     {
      "annee": 2032,
      "deficitPct": 7.1,
-     "dettePct": 134.3
+     "dettePct": 134.5
     }
    ],
    "effets2032": {
@@ -5310,10 +5322,10 @@
     "revendique": 200,
     "detaille": 2.5
    },
-   "deficit2032": 6.6,
-   "dette2032": 133.7,
+   "deficit2032": 6.7,
+   "dette2032": 133.8,
    "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 133.5,
+   "dette2032Promesses": 133.7,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5330,7 +5342,7 @@
     {
      "annee": 2027,
      "deficitPct": 6.6,
-     "dettePct": 122.3
+     "dettePct": 122.4
     },
     {
      "annee": 2028,
@@ -5339,23 +5351,23 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.4,
-     "dettePct": 127.2
+     "deficitPct": 6.5,
+     "dettePct": 127.3
     },
     {
      "annee": 2030,
      "deficitPct": 6.5,
-     "dettePct": 129.3
+     "dettePct": 129.4
     },
     {
      "annee": 2031,
-     "deficitPct": 6.5,
-     "dettePct": 131.4
+     "deficitPct": 6.6,
+     "dettePct": 131.6
     },
     {
      "annee": 2032,
-     "deficitPct": 6.6,
-     "dettePct": 133.7
+     "deficitPct": 6.7,
+     "dettePct": 133.8
     }
    ],
    "effets2032": {
@@ -5383,7 +5395,7 @@
     "tauxEtatPts": {
      "centre": -0.05,
      "fourchette": [
-      -0.19,
+      -0.2,
       -0.05
      ]
     }
@@ -6039,9 +6051,9 @@
     "detaille": 90
    },
    "deficit2032": 6.5,
-   "dette2032": 132.9,
+   "dette2032": 133.1,
    "deficit2032Promesses": 5.3,
-   "dette2032Promesses": 128.4,
+   "dette2032Promesses": 128.6,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6063,27 +6075,27 @@
     {
      "annee": 2028,
      "deficitPct": 6.3,
-     "dettePct": 124.3
+     "dettePct": 124.4
     },
     {
      "annee": 2029,
      "deficitPct": 6.3,
-     "dettePct": 126.6
+     "dettePct": 126.7
     },
     {
      "annee": 2030,
-     "deficitPct": 6.3,
-     "dettePct": 128.7
+     "deficitPct": 6.4,
+     "dettePct": 128.8
     },
     {
      "annee": 2031,
      "deficitPct": 6.4,
-     "dettePct": 130.8
+     "dettePct": 130.9
     },
     {
      "annee": 2032,
      "deficitPct": 6.5,
-     "dettePct": 132.9
+     "dettePct": 133.1
     }
    ],
    "effets2032": {
