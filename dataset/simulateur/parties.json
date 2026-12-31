@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -279,7 +279,7 @@
       "candidat": "Bruno Retailleau",
       "avatar": "h",
       "couleur": "#2E6FB7",
-      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
+      "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026) ; son porte-parole Pierre-Henri Dumont assure que son camp fera « en sorte de ne pas diviser la droite » si David Lisnard reste devant après la confrontation des programmes, sans fixer de date (franceinfo, 30 décembre 2026)",
       "statut": "partiel",
       "annonce": {
         "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -381,6 +381,10 @@
         {
           "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
           "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+        },
+        {
+          "t": "Pierre-Henri Dumont : Bruno Retailleau et David Lisnard ne s'affronteront pas en 2027 — PolitiqueMatin, d'après franceinfo, 30 décembre 2026",
+          "u": "https://www.politiquematin.fr/pierre-henri-dumont-franceinfo-retailleau-lisnard-30-decembre-2026"
         }
       ]
     },
@@ -391,7 +395,7 @@
       "candidat": "Gabriel Attal",
       "avatar": "h",
       "couleur": "#D9A227",
-      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026)",
+      "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026) ; « il y aura un bulletin Gabriel Attal » au premier tour, assure sa porte-parole Prisca Thevenot (30 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "150 Md€ d'économies sur le quinquennat",
@@ -470,6 +474,10 @@
         {
           "t": "Gabriel Attal, à l'heure du choix : « J'ai toutes les raisons de me battre jusqu'au bout pour notre projet » — Le Figaro, 14 décembre 2026",
           "u": "https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214"
+        },
+        {
+          "t": "« Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot — Le Parisien, 30 décembre 2026",
+          "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php"
         }
       ]
     },
@@ -480,7 +488,7 @@
       "candidat": "Édouard Philippe",
       "avatar": "h",
       "couleur": "#4FB0C6",
-      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+      "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026) ; meeting à Arras le 24 janvier 2027 et seconde partie de son programme attendue en début d'année (Le Parisien, 30 décembre 2026)",
       "statut": "reconstitution",
       "annonce": {
         "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -571,6 +579,10 @@
         {
           "t": "Présidentielle 2027, page d'actualité : le débat de la droite et du centre « au point mort » — Le Parisien, 29 décembre 2026",
           "u": "https://www.leparisien.fr/elections/presidentielle/"
+        },
+        {
+          "t": "« Janvier, c'est le money time » d'Édouard Philippe — Le Parisien, 30 décembre 2026",
+          "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php"
         }
       ]
     },
@@ -870,8 +882,8 @@
         }
       ],
       "calcul": {
-        "date": "2026-12-30",
-        "deficit2032": 7.15,
+        "date": "2026-12-31",
+        "deficit2032": 7.14,
         "dette2032": 134.5,
         "economies": 0.1,
         "recettes": 21.6,

@@ -1,0 +1,164 @@
+{
+  "patch": {
+    "_comment": "Relève du 31 décembre 2026 (matin). TEC 10 et écart avec le Bund au 30 décembre ; décision n° 2026-919 DC du Conseil constitutionnel ; Dumont (BFMTV, franceinfo), Kasbarian (BFMTV), Guetté (X, Le Parisien). Aucun nouveau sondage de premier tour (dernière notice : 10447, personnalités préférées Ifop).",
+    "releve": "2026-12-31",
+    "annonces": [
+      {
+        "date": "2026-12-30",
+        "parti": "lr",
+        "qui": "Pierre-Henri Dumont",
+        "fonction": "Maire de Marck, porte-parole de Bruno Retailleau",
+        "media": "BFMTV (écouté et résumé par PolitiqueMatin)",
+        "quoi": "Promet aux ménages une économie de deux à trois mensualités d'électricité par an en accélérant les réacteurs EPR2, en arrêtant les subventions massives aux énergies renouvelables et en supprimant les certificats d'économies d'énergie ; aucun montant pour les finances publiques.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.politiquematin.fr/pierre-henri-dumont-bfmtv-electricite-retailleau-30-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Ni la part de chaque mesure dans le gain promis, ni son échéance, ni le remplacement des aides à la rénovation que financent les certificats ne sont précisés."
+      },
+      {
+        "date": "2026-12-30",
+        "parti": "ne",
+        "qui": "Guillaume Kasbarian",
+        "fonction": "Député d'Eure-et-Loir, ancien ministre, soutien de David Lisnard",
+        "media": "BFMTV, « 100 % Mabrouk » (écouté et résumé par PolitiqueMatin)",
+        "quoi": "Précise que le « crédit éducation » de David Lisnard serait versé à l'établissement choisi par les parents, selon ses effectifs, et non aux familles ; aucun montant.",
+        "verbatim": null,
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://www.politiquematin.fr/guillaume-kasbarian-bfmtv-credit-education-david-lisnard-30-decembre-2026",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Ni la part du budget des établissements qui dépendrait des effectifs, ni la couverture des frais fixes d'une école qui perdrait des élèves ne sont précisées."
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "lfi",
+        "qui": "Clémence Guetté",
+        "fonction": "Vice-présidente de l'Assemblée nationale, responsable du programme de LFI",
+        "media": "Message sur X, rapporté par Le Parisien",
+        "quoi": "Remet en avant une mesure du programme : remplacer les congés maternité et paternité par un congé d'accueil de l'enfant identique et obligatoire, de 20 semaines pour chaque parent ; aucun coût indiqué.",
+        "verbatim": "nous remplacerons le congé paternité et le congé maternité actuels par un congé d’accueil de l’enfant, identique et obligatoire pour les deux parents, d’une durée de 20 semaines par parent",
+        "mesure": null,
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-souhaite-remplacer-les-conges-maternite-et-paternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-30-12-2026-P2EALXFBF5HNLNWUZFXCHT77JU.php",
+        "verifie": true,
+        "contredit": "non",
+        "ecart": null
+      }
+    ],
+    "partis": {
+      "lr": {
+        "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026) ; son porte-parole Pierre-Henri Dumont assure que son camp fera « en sorte de ne pas diviser la droite » si David Lisnard reste devant après la confrontation des programmes, sans fixer de date (franceinfo, 30 décembre 2026)",
+        "source": {
+          "t": "Pierre-Henri Dumont : Bruno Retailleau et David Lisnard ne s'affronteront pas en 2027 — PolitiqueMatin, d'après franceinfo, 30 décembre 2026",
+          "u": "https://www.politiquematin.fr/pierre-henri-dumont-franceinfo-retailleau-lisnard-30-decembre-2026"
+        }
+      },
+      "ren": {
+        "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026) ; « il y aura un bulletin Gabriel Attal » au premier tour, assure sa porte-parole Prisca Thevenot (30 décembre 2026)",
+        "source": {
+          "t": "« Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot — Le Parisien, 30 décembre 2026",
+          "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php"
+        }
+      },
+      "hor": {
+        "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026) ; meeting à Arras le 24 janvier 2027 et seconde partie de son programme attendue en début d'année (Le Parisien, 30 décembre 2026)",
+        "source": {
+          "t": "« Janvier, c'est le money time » d'Édouard Philippe — Le Parisien, 30 décembre 2026",
+          "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php"
+        }
+      }
+    },
+    "contexte": {
+      "oat10": {
+        "valeur": 4.75,
+        "date": "2026-12-30",
+        "detail": "TEC 10 de la Banque de France à 4,751 % le 30 décembre (4,757 % le 29, 4,711 % le 28, 4,656 % le 23).",
+        "source": {
+          "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        }
+      },
+      "spread": {
+        "valeur": 145.1,
+        "date": "2026-12-30",
+        "detail": "OAT 10 ans 4,75 %, Bund 3,30 % : écart de 145,1 pb le 30 décembre, en hausse de 1,4 pb sur la séance (143,7 pb le 29).",
+        "source": {
+          "t": "Idéal Investisseur — spread OAT/Bund",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        }
+      },
+      "deficit27": {
+        "valeur": 5.0,
+        "date": "2026-12-17",
+        "detail": "Cible du Gouvernement (−158,0 Md€) ; elle « pourrait être atteinte », avec des risques « surtout défavorables », selon le HCFP. Banque de France : 5,4 %, sur la base des projets de loi initiaux (18 décembre). Loi de finances validée pour l'essentiel par le Conseil constitutionnel le 30 décembre, huit dispositions censurées (décision n° 2026-919 DC).",
+        "source": {
+          "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2026-12-31",
+    "applique": "2026-12-31",
+    "ajouts": [
+      {
+        "date": "2026-12-30",
+        "parti": "lr",
+        "quoi": "Promet aux ménages une économie de deux à trois mensualités d'électricité par an en accélérant les réacteurs EPR2, en arrêtant les subventions massives aux énergies renouvelables et en supprimant les certificats d'économies d'énergie ; aucun montant pour les finances publiques.",
+        "source": "https://www.politiquematin.fr/pierre-henri-dumont-bfmtv-electricite-retailleau-30-decembre-2026"
+      },
+      {
+        "date": "2026-12-30",
+        "parti": "ne",
+        "quoi": "Précise que le « crédit éducation » de David Lisnard serait versé à l'établissement choisi par les parents, selon ses effectifs, et non aux familles ; aucun montant.",
+        "source": "https://www.politiquematin.fr/guillaume-kasbarian-bfmtv-credit-education-david-lisnard-30-decembre-2026"
+      },
+      {
+        "date": "2026-12-29",
+        "parti": "lfi",
+        "quoi": "Remet en avant une mesure du programme : remplacer les congés maternité et paternité par un congé d'accueil de l'enfant identique et obligatoire, de 20 semaines pour chaque parent ; aucun coût indiqué.",
+        "source": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-souhaite-remplacer-les-conges-maternite-et-paternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-30-12-2026-P2EALXFBF5HNLNWUZFXCHT77JU.php"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.lr.statutCandidature",
+        "avant": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
+        "apres": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026) ; son porte-parole Pierre-Henri Dumont assure que son camp fera « en sorte de ne pas diviser la droite » si David Lisnard reste devant après la confrontation des programmes, sans fixer de date (franceinfo, 30 décembre 2026)",
+        "source": "https://www.politiquematin.fr/pierre-henri-dumont-franceinfo-retailleau-lisnard-30-decembre-2026"
+      },
+      {
+        "quoi": "parties.ren.statutCandidature",
+        "avant": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026)",
+        "apres": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026) ; « il y aura un bulletin Gabriel Attal » au premier tour, assure sa porte-parole Prisca Thevenot (30 décembre 2026)",
+        "source": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php"
+      },
+      {
+        "quoi": "parties.hor.statutCandidature",
+        "avant": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+        "apres": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026) ; meeting à Arras le 24 janvier 2027 et seconde partie de son programme attendue en début d'année (Le Parisien, 30 décembre 2026)",
+        "source": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php"
+      },
+      {
+        "quoi": "contexte.oat10",
+        "avant": 4.76,
+        "apres": 4.75,
+        "source": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+      },
+      {
+        "quoi": "contexte.spread",
+        "avant": 143.7,
+        "apres": 145.1,
+        "source": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+      }
+    ]
+  }
+}

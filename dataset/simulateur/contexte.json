@@ -1,6 +1,6 @@
 {
   "_comment": "Contexte macroéconomique et financier, tenu à jour par la veille quotidienne. Chaque indicateur porte une valeur, une date et une source. `hypothese` (réglé à la main) relie un indicateur à une hypothèse du simulateur, qui remplace alors la valeur par défaut : rmkt (taux d'emprunt à 10 ans), g (croissance en volume), infl (inflation). `bornes` (réglé à la main) refuse une valeur invraisemblable. L'ancienne valeur part dans `historique` : rien ne s'efface.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "avertissement": "Trois valeurs nourrissent le calcul : le taux à 10 ans remplace l'hypothèse de taux de marché, la croissance et l'inflation prévues pour 2027 sont prolongées jusqu'en 2032. Elles restent réglables en mode avancé.",
   "indicateurs": [
     {
@@ -9,6 +9,11 @@
       "unite": "%",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 4.76,
+          "date": "2026-12-29",
+          "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
+        },
         {
           "valeur": 4.71,
           "date": "2026-12-28",
@@ -170,9 +175,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 4.76,
-      "date": "2026-12-29",
-      "detail": "TEC 10 de la Banque de France à 4,757 % le 29 décembre (4,711 % le 28, 4,656 % le 23, 4,607 % le 22).",
+      "valeur": 4.75,
+      "date": "2026-12-30",
+      "detail": "TEC 10 de la Banque de France à 4,751 % le 30 décembre (4,757 % le 29, 4,711 % le 28, 4,656 % le 23).",
       "source": {
         "t": "Banque de France, Webstat — taux de l'échéance constante 10 ans (TEC 10)",
         "u": "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
@@ -189,6 +194,11 @@
       "unite": "pb",
       "groupe": "marches",
       "historique": [
+        {
+          "valeur": 143.7,
+          "date": "2026-12-29",
+          "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
+        },
         {
           "valeur": 144.1,
           "date": "2026-12-28",
@@ -355,9 +365,9 @@
           "u": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
         }
       ],
-      "valeur": 143.7,
-      "date": "2026-12-29",
-      "detail": "OAT 10 ans 4,76 %, Bund 3,32 % : écart de 143,7 pb le 29 décembre, en baisse de 0,4 pb sur la séance (144,1 pb le 28).",
+      "valeur": 145.1,
+      "date": "2026-12-30",
+      "detail": "OAT 10 ans 4,75 %, Bund 3,30 % : écart de 145,1 pb le 30 décembre, en hausse de 1,4 pb sur la séance (143,7 pb le 29).",
       "source": {
         "t": "Idéal Investisseur — spread OAT/Bund",
         "u": "https://www.ideal-investisseur.fr/marches/macro/spread-oat-bund.html"
@@ -568,7 +578,7 @@
       ],
       "valeur": 5.0,
       "date": "2026-12-17",
-      "detail": "Cible du Gouvernement (−158,0 Md€) ; elle « pourrait être atteinte », avec des risques « surtout défavorables », selon le HCFP. Banque de France : 5,4 %, sur la base des projets de loi initiaux (18 décembre). Lois adoptées le 18 décembre, déférées au Conseil constitutionnel.",
+      "detail": "Cible du Gouvernement (−158,0 Md€) ; elle « pourrait être atteinte », avec des risques « surtout défavorables », selon le HCFP. Banque de France : 5,4 %, sur la base des projets de loi initiaux (18 décembre). Loi de finances validée pour l'essentiel par le Conseil constitutionnel le 30 décembre, huit dispositions censurées (décision n° 2026-919 DC).",
       "source": {
         "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
         "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"

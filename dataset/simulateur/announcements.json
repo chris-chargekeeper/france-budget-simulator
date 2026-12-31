@@ -1,7 +1,39 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-30",
+      "parti": "ne",
+      "qui": "Guillaume Kasbarian",
+      "fonction": "Député d'Eure-et-Loir, ancien ministre, soutien de David Lisnard",
+      "media": "BFMTV, « 100 % Mabrouk » (écouté et résumé par PolitiqueMatin)",
+      "quoi": "Précise que le « crédit éducation » de David Lisnard serait versé à l'établissement choisi par les parents, selon ses effectifs, et non aux familles ; aucun montant.",
+      "verbatim": null,
+      "mesure": null,
+      "montant": null,
+      "type": "contexte",
+      "source": "https://www.politiquematin.fr/guillaume-kasbarian-bfmtv-credit-education-david-lisnard-30-decembre-2026",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Ni la part du budget des établissements qui dépendrait des effectifs, ni la couverture des frais fixes d'une école qui perdrait des élèves ne sont précisées."
+    },
+    {
+      "date": "2026-12-30",
+      "parti": "lr",
+      "qui": "Pierre-Henri Dumont",
+      "fonction": "Maire de Marck, porte-parole de Bruno Retailleau",
+      "media": "BFMTV (écouté et résumé par PolitiqueMatin)",
+      "quoi": "Promet aux ménages une économie de deux à trois mensualités d'électricité par an en accélérant les réacteurs EPR2, en arrêtant les subventions massives aux énergies renouvelables et en supprimant les certificats d'économies d'énergie ; aucun montant pour les finances publiques.",
+      "verbatim": null,
+      "mesure": null,
+      "montant": null,
+      "type": "contexte",
+      "source": "https://www.politiquematin.fr/pierre-henri-dumont-bfmtv-electricite-retailleau-30-decembre-2026",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Ni la part de chaque mesure dans le gain promis, ni son échéance, ni le remplacement des aides à la rénovation que financent les certificats ne sont précisés."
+    },
     {
       "date": "2026-12-29",
       "parti": "rn",
@@ -65,6 +97,22 @@
       "verifie": true,
       "contredit": "annonce",
       "ecart": "David Lisnard limitait le 10 décembre la désindexation, « partielle et provisoire », aux retraites de plus de 2 200 euros ; son soutien parle ici de toutes les retraites."
+    },
+    {
+      "date": "2026-12-29",
+      "parti": "lfi",
+      "qui": "Clémence Guetté",
+      "fonction": "Vice-présidente de l'Assemblée nationale, responsable du programme de LFI",
+      "media": "Message sur X, rapporté par Le Parisien",
+      "quoi": "Remet en avant une mesure du programme : remplacer les congés maternité et paternité par un congé d'accueil de l'enfant identique et obligatoire, de 20 semaines pour chaque parent ; aucun coût indiqué.",
+      "verbatim": "nous remplacerons le congé paternité et le congé maternité actuels par un congé d’accueil de l’enfant, identique et obligatoire pour les deux parents, d’une durée de 20 semaines par parent",
+      "mesure": null,
+      "montant": null,
+      "type": "depense",
+      "source": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-souhaite-remplacer-les-conges-maternite-et-paternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-30-12-2026-P2EALXFBF5HNLNWUZFXCHT77JU.php",
+      "verifie": true,
+      "contredit": "non",
+      "ecart": null
     },
     {
       "date": "2026-12-28",

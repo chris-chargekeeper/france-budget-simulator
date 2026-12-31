@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-30",
+ "citation": "quipaie2027.fr, données au 2026-12-31",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -19,7 +19,7 @@
   "croissance": 1,
   "inflation": 2.4,
   "derive": 0.7,
-  "tauxMarche": 4.76,
+  "tauxMarche": 4.75,
   "multiplicateur": 0.9,
   "erosion": 25
  },
@@ -55,7 +55,7 @@
    {
     "annee": 2030,
     "deficitPct": 7.1,
-    "dettePct": 130.1
+    "dettePct": 130
    },
    {
     "annee": 2031,
@@ -84,10 +84,10 @@
     "revendique": 140,
     "detaille": 82.4
    },
-   "deficit2032": 7.4,
-   "dette2032": 135.8,
+   "deficit2032": 7.3,
+   "dette2032": 135.7,
    "deficit2032Promesses": 6.1,
-   "dette2032Promesses": 130.8,
+   "dette2032Promesses": 130.7,
    "effetNet2032": 3.4,
    "effetNet2032Promesses": 46.8,
    "trajectoire": [
@@ -123,20 +123,20 @@
     },
     {
      "annee": 2031,
-     "deficitPct": 7.2,
+     "deficitPct": 7.1,
      "dettePct": 132.7
     },
     {
      "annee": 2032,
-     "deficitPct": 7.4,
-     "dettePct": 135.8
+     "deficitPct": 7.3,
+     "dettePct": 135.7
     }
    ],
    "effets2032": {
     "pibPct": {
      "centre": -1.11,
      "fourchette": [
-      -1.27,
+      -1.26,
       -0.78
      ]
     },
@@ -910,8 +910,8 @@
     "detaille": 106.4
    },
    "deficit2032": 9.8,
-   "dette2032": 144.3,
-   "deficit2032Promesses": 8.3,
+   "dette2032": 144.2,
+   "deficit2032Promesses": 8.2,
    "dette2032Promesses": 138.2,
    "effetNet2032": -88.8,
    "effetNet2032Promesses": -32,
@@ -939,7 +939,7 @@
     {
      "annee": 2029,
      "deficitPct": 8.3,
-     "dettePct": 128.4
+     "dettePct": 128.3
     },
     {
      "annee": 2030,
@@ -954,7 +954,7 @@
     {
      "annee": 2032,
      "deficitPct": 9.8,
-     "dettePct": 144.3
+     "dettePct": 144.2
     }
    ],
    "effets2032": {
@@ -2041,7 +2041,7 @@
    "parti": "Les Républicains",
    "sigle": "LR",
    "horsCourse": false,
-   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026)",
+   "statutCandidature": "Investi par les militants LR (19 avril 2026) ; a proposé une primaire de la droite et du centre les 31 janvier et 7 février 2027 (10 novembre 2026), qu'il juge désormais « mal parti[e] » ; dit de David Lisnard qu'il est « celui dont je me sens le plus proche » parmi les quatre prétendants de la droite et du centre (LCI, 9 décembre 2026) ; s'abstient au Sénat sur le budget 2027 que son groupe vote (9 décembre 2026) ; à Valence, s'engage à ce qu'il n'y ait « qu'un seul candidat » et se donne « la limite du début d'année : fin janvier - début février » pour en tirer les conséquences (ICI Drôme Ardèche, 17 décembre 2026) ; François-Xavier Bellamy, vice-président de LR, assure que Bruno Retailleau et David Lisnard ne seront « pas candidats l'un contre l'autre au premier tour » (Sud Radio, 18 décembre 2026) ; son entourage revendique plus de 1 000 intentions de parrainage (franceinfo, 29 décembre 2026) ; son porte-parole Pierre-Henri Dumont assure que son camp fera « en sorte de ne pas diviser la droite » si David Lisnard reste devant après la confrontation des programmes, sans fixer de date (franceinfo, 30 décembre 2026)",
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "197 Md€ d'économies par an en 2032, chiffrées poste par poste",
@@ -2052,7 +2052,7 @@
    "deficit2032": 6.7,
    "dette2032": 134.1,
    "deficit2032Promesses": 5.7,
-   "dette2032Promesses": 130.7,
+   "dette2032Promesses": 130.6,
    "effetNet2032": 32,
    "effetNet2032Promesses": 68.5,
    "trajectoire": [
@@ -2089,7 +2089,7 @@
     {
      "annee": 2031,
      "deficitPct": 6.6,
-     "dettePct": 131.8
+     "dettePct": 131.7
     },
     {
      "annee": 2032,
@@ -2366,6 +2366,10 @@
     {
      "t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » — franceinfo, 29 décembre 2026",
      "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html"
+    },
+    {
+     "t": "Pierre-Henri Dumont : Bruno Retailleau et David Lisnard ne s'affronteront pas en 2027 — PolitiqueMatin, d'après franceinfo, 30 décembre 2026",
+     "u": "https://www.politiquematin.fr/pierre-henri-dumont-franceinfo-retailleau-lisnard-30-decembre-2026"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-bruno-retailleau.html",
@@ -2758,7 +2762,7 @@
    "parti": "Renaissance",
    "sigle": "REN",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026)",
+   "statutCandidature": "Candidat déclaré (22 mai 2026) ; présente le 2 décembre 2026 un projet de 74 engagements ; prend acte que la primaire de la droite et du centre n'aura pas lieu, ne se dit plus tenu par l'accord de départage et maintient sa candidature : « je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection » (Le Figaro, 14 décembre 2026) ; « il y aura un bulletin Gabriel Attal » au premier tour, assure sa porte-parole Prisca Thevenot (30 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "150 Md€ d'économies sur le quinquennat",
@@ -3021,6 +3025,10 @@
     {
      "t": "Gabriel Attal, à l'heure du choix : « J'ai toutes les raisons de me battre jusqu'au bout pour notre projet » — Le Figaro, 14 décembre 2026",
      "u": "https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214"
+    },
+    {
+     "t": "« Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot — Le Parisien, 30 décembre 2026",
+     "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-gabriel-attal.html",
@@ -3470,7 +3478,7 @@
    "parti": "Horizons",
    "sigle": "HOR",
    "horsCourse": false,
-   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026)",
+   "statutCandidature": "Candidat déclaré depuis septembre 2024 ; refuse toujours toute primaire mais avait accepté le débat des candidats de la droite et du centre envisagé le 12 janvier 2027 (6 décembre 2026), projet « au point mort » selon Le Parisien (29 décembre 2026) ; répète avoir « vocation » à se présenter « quelle que soit la situation » et situe à « la fin du mois de février » le moment de « tirer des conséquences de qui doit être sur le plateau » (RTL, 8 décembre 2026) ; redit que s'il juge « à la fin du mois de février, début mars » n'avoir pas de chance de gagner, il prendra ses « responsabilités » (entretien avec Gaspard G, TF1 Info, 24 décembre 2026) ; meeting à Arras le 24 janvier 2027 et seconde partie de son programme attendue en début d'année (Le Parisien, 30 décembre 2026)",
    "statutChiffrage": "reconstitution",
    "annonce": {
     "titre": "Près de 150 Md€ d'économies annoncés, sans détail poste par poste",
@@ -3832,6 +3840,10 @@
     {
      "t": "Présidentielle 2027, page d'actualité : le débat de la droite et du centre « au point mort » — Le Parisien, 29 décembre 2026",
      "u": "https://www.leparisien.fr/elections/presidentielle/"
+    },
+    {
+     "t": "« Janvier, c'est le money time » d'Édouard Philippe — Le Parisien, 30 décembre 2026",
+     "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-edouard-philippe.html",
@@ -4266,7 +4278,7 @@
     {
      "annee": 2029,
      "deficitPct": 6.8,
-     "dettePct": 126.7
+     "dettePct": 126.6
     },
     {
      "annee": 2030,
@@ -5012,7 +5024,7 @@
     {
      "annee": 2027,
      "deficitPct": 6.3,
-     "dettePct": 122
+     "dettePct": 121.9
     },
     {
      "annee": 2028,
@@ -5022,12 +5034,12 @@
     {
      "annee": 2029,
      "deficitPct": 6.6,
-     "dettePct": 126.4
+     "dettePct": 126.3
     },
     {
      "annee": 2030,
      "deficitPct": 6.8,
-     "dettePct": 129
+     "dettePct": 128.9
     },
     {
      "annee": 2031,
@@ -5325,7 +5337,7 @@
    "deficit2032": 6.7,
    "dette2032": 133.8,
    "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 133.7,
+   "dette2032Promesses": 133.6,
    "effetNet2032": 30.3,
    "effetNet2032Promesses": 31.8,
    "trajectoire": [
@@ -5351,7 +5363,7 @@
     },
     {
      "annee": 2029,
-     "deficitPct": 6.5,
+     "deficitPct": 6.4,
      "dettePct": 127.3
     },
     {
@@ -5362,7 +5374,7 @@
     {
      "annee": 2031,
      "deficitPct": 6.6,
-     "dettePct": 131.6
+     "dettePct": 131.5
     },
     {
      "annee": 2032,
@@ -6051,9 +6063,9 @@
     "detaille": 90
    },
    "deficit2032": 6.5,
-   "dette2032": 133.1,
+   "dette2032": 133,
    "deficit2032Promesses": 5.3,
-   "dette2032Promesses": 128.6,
+   "dette2032Promesses": 128.5,
    "effetNet2032": 36.8,
    "effetNet2032Promesses": 80.1,
    "trajectoire": [
@@ -6095,7 +6107,7 @@
     {
      "annee": 2032,
      "deficitPct": 6.5,
-     "dettePct": 133.1
+     "dettePct": 133
     }
    ],
    "effets2032": {
