@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "criteres": {
   "europe": [
    {
@@ -2022,6 +2022,14 @@
        "t": "Menaces russes en Finlande : Glucksmann met en garde… — AFP (Yahoo Actualités), 27 décembre 2026",
        "u": "https://fr.news.yahoo.com/menaces-russes-finlande-glucksmann-met-141303082.html",
        "d": "2026-12-27"
+      }
+     },
+     {
+      "date": "2026-12-30",
+      "fait": "Sur X, Raphaël Glucksmann affirme que Vladimir Poutine « ne comprend que le langage de la force » et reproche aux dirigeants européens une retenue qui encouragerait Moscou à poursuivre ses agressions.",
+      "source": {
+       "t": "« Le langage de la force » : Glucksmann presse les Européens d'agir face à Poutine — Entrevue",
+       "u": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine"
       }
      }
     ]

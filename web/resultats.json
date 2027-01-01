@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2026-12-31",
+ "citation": "quipaie2027.fr, données au 2027-01-01",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -4796,6 +4796,14 @@
     "faits": {
      "russie": [
       {
+       "date": "2026-12-30",
+       "fait": "Sur X, Raphaël Glucksmann affirme que Vladimir Poutine « ne comprend que le langage de la force » et reproche aux dirigeants européens une retenue qui encouragerait Moscou à poursuivre ses agressions.",
+       "source": {
+        "t": "« Le langage de la force » : Glucksmann presse les Européens d'agir face à Poutine — Entrevue",
+        "u": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine"
+       }
+      },
+      {
        "date": "2026-12-27",
        "fait": "Après les violations présumées de l'espace aérien finlandais par la Russie, il écrit sur X que « la France ne peut pas se donner à des candidats qui la soumettront à Poutine ».",
        "source": {
@@ -6662,7 +6670,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2026-12-29",
+  "date": "2027-01-01",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {

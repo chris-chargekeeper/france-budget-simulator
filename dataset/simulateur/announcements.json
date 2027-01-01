@@ -1,6 +1,6 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "date": "2026-12-30",
@@ -961,6 +961,38 @@
       "verifie": true,
       "contredit": "annonce",
       "ecart": "Jean-Philippe Tanguy (9 et 11 décembre) et Alloncle (10 décembre) chiffrent les mêmes amendements RN-UDR à 7,5 Md€ ; Marion Maréchal n'est ni candidate ni porte-parole de la campagne."
+    },
+    {
+      "date": "2026-12-11",
+      "parti": "ren",
+      "qui": "Gabriel Attal",
+      "fonction": "Candidat, secrétaire général de Renaissance",
+      "media": "Courrier aux buralistes cosigné avec Sandra Diniz, mis en ligne le 30 décembre 2026",
+      "quoi": "Propose une pause de cinq ans sur toute hausse de la fiscalité du tabac, avec des contrôles douaniers renforcés contre la contrebande ; aucun montant.",
+      "verbatim": "une pause sur toute trajectoire de hausse de la fiscalité sur le tabac pendant 5 ans",
+      "mesure": null,
+      "montant": null,
+      "type": "contexte",
+      "source": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Ni le manque à gagner par rapport à la trajectoire actuelle, ni le coût des contrôles ne sont chiffrés ; la mesure ne figure pas dans le programme en PDF consulté le 1er janvier 2027."
+    },
+    {
+      "date": "2026-12-11",
+      "parti": "ren",
+      "qui": "Gabriel Attal",
+      "fonction": "Candidat, secrétaire général de Renaissance",
+      "media": "Courrier aux psychologues cosigné avec Nicole Dubré-Chirat et Caroline Maistre, mis en ligne le 31 décembre 2026",
+      "quoi": "Propose de prélever 2 % des revenus des réseaux sociaux en France pour financer la santé mentale des jeunes, avec un meilleur remboursement des psychologues, deux bilans avant 18 ans et davantage d'infirmières scolaires ; aucun rendement ni coût indiqué.",
+      "verbatim": "prélever 2 % des revenus des réseaux sociaux en France pour financer la santé mentale des jeunes",
+      "mesure": null,
+      "montant": null,
+      "type": "recette",
+      "source": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Le programme prévoit déjà deux bilans avant 18 ans et le remboursement des psychologues, sans ce prélèvement ; ni son assiette et son rendement, ni le coût des mesures financées, ni son articulation avec la taxe existante sur les services numériques ne sont précisés."
     },
     {
       "date": "2026-12-11",

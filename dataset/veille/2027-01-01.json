@@ -1,0 +1,89 @@
+{
+  "patch": {
+    "_comment": "Relève du 1er janvier 2027 (matin). Vœux du 31 décembre sans annonce budgétaire chiffrée. Deux courriers de Gabriel Attal mis en ligne les 30 et 31 décembre (tabac, santé mentale). Message de Raphaël Glucksmann sur la Russie (30 décembre). Aucun nouveau sondage de premier tour (Odoxa-Backbone et Toluna Harris Interactive : opinion seulement ; aucune notice 2027). TEC 10 et écart avec le Bund : dernière valeur publiée le 30 décembre, déjà en base.",
+    "releve": "2027-01-01",
+    "annonces": [
+      {
+        "date": "2026-12-11",
+        "parti": "ren",
+        "qui": "Gabriel Attal",
+        "fonction": "Candidat, secrétaire général de Renaissance",
+        "media": "Courrier aux buralistes cosigné avec Sandra Diniz, mis en ligne le 30 décembre 2026",
+        "quoi": "Propose une pause de cinq ans sur toute hausse de la fiscalité du tabac, avec des contrôles douaniers renforcés contre la contrebande ; aucun montant.",
+        "verbatim": "une pause sur toute trajectoire de hausse de la fiscalité sur le tabac pendant 5 ans",
+        "mesure": null,
+        "montant": null,
+        "type": "contexte",
+        "source": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Ni le manque à gagner par rapport à la trajectoire actuelle, ni le coût des contrôles ne sont chiffrés ; la mesure ne figure pas dans le programme en PDF consulté le 1er janvier 2027."
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "ren",
+        "qui": "Gabriel Attal",
+        "fonction": "Candidat, secrétaire général de Renaissance",
+        "media": "Courrier aux psychologues cosigné avec Nicole Dubré-Chirat et Caroline Maistre, mis en ligne le 31 décembre 2026",
+        "quoi": "Propose de prélever 2 % des revenus des réseaux sociaux en France pour financer la santé mentale des jeunes, avec un meilleur remboursement des psychologues, deux bilans avant 18 ans et davantage d'infirmières scolaires ; aucun rendement ni coût indiqué.",
+        "verbatim": "prélever 2 % des revenus des réseaux sociaux en France pour financer la santé mentale des jeunes",
+        "mesure": null,
+        "montant": null,
+        "type": "recette",
+        "source": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Le programme prévoit déjà deux bilans avant 18 ans et le remboursement des psychologues, sans ce prélèvement ; ni son assiette et son rendement, ni le coût des mesures financées, ni son articulation avec la taxe existante sur les services numériques ne sont précisés."
+      }
+    ],
+    "europe": {
+      "russie": [
+        {
+          "candidat": "ps",
+          "date": "2026-12-30",
+          "fait": "Sur X, Raphaël Glucksmann affirme que Vladimir Poutine « ne comprend que le langage de la force » et reproche aux dirigeants européens une retenue qui encouragerait Moscou à poursuivre ses agressions.",
+          "source": {
+            "t": "« Le langage de la force » : Glucksmann presse les Européens d'agir face à Poutine — Entrevue",
+            "u": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine"
+          }
+        }
+      ]
+    },
+    "contexte": {
+      "deficit27": {
+        "valeur": 5.0,
+        "date": "2026-12-17",
+        "detail": "Cible du Gouvernement (−158,0 Md€) ; elle « pourrait être atteinte », avec des risques « surtout défavorables », selon le HCFP. Banque de France : 5,4 %, sur la base des projets de loi initiaux (18 décembre). Loi de finances validée pour l'essentiel par le Conseil constitutionnel le 30 décembre, huit dispositions censurées (décision n° 2026-919 DC), et publiée au Journal officiel du 31 décembre.",
+        "source": {
+          "t": "Avis du Haut Conseil des finances publiques n° 2026-7 du 17 décembre 2026",
+          "u": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf"
+        }
+      }
+    }
+  },
+  "trace": {
+    "releve": "2027-01-01",
+    "applique": "2027-01-01",
+    "ajouts": [
+      {
+        "date": "2026-12-11",
+        "parti": "ren",
+        "quoi": "Propose une pause de cinq ans sur toute hausse de la fiscalité du tabac, avec des contrôles douaniers renforcés contre la contrebande ; aucun montant.",
+        "source": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz"
+      },
+      {
+        "date": "2026-12-11",
+        "parti": "ren",
+        "quoi": "Propose de prélever 2 % des revenus des réseaux sociaux en France pour financer la santé mentale des jeunes, avec un meilleur remboursement des psychologues, deux bilans avant 18 ans et davantage d'infirmières scolaires ; aucun rendement ni coût indiqué.",
+        "source": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale"
+      },
+      {
+        "europe": "ps.faits.russie",
+        "date": "2026-12-30",
+        "quoi": "Sur X, Raphaël Glucksmann affirme que Vladimir Poutine « ne comprend que le langage de la force » et reproche aux dirigeants européens une retenue qui encouragerait Moscou à poursuivre ses agressions.",
+        "source": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine"
+      }
+    ],
+    "revisions": []
+  }
+}
