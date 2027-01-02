@@ -1,7 +1,39 @@
 {
   "_comment": "Base des annonces, une entrée par déclaration publique. Alimentée par le skill france-budget-watch. Champs : date (AAAA-MM-JJ ou AAAA-MM si le jour n'est pas établi), parti (id ou null), qui (la personne, ou null si l'auteur n'est pas identifié), fonction, media (où la déclaration a été faite), quoi, verbatim, mesure (id du catalogue ou null), montant (Md€ ou null), type (economie|recette|depense|contexte), source (URL obligatoire), verifie (la source a-t-elle été ouverte et lue intégralement), contredit (non|programme|annonce|inconnu), ecart (explication si contredit != non).",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-01",
+      "parti": "ne",
+      "qui": "Xavier Melki",
+      "fonction": "Maire de Franconville, porte-parole de David Lisnard",
+      "media": "La Grande Interview, CNews / Europe 1",
+      "quoi": "Chiffre à 20 Md€ la part des agences de l'État dans les 80 Md€ d'économies que David Lisnard promet dès la première année ; un directeur des ressources humaines de l'État serait nommé dès les premiers jours auprès du Premier ministre.",
+      "verbatim": null,
+      "mesure": "agences",
+      "montant": 20,
+      "type": "economie",
+      "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009",
+      "verifie": true,
+      "contredit": "inconnu",
+      "ecart": "Ni la liste des organismes visés, ni le coût de la reprise de leurs missions ne sont donnés dans les comptes rendus lus (l'entretien n'a pas été visionné) ; le programme de David Lisnard n'est pas encore présenté."
+    },
+    {
+      "date": "2027-01-01",
+      "parti": "ne",
+      "qui": "Xavier Melki",
+      "fonction": "Maire de Franconville, porte-parole de David Lisnard",
+      "media": "La Grande Interview, CNews / Europe 1",
+      "quoi": "Promet « tout de suite » après l'élection la baisse de la CSG des actifs, ramenée au niveau de celle des retraités, et précise le partage des 80 Md€ d'économies de la première année : 60 % aux salariés en baisses de cotisations, 20 % aux entreprises en baisses d'impôts, 20 % à la réduction des déficits ; coût de la baisse de CSG non indiqué.",
+      "verbatim": null,
+      "mesure": "csgbaisse",
+      "montant": null,
+      "type": "depense",
+      "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009",
+      "verifie": true,
+      "contredit": "annonce",
+      "ecart": "Le taux visé varie : de 9,2 % à 6 % selon Capital ou à 6,6 % selon Entrevue pour ce même entretien, 6,2 % pour David Lisnard le 13 décembre 2026, 6,6 % le 27 octobre. Le partage 60/20/20 reprend celui annoncé pour les 200 Md€ à l'horizon 2032, mais le dernier cinquième, présenté selon les occasions comme allant à la dette ou à la modernisation de l'État, irait ici à la réduction des déficits."
+    },
     {
       "date": "2026-12-30",
       "parti": "ne",

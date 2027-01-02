@@ -1,0 +1,131 @@
+{
+  "patch": {
+    "_comment": "Relève du 2 janvier 2027 (matin). Interview de Xavier Melki, porte-parole de David Lisnard (CNews/Europe 1, 1er janvier), lue dans Capital, Entrevue et Économie Matin ; la vidéo n'a pas été visionnée. Vœux de Raphaël Glucksmann (31 décembre). Aucun nouveau sondage de premier tour, aucune valeur plus récente pour l'OAT et l'écart avec le Bund.",
+    "releve": "2027-01-02",
+    "annonces": [
+      {
+        "date": "2027-01-01",
+        "parti": "ne",
+        "qui": "Xavier Melki",
+        "fonction": "Maire de Franconville, porte-parole de David Lisnard",
+        "media": "La Grande Interview, CNews / Europe 1",
+        "quoi": "Chiffre à 20 Md€ la part des agences de l'État dans les 80 Md€ d'économies que David Lisnard promet dès la première année ; un directeur des ressources humaines de l'État serait nommé dès les premiers jours auprès du Premier ministre.",
+        "verbatim": null,
+        "mesure": "agences",
+        "montant": 20,
+        "type": "economie",
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009",
+        "verifie": true,
+        "contredit": "inconnu",
+        "ecart": "Ni la liste des organismes visés, ni le coût de la reprise de leurs missions ne sont donnés dans les comptes rendus lus (l'entretien n'a pas été visionné) ; le programme de David Lisnard n'est pas encore présenté."
+      },
+      {
+        "date": "2027-01-01",
+        "parti": "ne",
+        "qui": "Xavier Melki",
+        "fonction": "Maire de Franconville, porte-parole de David Lisnard",
+        "media": "La Grande Interview, CNews / Europe 1",
+        "quoi": "Promet « tout de suite » après l'élection la baisse de la CSG des actifs, ramenée au niveau de celle des retraités, et précise le partage des 80 Md€ d'économies de la première année : 60 % aux salariés en baisses de cotisations, 20 % aux entreprises en baisses d'impôts, 20 % à la réduction des déficits ; coût de la baisse de CSG non indiqué.",
+        "verbatim": null,
+        "mesure": "csgbaisse",
+        "montant": null,
+        "type": "depense",
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009",
+        "verifie": true,
+        "contredit": "annonce",
+        "ecart": "Le taux visé varie : de 9,2 % à 6 % selon Capital ou à 6,6 % selon Entrevue pour ce même entretien, 6,2 % pour David Lisnard le 13 décembre 2026, 6,6 % le 27 octobre. Le partage 60/20/20 reprend celui annoncé pour les 200 Md€ à l'horizon 2032, mais le dernier cinquième, présenté selon les occasions comme allant à la dette ou à la modernisation de l'État, irait ici à la réduction des déficits."
+      }
+    ],
+    "partis": {
+      "ne": {
+        "set": {
+          "agences": {
+            "annonce": 20
+          }
+        },
+        "annonce": {
+          "detaille": 22.5,
+          "texte": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Son camp ne chiffre que deux postes du scénario : 20 Md€ sur les agences de l'État dès la première année, sans liste des organismes visés, et 2 à 3 Md€ d'économies sociales (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), ce dernier poste étant porté à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée."
+        },
+        "source": {
+          "t": "Votre salaire net augmenterait « tout de suite » si David Lisnard est élu, promet son porte-parole Xavier Melki — Capital, 1er janvier 2027",
+          "u": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
+        }
+      }
+    },
+    "europe": {
+      "faits": [
+        {
+          "candidat": "ps",
+          "puissance": "usa",
+          "date": "2026-12-31",
+          "fait": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas de Donald Trump pour sa sécurité ».",
+          "source": {
+            "t": "Les candidats à l'élection présidentielle adressent leurs vœux pour 2027 — franceinfo, 1er janvier 2027",
+            "u": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+          }
+        },
+        {
+          "candidat": "ps",
+          "puissance": "chine",
+          "date": "2026-12-31",
+          "fait": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas non plus de la Chine pour les secteurs stratégiques ».",
+          "source": {
+            "t": "Les candidats à l'élection présidentielle adressent leurs vœux pour 2027 — franceinfo, 1er janvier 2027",
+            "u": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+          }
+        }
+      ]
+    }
+  },
+  "trace": {
+    "releve": "2027-01-02",
+    "applique": "2027-01-02",
+    "ajouts": [
+      {
+        "date": "2027-01-01",
+        "parti": "ne",
+        "quoi": "Chiffre à 20 Md€ la part des agences de l'État dans les 80 Md€ d'économies que David Lisnard promet dès la première année ; un directeur des ressources humaines de l'État serait nommé dès les premiers jours auprès du Premier ministre.",
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
+      },
+      {
+        "date": "2027-01-01",
+        "parti": "ne",
+        "quoi": "Promet « tout de suite » après l'élection la baisse de la CSG des actifs, ramenée au niveau de celle des retraités, et précise le partage des 80 Md€ d'économies de la première année : 60 % aux salariés en baisses de cotisations, 20 % aux entreprises en baisses d'impôts, 20 % à la réduction des déficits ; coût de la baisse de CSG non indiqué.",
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
+      },
+      {
+        "europe": "ps.faits.usa",
+        "date": "2026-12-31",
+        "quoi": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas de Donald Trump pour sa sécurité ».",
+        "source": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+      },
+      {
+        "europe": "ps.faits.chine",
+        "date": "2026-12-31",
+        "quoi": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas non plus de la Chine pour les secteurs stratégiques ».",
+        "source": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+      }
+    ],
+    "revisions": [
+      {
+        "quoi": "parties.ne.annonce.detaille",
+        "avant": 2.5,
+        "apres": 22.5,
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
+      },
+      {
+        "quoi": "parties.ne.annonce.texte",
+        "avant": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Il chiffre seulement 2 à 3 Md€ d'économies sociales dès la première année (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), et ce dernier poste à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée.",
+        "apres": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Son camp ne chiffre que deux postes du scénario : 20 Md€ sur les agences de l'État dès la première année, sans liste des organismes visés, et 2 à 3 Md€ d'économies sociales (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), ce dernier poste étant porté à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée.",
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
+      },
+      {
+        "quoi": "parties.ne.set.agences.annonce",
+        "avant": null,
+        "apres": 20,
+        "source": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 > Simulateur budgétaire neutre et gratuit pour l'élection présidentielle française de 2027. On choisit un candidat et on voit ce que son programme changerait au budget de la France d'ici 2032 : déficit public, dette publique, qui paie et qui reçoit, effets sur l'emploi, le chômage, la richesse par habitant et les taux d'intérêt, et l'écart entre ce que le candidat annonce et ce que donnent des chiffrages indépendants.
 
-Données au 2027-01-01, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
+Données au 2027-01-02, mises à jour chaque matin (veille des déclarations chiffrées, des chiffrages indépendants, des sondages et du contexte économique).
 
 ## Ce que fait le site
 
@@ -35,7 +35,7 @@ Données au 2027-01-01, mises à jour chaque matin (veille des déclarations chi
 - David Lisnard : 200 Md€ d'économies d'ici 2032
 - Éric Zemmour : 280 Md€ d'économies par an en 2032
 
-## Résultats au 2027-01-01
+## Résultats au 2027-01-02
 
 Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs centrales), comme les affiche le simulateur :
 
@@ -49,7 +49,7 @@ Déficit et dette publics en 2032, avec les chiffrages indépendants (valeurs ce
 | Édouard Philippe (HOR) | 7,3 | 137,2 | 6,6 | https://quipaie2027.fr/candidat-edouard-philippe.html |
 | Raphaël Glucksmann (PS) | 7,5 | 135,9 | 7,2 | https://quipaie2027.fr/candidat-raphael-glucksmann.html |
 | Budget apolitique (IA, hors course) | 7,1 | 134,5 | 7,1 | https://quipaie2027.fr/budget-apolitique.html |
-| David Lisnard (NE) | 6,7 | 133,8 | 6,6 | https://quipaie2027.fr/candidat-david-lisnard.html |
+| David Lisnard (NE) | 6,7 | 133,8 | 6,1 | https://quipaie2027.fr/candidat-david-lisnard.html |
 | Éric Zemmour (REC) | 6,5 | 133,0 | 5,3 | https://quipaie2027.fr/candidat-eric-zemmour.html |
 
 ## Limites

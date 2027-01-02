@@ -1,11 +1,11 @@
 {
  "site": "https://quipaie2027.fr",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "licence": {
   "nom": "Licence Ouverte / Open Licence 2.0 (Etalab)",
   "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
  },
- "citation": "quipaie2027.fr, données au 2027-01-01",
+ "citation": "quipaie2027.fr, données au 2027-01-02",
  "unites": {
   "deficit": "% du PIB (déficit public, signe positif)",
   "dette": "% du PIB",
@@ -4877,6 +4877,14 @@
      ],
      "usa": [
       {
+       "date": "2026-12-31",
+       "fait": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas de Donald Trump pour sa sécurité ».",
+       "source": {
+        "t": "Les candidats à l'élection présidentielle adressent leurs vœux pour 2027 — franceinfo, 1er janvier 2027",
+        "u": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+       }
+      },
+      {
        "date": "2026-12-28",
        "fait": "Il juge « inacceptable » l'attaque américaine contre Cuba, tout en qualifiant la dictature castriste de « détestable », et y voit la preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».",
        "source": {
@@ -4923,6 +4931,14 @@
       }
      ],
      "chine": [
+      {
+       "date": "2026-12-31",
+       "fait": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas non plus de la Chine pour les secteurs stratégiques ».",
+       "source": {
+        "t": "Les candidats à l'élection présidentielle adressent leurs vœux pour 2027 — franceinfo, 1er janvier 2027",
+        "u": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+       }
+      },
       {
        "date": "2026-08-25",
        "fait": "Dans sa lettre de candidature, il promet de couper les dépendances qui soumettent la France « aux puissances fossiles et aux Empires américains et chinois ».",
@@ -5338,16 +5354,16 @@
    "statutChiffrage": "partiel",
    "annonce": {
     "titre": "200 Md€ d'économies d'ici 2032",
-    "texte": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Il chiffre seulement 2 à 3 Md€ d'économies sociales dès la première année (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), et ce dernier poste à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée.",
+    "texte": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Deux postes du scénario portent un montant annoncé par son camp : 20 Md€ sur les agences de l'État dès la première année, sans liste des organismes visés, et 2 à 3 Md€ d'économies sociales (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), ce dernier poste étant porté à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée.",
     "revendique": 200,
-    "detaille": 2.5
+    "detaille": 22.5
    },
    "deficit2032": 6.7,
    "dette2032": 133.8,
-   "deficit2032Promesses": 6.6,
-   "dette2032Promesses": 133.6,
+   "deficit2032Promesses": 6.1,
+   "dette2032Promesses": 131.8,
    "effetNet2032": 30.3,
-   "effetNet2032Promesses": 31.8,
+   "effetNet2032Promesses": 48.8,
    "trajectoire": [
     {
      "annee": 2025,
@@ -5430,14 +5446,14 @@
       "id": "detail",
       "lab": "Détail du total annoncé",
       "note": 1,
-      "valeur": 1
+      "valeur": 11
      },
      {
       "id": "ecart",
       "lab": "Écart aux chiffrages indépendants",
       "note": 1,
-      "valeur": null,
-      "chiffre": 2.5
+      "valeur": 82,
+      "chiffre": 22.5
      },
      {
       "id": "ampleur",
@@ -5584,7 +5600,7 @@
      "bas": 1,
      "centre": 2,
      "haut": 3,
-     "annonce": null,
+     "annonce": 20,
      "montee": 3,
      "effet2032": 3,
      "note": "Les rapports parlementaires convergent vers 2 à 3 Md€, à condition de supprimer les missions et pas seulement les structures.",
@@ -5653,6 +5669,10 @@
     {
      "t": "Organisation de la gouvernance de l'AMF pendant la période de l'élection présidentielle — Association des maires de France, décembre 2026",
      "u": "https://www.amf.asso.fr/documents-organisation-la-gouvernance-lamf-pendant-la-periode-lelection-presidentielle/43453"
+    },
+    {
+     "t": "Votre salaire net augmenterait « tout de suite » si David Lisnard est élu, promet son porte-parole Xavier Melki — Capital, 1er janvier 2027",
+     "u": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
     }
    ],
    "page": "https://quipaie2027.fr/candidat-david-lisnard.html",
@@ -6670,7 +6690,7 @@
   }
  ],
  "europeUkraine": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "regle": "Chaque réponse rapporte des points, les mêmes pour tous ; une case non précisée compte zéro. Europe : sortir de l'UE −3, primauté du droit français −1, non-application unilatérale de règles −1, contribution en baisse −1 ou en hausse +1, approfondissement contre −1 ou pour +1. Ukraine : augmenter une aide +2, la poursuivre +1, la réduire −1, l'arrêter −2 ; mêmes points pour les sanctions ; pour les soldats et les adhésions, pour +1, contre −1, sous conditions 0. États-Unis : rester dans le commandement intégré de l'OTAN −1, le quitter +1, quitter l'OTAN +2 ; préférence européenne pour l'armement, taxer ou encadrer les géants américains du numérique, critiquer la politique de Donald Trump envers l'Europe : pour +1, en partie 0, contre −1 ; face aux droits de douane américains, riposter +1, négocier en ripostant si besoin 0, négocier sans riposte −1. Chine : droits de douane sur les voitures électriques, filtrage des investissements, restrictions des applications, critique de Pékin sur les Ouïghours, Hong Kong et Taïwan : pour +1, en partie 0, contre −1 ; réduire la dépendance par des barrières +1, par la production en Europe sans barrières 0, contre de nouvelles barrières −1. Les points ne disent pas qui a raison : ils mesurent seulement la distance prise avec chaque puissance.",
   "axes": {
    "europe": {

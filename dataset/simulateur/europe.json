@@ -1,6 +1,6 @@
 {
  "_comment": "Carte « L'Europe et les grandes puissances » : position de chaque candidat sur une grille identique (Europe, Russie et Ukraine, États-Unis, Chine), chaque case sourcée, faits datés, actes des puissances envers les candidats, et votes des partis au Parlement. Une case sans source fiable reste « inconnu ».",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "criteres": {
   "europe": [
    {
@@ -2127,6 +2127,14 @@
        "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
        "d": "2026-12-28"
       }
+     },
+     {
+      "date": "2026-12-31",
+      "fait": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas de Donald Trump pour sa sécurité ».",
+      "source": {
+       "t": "Les candidats à l'élection présidentielle adressent leurs vœux pour 2027 — franceinfo, 1er janvier 2027",
+       "u": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
+      }
      }
     ]
    },
@@ -2195,6 +2203,14 @@
        "t": "« Raphaël Glucksmann — Sa lettre aux Français » — Place publique, 25 août 2026",
        "u": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
        "d": "2026-08-25"
+      }
+     },
+     {
+      "date": "2026-12-31",
+      "fait": "Dans ses vœux en vidéo, Raphaël Glucksmann déclare que « la France libre » « ne dépend pas non plus de la Chine pour les secteurs stratégiques ».",
+      "source": {
+       "t": "Les candidats à l'élection présidentielle adressent leurs vœux pour 2027 — franceinfo, 1er janvier 2027",
+       "u": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html"
       }
      }
     ]

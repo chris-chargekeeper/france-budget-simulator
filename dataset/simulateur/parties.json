@@ -1,6 +1,6 @@
 {
   "_comment": "Un candidat pressenti par parti. 'annonce' = le chiffre revendiqué publiquement, avec sa source. 'sim' = la borne du catalogue retenue par défaut dans le simulateur. statut: publie | partiel | reconstitution. 'avatar' choisit la variante du buste dessiné sur la carte : 'h', 'f', ou null pour retomber sur le monogramme. C'est un pictogramme générique, sans ressemblance recherchée ; la valeur se corrige dans ce fichier.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "avertissement": "Les candidatures ne seront officielles qu'après validation des parrainages par le Conseil constitutionnel, au printemps 2027. Le site suit les candidats déclarés ou investis qui pèsent dans les sondages ; la liste est revérifiée chaque matin. Les programmes 2027 sont pour la plupart non publiés : les scénarios marqués « reconstitution » sont bâtis par ce simulateur à partir de positions publiques, pas par les partis eux-mêmes.",
   "parties": [
     {
@@ -903,9 +903,9 @@
       "statut": "partiel",
       "annonce": {
         "titre": "200 Md€ d'économies d'ici 2032",
-        "texte": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Il chiffre seulement 2 à 3 Md€ d'économies sociales dès la première année (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), et ce dernier poste à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée.",
+        "texte": "David Lisnard annonce 80 Md€ d'économies dès la première année et 200 Md€ à l'horizon 2032. Mais il ne les affecte pas au déficit : 120 Md€ seraient rendus aux actifs en salaire net et 40 Md€ en baisse des impôts de production, les 40 Md€ restants allant à la dette ou à la modernisation de l'État. Deux postes du scénario portent un montant annoncé par son camp : 20 Md€ sur les agences de l'État dès la première année, sans liste des organismes visés, et 2 à 3 Md€ d'économies sociales (gel des retraites au-delà de 2 200 €, désindexations, allocations non contributives réservées aux étrangers résidant depuis cinq ans), ce dernier poste étant porté à environ 8 Md€ par an. Le scénario chargé reprend ses orientations avec les bornes du catalogue, qui ne contient pas de baisse de cotisations de l'ampleur annoncée.",
         "revendique": 200,
-        "detaille": 2.5,
+        "detaille": 22.5,
         "cote": "economie"
       },
       "set": {
@@ -913,7 +913,8 @@
           "sim": "hi"
         },
         "agences": {
-          "sim": "hi"
+          "sim": "hi",
+          "annonce": 20
         },
         "collectivites": {
           "sim": "hi"
@@ -976,6 +977,10 @@
         {
           "t": "Organisation de la gouvernance de l'AMF pendant la période de l'élection présidentielle — Association des maires de France, décembre 2026",
           "u": "https://www.amf.asso.fr/documents-organisation-la-gouvernance-lamf-pendant-la-periode-lelection-presidentielle/43453"
+        },
+        {
+          "t": "Votre salaire net augmenterait « tout de suite » si David Lisnard est élu, promet son porte-parole Xavier Melki — Capital, 1er janvier 2027",
+          "u": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009"
         }
       ],
       "depuis": "2026-10-30"
